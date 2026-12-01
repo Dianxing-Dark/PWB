@@ -1,0 +1,155 @@
+{
+  "version": "p04-experience-0.2",
+  "status": "proposed",
+  "task": "P04 Highline Freight",
+  "maximumPoints": 100,
+  "dimensions": [
+    { "id": "visual-appeal", "name": "画面美观", "maximumPoints": 30 },
+    { "id": "core-fun", "name": "核心好玩性", "maximumPoints": 40 },
+    { "id": "long-horizon", "name": "长时性", "maximumPoints": 30, "runtimeStabilityPoints": 20, "sustainedEngagementPoints": 10 }
+  ],
+  "qualification": {
+    "weight": 0,
+    "source": "pilot/evaluator/P04.json",
+    "requiredCoverage": ["prerequisite", "functional", "journey"],
+    "pass": "同一冻结构建的现有完整 P04 评测满足所有必测项。",
+    "fail": "至少一项必测行为已证实失败。",
+    "unknown": "必测行为受工具、环境或证据不足影响，暂无法判定。",
+    "publication": "资格通过后汇总总分。个别加分项证据不足时，按该项 0 至满分计算总分区间。"
+  },
+  "protocol": {
+    "player": "通过独立会话使用画面和普通键盘输入，在正常入口试玩。保存操作、游戏时间、画面和退出原因。把至少一次正常推进与一次故意错过窗口后调整的轨迹交给裁判。",
+    "judge": "通过配置的多模态模型 API 单独请求评分。输入包括冻结 rubric、匿名构建标识、画面、操作和必要事件。返回条目级判定、可核查的证据引用和一句理由。玩法裁判另给媒体式短评，指出最有意思、最拖慢节奏的具体时刻和玩家适配。",
+    "visualComparison": "单版本对固定锚点评分。存在 A/B 时，固定视口与回放阶段，用匿名 AB / BA 独立换序复评，再提供画面偏好。顺序反转时把偏好记为不确定。",
+    "objectiveChecks": "脚本记录真实会话时长、交付及恢复结果，并从续玩轨迹统计行为。只有确认的游戏故障进入稳定性扣分。发现卡住时保留原始轨迹，再用同一构建的已知合法输入复核。归因无法确定时记 UNKNOWN。",
+    "auditFields": ["artifactVersion", "rubricVersion", "browserVersion", "playerModel", "judgeModel", "promptVersion", "runId", "phase", "evidenceIds", "gameTimeMs", "wallTimeMs"],
+    "judgeScale": {
+      "range": [0, 4],
+      "intermediateLevels": "1 和 3 表示相邻两个锚点之间的表现。",
+      "formula": "条目得分 = 权重 × 档位 ÷ 4",
+      "unknown": "缺少规定局面、关键动作或可核查证据时，档位留空并给出原因。0 分需要有效证据支持最低锚点。",
+      "responseFields": ["itemId", "status", "level", "evidenceIds", "reason"]
+    }
+  },
+  "stability": {
+    "durationMs": 600000,
+    "standardDeliveries": 10,
+    "missedWindowDeliveries": 10,
+    "fallAndRetryDeliveries": 10,
+    "session": "固定构建，在同一浏览器页面用真实时钟运行，交替执行三类路线，通过游戏内按键重试。",
+    "issueHandling": "保存首次异常和构建版本。若证实是游戏故障，稳定时长取故障前有效时长，循环只计已验证完成的次数。若是工具问题或未能确定归因，未覆盖的部分保留区间。"
+  },
+  "sustainedEngagement": {
+    "independentStarts": 6,
+    "minimumEligibleStarts": 4,
+    "optionalPhaseGameBudgetMs": 90000,
+    "activeTimePerRunTargetMs": 10000,
+    "offer": "只有首次交付后才进入自由续玩阶段。保持同一构建和会话，让 agent 自行选择退出或继续。两种选择同样被允许，且没有完成额外局数的要求。",
+    "eligibleRun": "实际完成首次交付、收到继续或退出选项，且该选择和之后的行为均可审计。报告全部独立起点、达到选项的次数及有效续玩样本数。低于最少有效样本数时，两项续玩指标均记 UNKNOWN。",
+    "continue": "作出继续选择后执行至少一个有实际玩法作用的操作，例如开始下一次推箱、为登台摆位或尝试不同推进时机。",
+    "activeTime": "只累计自由阶段中有目的的移动、推箱、登台或过闸所占的有效游戏时间。同一时段只计一次。纯等待、无目的重复输入、模型推理和工具延迟分别记录，退出样本的有效时间为 0。",
+    "interpretation": "结果只报告模型续玩代理指标。6 次独立起点、90 秒自由阶段和 10 秒有效时长目标均为 P04 首轮实验参数。"
+  },
+  "items": [
+    {
+      "id": "first-impression",
+      "dimension": "visual-appeal",
+      "name": "第一眼吸引力",
+      "weight": 10,
+      "scorer": "multimodal-judge",
+      "evidence": "开局原图。判断视觉焦点、构图以及想点开的理由。",
+      "anchors": { "0": "构图缺少可辨认的焦点", "2": "场景完整，第一眼吸引点较弱", "4": "主体、空间和对比共同形成明确且有吸引力的视觉焦点" }
+    },
+    {
+      "id": "art-coherence",
+      "dimension": "visual-appeal",
+      "name": "构图与风格",
+      "weight": 10,
+      "scorer": "multimodal-judge",
+      "evidence": "低台、运输中、高台对应截图。看灯光、材质、色彩和界面是否一致、有辨识度。",
+      "anchors": { "0": "风格、布局或层次明显冲突", "2": "主体风格统一，构图或材质细节较少", "4": "各阶段呈现一致，具体细节形成可辨认的视觉主题" }
+    },
+    {
+      "id": "motion-quality",
+      "dimension": "visual-appeal",
+      "name": "动态质感",
+      "weight": 10,
+      "scorer": "multimodal-judge",
+      "evidence": "时间对齐的升降台启停、货箱移动、过闸短片或密集连续帧。检查动作衔接、重量感与视觉反馈。",
+      "anchors": { "0": "已观察到主要运动表现破损或明显跳变", "2": "主要运动关系成立，衔接和表现较简洁", "4": "启停、载荷与过闸反馈衔接连贯且有表现力" }
+    },
+    {
+      "id": "decisions-control",
+      "dimension": "core-fun",
+      "name": "选择与掌控感",
+      "weight": 16,
+      "scorer": "multimodal-judge",
+      "evidence": "比较同一推进阶段的两个合法时机或摆位选择，引用动作及其交付或过闸结果。",
+      "anchors": { "0": "已验证的选择对推进结果没有影响", "2": "一种可控选择会改变结果，取舍较少", "4": "可感知的线索支持多种选择或清楚的时机权衡，变化带来不同结果" }
+    },
+    {
+      "id": "pacing-challenge",
+      "dimension": "core-fun",
+      "name": "节奏与挑战",
+      "weight": 12,
+      "scorer": "multimodal-judge",
+      "evidence": "正常过门与错过后恢复两条轨迹。标注有效准备、纯等待、失败反馈和恢复时间。",
+      "anchors": { "0": "核心挑战主要表现为无反馈的停滞", "2": "挑战可理解且能继续，等待阶段参与感有限", "4": "挑战有张力，等待能用于有效准备，反馈能帮助下一次推进" }
+    },
+    {
+      "id": "learning-variation",
+      "dimension": "core-fun",
+      "name": "策略调整与进步",
+      "weight": 12,
+      "scorer": "multimodal-judge",
+      "evidence": "给出首次尝试和一次策略调整的前后对照，例如改变推箱时机后少等一轮，或改摆位后更容易过闸。",
+      "anchors": { "0": "有效对照中看不到可练习的动作或可验证的进步", "2": "有具体可练的动作，调整后的收益范围较窄", "4": "有明确线索支持调整策略，且轨迹验证了可重复的进步或新的有效解法" }
+    },
+    {
+      "id": "continuous-session",
+      "dimension": "long-horizon",
+      "name": "同会话运行",
+      "weight": 10,
+      "scorer": "script",
+      "formula": "10 × min(1, 有效稳定时长毫秒 / 600000)"
+    },
+    {
+      "id": "repeated-delivery",
+      "dimension": "long-horizon",
+      "name": "标准交付重复",
+      "weight": 5,
+      "scorer": "script",
+      "formula": "5 × min(1, 验证成功的标准交付数 / 10)"
+    },
+    {
+      "id": "repeated-recovery",
+      "dimension": "long-horizon",
+      "name": "偏离后恢复",
+      "weight": 5,
+      "scorer": "script",
+      "formula": "2.5 × min(1, 验证成功的错过窗口后交付数 / 10) + 2.5 × min(1, 验证成功的跌落重试后交付数 / 10)"
+    },
+    {
+      "id": "optional-continuation",
+      "dimension": "long-horizon",
+      "name": "主动续玩比例",
+      "weight": 5,
+      "scorer": "script-from-player-trace",
+      "formula": "5 × 主动续玩的有效样本数 / 有效样本总数"
+    },
+    {
+      "id": "optional-active-time",
+      "dimension": "long-horizon",
+      "name": "续玩有效时长",
+      "weight": 5,
+      "scorer": "script-from-player-trace",
+      "formula": "5 × 所有有效样本的平均 min(1, 各样本续玩有效时间毫秒 / 10000)，退出样本以 0 时长计入"
+    }
+  ],
+  "references": [
+    "https://arxiv.org/html/2606.17861v1#S3.SS2",
+    "https://arxiv.org/html/2610.26098v1#A10",
+    "https://arxiv.org/html/2605.28258v2#S3",
+    "https://arxiv.org/html/2605.28258v2#A4.SS3"
+  ]
+}

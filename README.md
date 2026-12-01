@@ -1,12 +1,48 @@
 # PlayableWorld-Bench
 
-A benchmark for functional playability in coding-agent-generated interactive worlds. The pilot focuses on browser-native 3D tasks and includes matched 2D controls.
+A benchmark for playability in coding-agent-generated interactive worlds. **Current focus is P04 Highline Freight.** We are using this browser-native 3D cargo puzzle to finish the capture, scoring, and replay workflow before expanding experience evaluation to other tasks.
 
-## Run P01
+## Play P04 Highline Freight
 
-Install Node.js 22 or newer and Chrome, Chromium, or Edge. Set CHROME_PATH if the browser is installed outside the usual paths.
+Install Node.js 22 or newer and Chrome, Chromium, or Edge. Set `CHROME_PATH` if the evaluation browser is installed outside the usual paths.
 
     npm ci
+    node scripts/p04-game.mjs --serve
+
+Open the printed localhost URL. Hold `D` to push the crate and player onto the lift, release it during the ride, then push the crate through the gate into the delivery bay. Use `W`, `A`, `S`, and `D` to move and `R` to restart. See the [frozen game source](baselines/p04/codex-001/game/) and the [P04 task contract](pilot/builder/P04.json).
+
+## Evaluate P04
+
+Start with the [published P04 evaluation](experiments/p04-experience-001/report.md). It includes the full qualification result, player inputs and captured frames, the `qwen4-max` review, and a 605.1-second single-page stability run. The v0.2 score is **56.5–78.5/100**. Strategy improvement and voluntary continuation are still unmeasured.
+
+| Dimension | Points | Evidence |
+| --- | ---: | --- |
+| Visual appeal | 30 | Entry composition, visual coherence across locations, and movement in ordered frames |
+| Core play experience | 40 | Player decisions, pacing after a missed gate window, and measurable improvement after a strategy change |
+| Long-horizon experience | 30 | Runtime stability and recovery (20), voluntary model continuation and active play time (10) |
+
+Function qualification is evaluated before the 100-point score. The [v0.2 rubric](pilot/evaluator/p04-experience-v0.2.json) defines each item and how missing evidence affects the score interval.
+
+Run these commands from the repository root. `p04-game.mjs` prints a fresh artifact directory. Use that same directory for qualification, the interactive player, and the real-clock stability run.
+
+    node scripts/p04-game.mjs
+    node scripts/evaluate-platform.mjs --task=P04 --submission=<artifact> --replay=baselines/p04/codex-001/replay.json
+    node scripts/p04-player.mjs <artifact>
+    node scripts/p04-soak.mjs <artifact> baselines/p04/codex-001/replay.json
+
+The player accepts commands such as `d 670`, `wait 400`, `r`, and `quit` on standard input. It applies browser keyboard input and saves a frame after each action. The stability runner uses one page and a real clock for 600 seconds, cycling through standard delivery, delivery after a missed gate window, and delivery after a fall and retry.
+
+Set `DASHSCOPE_API_KEY` in the process environment for model scoring. `DASHSCOPE_BASE_URL` can point to the matching Model Studio region or workspace. The judge accepts `qwen4-max` and `qwen3.8-max`.
+
+    node scripts/judge-p04-dashscope.mjs <play.json> <review.json> qwen4-max
+    node scripts/score-p04-experience.mjs <functional.json> <play.json> <soak.json> <review.json> <report.md>
+
+The scorer selects the rubric from the review version and emits Markdown and JSON reports. The next P04 experiments will add a comparable before-and-after strategy trial and a voluntary continuation run with an explicit option to stop.
+
+## Other pilot tasks
+
+### Run P01
+
     npm run play:p01
     npm run play:p01 -- offset
 

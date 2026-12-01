@@ -1,0 +1,358 @@
+{
+  "task": "P04",
+  "artifactVersion": "3702ca20283a3e57f82ada134c846dd123b93d2e1ba0e0fb2557fe6ce54f183d",
+  "browserVersion": "158.0.8127.38",
+  "clock": "real",
+  "browserPages": 1,
+  "budgetMs": 600000,
+  "elapsedMs": 605126,
+  "restartCount": 76,
+  "rounds": [
+    {
+      "kind": "standard",
+      "attempt": 1,
+      "elapsedMs": 6309,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 2,
+      "elapsedMs": 15680,
+      "deliveredAtTick": 932
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 4,
+      "elapsedMs": 7452,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "standard",
+      "attempt": 5,
+      "elapsedMs": 6298,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 6,
+      "elapsedMs": 16797,
+      "deliveredAtTick": 935
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 8,
+      "elapsedMs": 7864,
+      "deliveredAtTick": 379
+    },
+    {
+      "kind": "standard",
+      "attempt": 9,
+      "elapsedMs": 8832,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 10,
+      "elapsedMs": 16973,
+      "deliveredAtTick": 932
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 12,
+      "elapsedMs": 9952,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "standard",
+      "attempt": 13,
+      "elapsedMs": 7814,
+      "deliveredAtTick": 378
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 14,
+      "elapsedMs": 17535,
+      "deliveredAtTick": 935
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 16,
+      "elapsedMs": 11482,
+      "deliveredAtTick": 372
+    },
+    {
+      "kind": "standard",
+      "attempt": 17,
+      "elapsedMs": 6738,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 18,
+      "elapsedMs": 15571,
+      "deliveredAtTick": 930
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 20,
+      "elapsedMs": 7426,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "standard",
+      "attempt": 21,
+      "elapsedMs": 6393,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 22,
+      "elapsedMs": 15619,
+      "deliveredAtTick": 931
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 24,
+      "elapsedMs": 7505,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "standard",
+      "attempt": 25,
+      "elapsedMs": 6422,
+      "deliveredAtTick": 375
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 26,
+      "elapsedMs": 18705,
+      "deliveredAtTick": 930
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 28,
+      "elapsedMs": 8801,
+      "deliveredAtTick": 375
+    },
+    {
+      "kind": "standard",
+      "attempt": 29,
+      "elapsedMs": 8653,
+      "deliveredAtTick": 378
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 30,
+      "elapsedMs": 18543,
+      "deliveredAtTick": 932
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 32,
+      "elapsedMs": 12533,
+      "deliveredAtTick": 372
+    },
+    {
+      "kind": "standard",
+      "attempt": 33,
+      "elapsedMs": 10772,
+      "deliveredAtTick": 378
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 34,
+      "elapsedMs": 21888,
+      "deliveredAtTick": 933
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 36,
+      "elapsedMs": 10503,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "standard",
+      "attempt": 37,
+      "elapsedMs": 7166,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 38,
+      "elapsedMs": 15530,
+      "deliveredAtTick": 930
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 40,
+      "elapsedMs": 7496,
+      "deliveredAtTick": 375
+    },
+    {
+      "kind": "standard",
+      "attempt": 41,
+      "elapsedMs": 6443,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 42,
+      "elapsedMs": 15595,
+      "deliveredAtTick": 930
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 44,
+      "elapsedMs": 7455,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "standard",
+      "attempt": 45,
+      "elapsedMs": 6480,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 46,
+      "elapsedMs": 15586,
+      "deliveredAtTick": 931
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 48,
+      "elapsedMs": 7635,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "standard",
+      "attempt": 49,
+      "elapsedMs": 6294,
+      "deliveredAtTick": 374
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 50,
+      "elapsedMs": 15678,
+      "deliveredAtTick": 932
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 52,
+      "elapsedMs": 7415,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "standard",
+      "attempt": 53,
+      "elapsedMs": 6371,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 54,
+      "elapsedMs": 15579,
+      "deliveredAtTick": 930
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 56,
+      "elapsedMs": 7548,
+      "deliveredAtTick": 378
+    },
+    {
+      "kind": "standard",
+      "attempt": 57,
+      "elapsedMs": 6347,
+      "deliveredAtTick": 378
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 58,
+      "elapsedMs": 15690,
+      "deliveredAtTick": 931
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 60,
+      "elapsedMs": 7509,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "standard",
+      "attempt": 61,
+      "elapsedMs": 6280,
+      "deliveredAtTick": 373
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 62,
+      "elapsedMs": 15742,
+      "deliveredAtTick": 930
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 64,
+      "elapsedMs": 7446,
+      "deliveredAtTick": 375
+    },
+    {
+      "kind": "standard",
+      "attempt": 65,
+      "elapsedMs": 6382,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 66,
+      "elapsedMs": 15706,
+      "deliveredAtTick": 930
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 68,
+      "elapsedMs": 7543,
+      "deliveredAtTick": 375
+    },
+    {
+      "kind": "standard",
+      "attempt": 69,
+      "elapsedMs": 6623,
+      "deliveredAtTick": 377
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 70,
+      "elapsedMs": 15599,
+      "deliveredAtTick": 930
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 72,
+      "elapsedMs": 7421,
+      "deliveredAtTick": 375
+    },
+    {
+      "kind": "standard",
+      "attempt": 73,
+      "elapsedMs": 6436,
+      "deliveredAtTick": 376
+    },
+    {
+      "kind": "missed-window",
+      "attempt": 74,
+      "elapsedMs": 15610,
+      "deliveredAtTick": 931
+    },
+    {
+      "kind": "fall-and-recover",
+      "attempt": 76,
+      "elapsedMs": 7457,
+      "deliveredAtTick": 374
+    }
+  ],
+  "browserErrors": [],
+  "firstIssue": null,
+  "status": "completed",
+  "evidenceScreenshot": "soak-end.png"
+}

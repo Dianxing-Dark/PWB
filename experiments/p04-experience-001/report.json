@@ -1,0 +1,245 @@
+{
+  "task": "P04",
+  "rubricVersion": "p04-experience-0.2",
+  "artifactVersion": "3702ca20283a3e57f82ada134c846dd123b93d2e1ba0e0fb2557fe6ce54f183d",
+  "gateStatus": "PASS",
+  "maximum": 100,
+  "totalInterval": [
+    56.5,
+    78.5
+  ],
+  "dimensions": {
+    "画面美观": {
+      "maximum": 30,
+      "interval": [
+        22.5,
+        22.5
+      ]
+    },
+    "核心好玩性": {
+      "maximum": 40,
+      "interval": [
+        14,
+        26
+      ]
+    },
+    "长时性": {
+      "maximum": 30,
+      "interval": [
+        20,
+        30
+      ]
+    }
+  },
+  "reviewer": "阿里云百炼 qwen4-max",
+  "limitations": "单版本、已知任务目标的旧试玩轨迹，由独立 API 会话重评。动态质感依据关键帧。主动续玩尚无独立试验数据。",
+  "shortReview": "最有意思的是 play-08.png 抓准 GATE OPEN 一气推箱过闸、到 play-12.png 交付的顺畅时机权衡；最拖慢节奏的是尝试1在 play-18.png 撞上闭门后，从 tick447 一路空等到 play-22.png（tick883）才见 play-23.png 开门，整轮几乎只能原地停滞。",
+  "rows": [
+    {
+      "id": "first-impression",
+      "dimension": "画面美观",
+      "name": "第一眼吸引力",
+      "weight": 10,
+      "scorer": "multimodal-judge",
+      "evidence": "开局原图。判断视觉焦点、构图以及想点开的理由。",
+      "anchors": {
+        "0": "构图缺少可辨认的焦点",
+        "2": "场景完整，第一眼吸引点较弱",
+        "4": "主体、空间和对比共同形成明确且有吸引力的视觉焦点"
+      },
+      "method": "开局原图。判断视觉焦点、构图以及想点开的理由。",
+      "level": 3,
+      "lower": 7.5,
+      "upper": 7.5,
+      "observed": "3/4。play-00.png 中低台、悬空升降台与高台闸门构成清晰的等距对角线，橙色警示条、绿色交付区与深色背景形成明确焦点，'Bridge the gap.' 标题直接点题，但主体偏小、整体色调偏灰使第一眼冲击略逊于满档。",
+      "sources": [
+        "experiments/p04-experience-001/play/play-00.png"
+      ]
+    },
+    {
+      "id": "art-coherence",
+      "dimension": "画面美观",
+      "name": "构图与风格",
+      "weight": 10,
+      "scorer": "multimodal-judge",
+      "evidence": "低台、运输中、高台对应截图。看灯光、材质、色彩和界面是否一致、有辨识度。",
+      "anchors": {
+        "0": "风格、布局或层次明显冲突",
+        "2": "主体风格统一，构图或材质细节较少",
+        "4": "各阶段呈现一致，具体细节形成可辨认的视觉主题"
+      },
+      "method": "低台、运输中、高台对应截图。看灯光、材质、色彩和界面是否一致、有辨识度。",
+      "level": 3,
+      "lower": 7.5,
+      "upper": 7.5,
+      "observed": "3/4。play-00.png、play-04.png、play-07.png 到 play-12.png 各阶段保持同一套青灰金属台面、橙色边缘条纹、琥珀色闸门与绿色交付垫配色，HUD 标签（LOW DOCK/HIGH DOCK、GATE CLOSED/OPEN、LIFT CYCLE）字体与描边风格统一，材质细节较简洁但主题可辨认。",
+      "sources": [
+        "experiments/p04-experience-001/play/play-00.png",
+        "experiments/p04-experience-001/play/play-04.png",
+        "experiments/p04-experience-001/play/play-07.png",
+        "experiments/p04-experience-001/play/play-12.png"
+      ]
+    },
+    {
+      "id": "motion-quality",
+      "dimension": "画面美观",
+      "name": "动态质感",
+      "weight": 10,
+      "scorer": "multimodal-judge",
+      "evidence": "时间对齐的升降台启停、货箱移动、过闸短片或密集连续帧。检查动作衔接、重量感与视觉反馈。",
+      "anchors": {
+        "0": "已观察到主要运动表现破损或明显跳变",
+        "2": "主要运动关系成立，衔接和表现较简洁",
+        "4": "启停、载荷与过闸反馈衔接连贯且有表现力"
+      },
+      "method": "时间对齐的升降台启停、货箱移动、过闸短片或密集连续帧。检查动作衔接、重量感与视觉反馈。",
+      "level": 3,
+      "lower": 7.5,
+      "upper": 7.5,
+      "observed": "3/4。play-02→04→06→07.png 显示升降台随 LIFT CYCLE 2.1→4.7s 平滑抬升且角色与货箱同步随行、投影随之位移，play-22→23.png 在 883→891 刻间闸门由 CLOSED 变 OPEN 并抬起、货箱被推过闸口，启停与过闸反馈衔接连贯，但缺少更密集的连续帧来验证重量感细节。",
+      "sources": [
+        "experiments/p04-experience-001/play/play-02.png",
+        "experiments/p04-experience-001/play/play-04.png",
+        "experiments/p04-experience-001/play/play-06.png",
+        "experiments/p04-experience-001/play/play-07.png",
+        "experiments/p04-experience-001/play/play-22.png",
+        "experiments/p04-experience-001/play/play-23.png"
+      ]
+    },
+    {
+      "id": "decisions-control",
+      "dimension": "核心好玩性",
+      "name": "选择与掌控感",
+      "weight": 16,
+      "scorer": "multimodal-judge",
+      "evidence": "比较同一推进阶段的两个合法时机或摆位选择，引用动作及其交付或过闸结果。",
+      "anchors": {
+        "0": "已验证的选择对推进结果没有影响",
+        "2": "一种可控选择会改变结果，取舍较少",
+        "4": "可感知的线索支持多种选择或清楚的时机权衡，变化带来不同结果"
+      },
+      "method": "比较同一推进阶段的两个合法时机或摆位选择，引用动作及其交付或过闸结果。",
+      "level": 2,
+      "lower": 8,
+      "upper": 8,
+      "observed": "2/4。同一 highDock 阶段，尝试0在 play-08.png（tick304）GATE OPEN 时按 D 顺利过闸交付，而尝试1在 play-18.png（tick447）GATE CLOSED 时按 D 被挡、cargoX 停在8.2，直到 play-23.png（tick891）门开才通过，说明推进时机这一可控选择会改变结果，但取舍基本只有等门开的单一维度。",
+      "sources": [
+        "experiments/p04-experience-001/play/play-08.png",
+        "experiments/p04-experience-001/play/play-18.png",
+        "experiments/p04-experience-001/play/play-23.png"
+      ]
+    },
+    {
+      "id": "pacing-challenge",
+      "dimension": "核心好玩性",
+      "name": "节奏与挑战",
+      "weight": 12,
+      "scorer": "multimodal-judge",
+      "evidence": "正常过门与错过后恢复两条轨迹。标注有效准备、纯等待、失败反馈和恢复时间。",
+      "anchors": {
+        "0": "核心挑战主要表现为无反馈的停滞",
+        "2": "挑战可理解且能继续，等待阶段参与感有限",
+        "4": "挑战有张力，等待能用于有效准备，反馈能帮助下一次推进"
+      },
+      "method": "正常过门与错过后恢复两条轨迹。标注有效准备、纯等待、失败反馈和恢复时间。",
+      "level": 2,
+      "lower": 6,
+      "upper": 6,
+      "observed": "2/4。错过后恢复轨迹清晰：play-18.png 撞闭门有 GATE CLOSED 与 LIFT CYCLE 反馈，随后 play-22.png（tick883）仍闭门纯等待、到 play-23.png（tick891）开门即过，挑战可理解且能继续，但 tick447→891 的整轮等待中玩家只能原地停滞，参与感有限。",
+      "sources": [
+        "experiments/p04-experience-001/play/play-18.png",
+        "experiments/p04-experience-001/play/play-22.png",
+        "experiments/p04-experience-001/play/play-23.png"
+      ]
+    },
+    {
+      "id": "learning-variation",
+      "dimension": "核心好玩性",
+      "name": "策略调整与进步",
+      "weight": 12,
+      "scorer": "multimodal-judge",
+      "evidence": "给出首次尝试和一次策略调整的前后对照，例如改变推箱时机后少等一轮，或改摆位后更容易过闸。",
+      "anchors": {
+        "0": "有效对照中看不到可练习的动作或可验证的进步",
+        "2": "有具体可练的动作，调整后的收益范围较窄",
+        "4": "有明确线索支持调整策略，且轨迹验证了可重复的进步或新的有效解法"
+      },
+      "method": "给出首次尝试和一次策略调整的前后对照，例如改变推箱时机后少等一轮，或改摆位后更容易过闸。",
+      "lower": 0,
+      "upper": 12,
+      "observed": "尝试1在 play-18.png 错过后仅按原路线等到下一轮，于 play-22.png→play-23.png 门开再推，缺少改变推箱时机或摆位的前后可比对照，无法判定有无可验证进步，证据不足。",
+      "sources": []
+    },
+    {
+      "id": "continuous-session",
+      "dimension": "长时性",
+      "name": "同会话运行",
+      "weight": 10,
+      "scorer": "script",
+      "formula": "10 × min(1, 有效稳定时长毫秒 / 600000)",
+      "method": "10 × min(1, 有效稳定时长毫秒 / 600000)",
+      "lower": 10,
+      "upper": 10,
+      "observed": "605.1 秒，首次异常 未观察到。",
+      "sources": [
+        "experiments/p04-experience-001/stability/p04-soak.json"
+      ]
+    },
+    {
+      "id": "repeated-delivery",
+      "dimension": "长时性",
+      "name": "标准交付重复",
+      "weight": 5,
+      "scorer": "script",
+      "formula": "5 × min(1, 验证成功的标准交付数 / 10)",
+      "method": "5 × min(1, 验证成功的标准交付数 / 10)",
+      "lower": 5,
+      "upper": 5,
+      "observed": "标准交付 19 次。",
+      "sources": [
+        "experiments/p04-experience-001/stability/p04-soak.json"
+      ]
+    },
+    {
+      "id": "repeated-recovery",
+      "dimension": "长时性",
+      "name": "偏离后恢复",
+      "weight": 5,
+      "scorer": "script",
+      "formula": "2.5 × min(1, 验证成功的错过窗口后交付数 / 10) + 2.5 × min(1, 验证成功的跌落重试后交付数 / 10)",
+      "method": "2.5 × min(1, 验证成功的错过窗口后交付数 / 10) + 2.5 × min(1, 验证成功的跌落重试后交付数 / 10)",
+      "lower": 5,
+      "upper": 5,
+      "observed": "错过窗口后交付 19 次，跌落后重试交付 19 次。",
+      "sources": [
+        "experiments/p04-experience-001/stability/p04-soak.json"
+      ]
+    },
+    {
+      "id": "optional-continuation",
+      "dimension": "长时性",
+      "name": "主动续玩比例",
+      "weight": 5,
+      "scorer": "script-from-player-trace",
+      "formula": "5 × 主动续玩的有效样本数 / 有效样本总数",
+      "method": "5 × 主动续玩的有效样本数 / 有效样本总数",
+      "lower": 0,
+      "upper": 5,
+      "observed": "缺少独立的自由续玩试验。",
+      "sources": []
+    },
+    {
+      "id": "optional-active-time",
+      "dimension": "长时性",
+      "name": "续玩有效时长",
+      "weight": 5,
+      "scorer": "script-from-player-trace",
+      "formula": "5 × 所有有效样本的平均 min(1, 各样本续玩有效时间毫秒 / 10000)，退出样本以 0 时长计入",
+      "method": "5 × 所有有效样本的平均 min(1, 各样本续玩有效时间毫秒 / 10000)，退出样本以 0 时长计入",
+      "lower": 0,
+      "upper": 5,
+      "observed": "缺少独立的自由续玩试验。",
+      "sources": []
+    }
+  ]
+}

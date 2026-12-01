@@ -1,0 +1,809 @@
+{
+  "schemaVersion": "pilot-0.1",
+  "recordKind": "run",
+  "taskId": "P04",
+  "runId": "submission",
+  "artifactVersion": "3702ca20283a3e57f82ada134c846dd123b93d2e1ba0e0fb2557fe6ce54f183d",
+  "evaluatorVersion": "951e0264429feba6c4f6b75e10a9c9cb11360c51678ca09c95d22684194cd90e",
+  "browserVersion": "158.0.8127.38",
+  "seed": null,
+  "cases": [
+    {
+      "caseId": "launch",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "launch/preflight.json",
+        "launch/entry.png",
+        "launch/trace.json"
+      ]
+    },
+    {
+      "caseId": "probe",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "probe/trace.json"
+      ]
+    },
+    {
+      "caseId": "platform_trajectory",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "platform_trajectory/trace.json"
+      ]
+    },
+    {
+      "caseId": "actual_support",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "actual_support/boarded-second-cycle.png",
+        "actual_support/upper-dock.png",
+        "actual_support/trace.json"
+      ]
+    },
+    {
+      "caseId": "no_remote_carry",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "no_remote_carry/before-departure.png",
+        "no_remote_carry/after-departure.png",
+        "no_remote_carry/trace.json"
+      ]
+    },
+    {
+      "caseId": "platform_feedback",
+      "status": "unverified",
+      "reason": "Review the boarding, transit and upper-dock frames.",
+      "evidenceRefs": [
+        "platform_feedback/low-dock.png",
+        "platform_feedback/lift-moving.png",
+        "platform_feedback/high-dock.png",
+        "platform_feedback/trace.json"
+      ]
+    },
+    {
+      "caseId": "blocked_outside_window",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "blocked_outside_window/gate-opening-approach.png",
+        "blocked_outside_window/trace.json"
+      ]
+    },
+    {
+      "caseId": "pass_during_window",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "pass_during_window/avatar-past-gate.png",
+        "pass_during_window/trace.json"
+      ]
+    },
+    {
+      "caseId": "blocks_when_closed_again",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "blocks_when_closed_again/gate-blocks-late-input.png",
+        "blocks_when_closed_again/avatar-past-gate.png",
+        "blocks_when_closed_again/trace.json"
+      ]
+    },
+    {
+      "caseId": "gate_feedback",
+      "status": "unverified",
+      "reason": "Review the closed, open and reclosed gate frames.",
+      "evidenceRefs": [
+        "gate_feedback/gate-before-window.png",
+        "gate_feedback/gate-in-window.png",
+        "gate_feedback/gate-after-window.png",
+        "gate_feedback/trace.json"
+      ]
+    },
+    {
+      "caseId": "cargo_motion",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "cargo_motion/cargo-boarded.png",
+        "cargo_motion/cargo-at-upper-dock.png",
+        "cargo_motion/trace.json"
+      ]
+    },
+    {
+      "caseId": "no_empty_delivery",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "no_empty_delivery/avatar-past-gate.png",
+        "no_empty_delivery/player-at-empty-delivery.png",
+        "no_empty_delivery/trace.json"
+      ]
+    },
+    {
+      "caseId": "deliver",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "deliver/cargo-boarded.png",
+        "deliver/in-motion.png",
+        "deliver/upper-dock.png",
+        "deliver/box-past-gate.png",
+        "deliver/delivery.png",
+        "deliver/trace.json"
+      ]
+    },
+    {
+      "caseId": "recover_and_deliver",
+      "status": "pass",
+      "reason": "Registered checks satisfied.",
+      "evidenceRefs": [
+        "recover_and_deliver/failure.png",
+        "recover_and_deliver/retry.png",
+        "recover_and_deliver/cargo-boarded.png",
+        "recover_and_deliver/in-motion.png",
+        "recover_and_deliver/upper-dock.png",
+        "recover_and_deliver/box-past-gate.png",
+        "recover_and_deliver/delivery.png",
+        "recover_and_deliver/trace.json"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "launch/preflight.json",
+      "evidenceType": "package_preflight",
+      "evidenceSource": "filesystem",
+      "storagePath": "launch/preflight.json",
+      "contentDigest": "a7e2ffc848d40b08e3b794998f34f108821d7f46296a26c1457841d08d16f032",
+      "browserMonotonicMs": null,
+      "simulationTick": null,
+      "sequenceIndex": 0
+    },
+    {
+      "id": "launch/entry.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "launch/entry.png",
+      "contentDigest": "17b18748f98c9937c39f68a5c73fc835990c8a558b014cc2cad1d290d94ece48",
+      "browserMonotonicMs": 67,
+      "simulationTick": 3,
+      "sequenceIndex": 1
+    },
+    {
+      "id": "launch/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "launch/trace.json",
+      "contentDigest": "827fd626ed1a0eaed5f236e24fbb3d5d7feecc5bed7ebe3f4ef8133e6e3639ad",
+      "browserMonotonicMs": 67,
+      "simulationTick": 3,
+      "sequenceIndex": 2
+    },
+    {
+      "id": "probe/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "probe/trace.json",
+      "contentDigest": "9b9ed3fd9336f40560661d5316f1afaae6559f718751f17a1af006d8842d8855",
+      "browserMonotonicMs": 97,
+      "simulationTick": 5,
+      "sequenceIndex": 3
+    },
+    {
+      "id": "platform_trajectory/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "platform_trajectory/trace.json",
+      "contentDigest": "909faae1bfebb644d909fde1dd204ed096426bf9d99028e08931c39916a95bc0",
+      "browserMonotonicMs": 20032,
+      "simulationTick": 1200,
+      "sequenceIndex": 4
+    },
+    {
+      "id": "actual_support/boarded-second-cycle.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "actual_support/boarded-second-cycle.png",
+      "contentDigest": "115c0201421a3502ee3f6c54deb31d1fb61fd434626f1fc5fc877648f294ca1a",
+      "browserMonotonicMs": 10387,
+      "simulationTick": 621,
+      "sequenceIndex": 5
+    },
+    {
+      "id": "actual_support/upper-dock.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "actual_support/upper-dock.png",
+      "contentDigest": "3c8a0015b5ffd53dd498be48a75eb225bdcfc316061e5adf64524a9012b355b5",
+      "browserMonotonicMs": 15525,
+      "simulationTick": 930,
+      "sequenceIndex": 6
+    },
+    {
+      "id": "actual_support/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "actual_support/trace.json",
+      "contentDigest": "530faf624269289470bfedcb1bc2788cc8b5c87edfb3506b445a19ac0f29fa83",
+      "browserMonotonicMs": 15525,
+      "simulationTick": 930,
+      "sequenceIndex": 7
+    },
+    {
+      "id": "no_remote_carry/before-departure.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "no_remote_carry/before-departure.png",
+      "contentDigest": "4b12ca2e0920a1bb9498996d2c896d04445e68eff8fdc823fb1cc4e07c2fd91e",
+      "browserMonotonicMs": 67,
+      "simulationTick": 120,
+      "sequenceIndex": 8
+    },
+    {
+      "id": "no_remote_carry/after-departure.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "no_remote_carry/after-departure.png",
+      "contentDigest": "f34e2001895f615c9ba1d4198d15d4b8fcb8db9fdbd17a7b464f5da038b76945",
+      "browserMonotonicMs": 1013,
+      "simulationTick": 177,
+      "sequenceIndex": 9
+    },
+    {
+      "id": "no_remote_carry/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "no_remote_carry/trace.json",
+      "contentDigest": "4ba8b946b6c5c08bfdd59cd7ad933bc55520ef7ccf852ef0e85006318cf7b65d",
+      "browserMonotonicMs": 1013,
+      "simulationTick": 177,
+      "sequenceIndex": 10
+    },
+    {
+      "id": "platform_feedback/low-dock.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "platform_feedback/low-dock.png",
+      "contentDigest": "115c0201421a3502ee3f6c54deb31d1fb61fd434626f1fc5fc877648f294ca1a",
+      "browserMonotonicMs": 387,
+      "simulationTick": 21,
+      "sequenceIndex": 11
+    },
+    {
+      "id": "platform_feedback/lift-moving.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "platform_feedback/lift-moving.png",
+      "contentDigest": "50dcbdd7fbda4cbf868bf99f1fcd944fb50ee34547e7117012ba125e968bbca8",
+      "browserMonotonicMs": 3205,
+      "simulationTick": 190,
+      "sequenceIndex": 12
+    },
+    {
+      "id": "platform_feedback/high-dock.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "platform_feedback/high-dock.png",
+      "contentDigest": "70a3bf05eea4ddc9fd4e953bf4f9c118880868513263a1e3c3ae325076a30aa2",
+      "browserMonotonicMs": 4567,
+      "simulationTick": 272,
+      "sequenceIndex": 13
+    },
+    {
+      "id": "platform_feedback/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "platform_feedback/trace.json",
+      "contentDigest": "5beb3cf5ae40dcec49e39fd5a07256a81312732a15b5fc021c0da7c8e901c693",
+      "browserMonotonicMs": 4567,
+      "simulationTick": 272,
+      "sequenceIndex": 14
+    },
+    {
+      "id": "blocked_outside_window/gate-opening-approach.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "blocked_outside_window/gate-opening-approach.png",
+      "contentDigest": "b3b75dc4ed8d864e75446f5a6ec63d9882c93c975213ba33c57dfdceb338b25e",
+      "browserMonotonicMs": 355,
+      "simulationTick": 295,
+      "sequenceIndex": 15
+    },
+    {
+      "id": "blocked_outside_window/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "blocked_outside_window/trace.json",
+      "contentDigest": "726f376894bf139a10a63a7d613f1d93de23003978e086dff83bae4fe65bd84a",
+      "browserMonotonicMs": 355,
+      "simulationTick": 295,
+      "sequenceIndex": 16
+    },
+    {
+      "id": "pass_during_window/avatar-past-gate.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "pass_during_window/avatar-past-gate.png",
+      "contentDigest": "0bc53b69ad61c79ef552c9d72535e10d7ed61cf92520474c17e7c04d3fe8f7cb",
+      "browserMonotonicMs": 515,
+      "simulationTick": 304,
+      "sequenceIndex": 17
+    },
+    {
+      "id": "pass_during_window/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "pass_during_window/trace.json",
+      "contentDigest": "c362e4413255d26fdd61614672c054c144af5ae978cfc50fd923ea1171e47075",
+      "browserMonotonicMs": 515,
+      "simulationTick": 304,
+      "sequenceIndex": 18
+    },
+    {
+      "id": "blocks_when_closed_again/gate-blocks-late-input.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "blocks_when_closed_again/gate-blocks-late-input.png",
+      "contentDigest": "0e3c918352d44e70161f353f1685a08c341444fa6be69acde48f8ce9d8601924",
+      "browserMonotonicMs": 979,
+      "simulationTick": 459,
+      "sequenceIndex": 19
+    },
+    {
+      "id": "blocks_when_closed_again/avatar-past-gate.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "blocks_when_closed_again/avatar-past-gate.png",
+      "contentDigest": "69b39531e4440040525b8cf84940eaddbf71253dacf284b8e2a9b363abb2b44c",
+      "browserMonotonicMs": 8373,
+      "simulationTick": 903,
+      "sequenceIndex": 20
+    },
+    {
+      "id": "blocks_when_closed_again/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "blocks_when_closed_again/trace.json",
+      "contentDigest": "67cbcd21e905cd30bd6d5299216233837105ff0678e359cccdbf2b14984f5381",
+      "browserMonotonicMs": 8373,
+      "simulationTick": 903,
+      "sequenceIndex": 21
+    },
+    {
+      "id": "gate_feedback/gate-before-window.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "gate_feedback/gate-before-window.png",
+      "contentDigest": "2a48c0678e461d88786ade0d4d4f3f93797791705dcd5fcbe84928fdf16e6427",
+      "browserMonotonicMs": 67,
+      "simulationTick": 277,
+      "sequenceIndex": 22
+    },
+    {
+      "id": "gate_feedback/gate-in-window.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "gate_feedback/gate-in-window.png",
+      "contentDigest": "57c44ba94afea49e6cb0d7a7f3a3152da25801f9fd92549cdeb19656ec5a689e",
+      "browserMonotonicMs": 229,
+      "simulationTick": 287,
+      "sequenceIndex": 23
+    },
+    {
+      "id": "gate_feedback/gate-after-window.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "gate_feedback/gate-after-window.png",
+      "contentDigest": "31cc02f9dad60b9bfc8a1466b475caa72d5d04cec8421388c8c5a9a822a4d4ca",
+      "browserMonotonicMs": 2231,
+      "simulationTick": 407,
+      "sequenceIndex": 24
+    },
+    {
+      "id": "gate_feedback/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "gate_feedback/trace.json",
+      "contentDigest": "9c0c87fc89005314a1862c92d55481d8ba8fa37b58c2d731ec7a839a37f34b8d",
+      "browserMonotonicMs": 2231,
+      "simulationTick": 407,
+      "sequenceIndex": 25
+    },
+    {
+      "id": "cargo_motion/cargo-boarded.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "cargo_motion/cargo-boarded.png",
+      "contentDigest": "54f3ea02762c89c7845807f4bb18b759d90594a09d789333c15ed8bdc29efde8",
+      "browserMonotonicMs": 691,
+      "simulationTick": 40,
+      "sequenceIndex": 26
+    },
+    {
+      "id": "cargo_motion/cargo-at-upper-dock.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "cargo_motion/cargo-at-upper-dock.png",
+      "contentDigest": "62854bf66a7052893157ec446960f26a1e2e7d09c26485b50ebc1b4c2d42721a",
+      "browserMonotonicMs": 4565,
+      "simulationTick": 272,
+      "sequenceIndex": 27
+    },
+    {
+      "id": "cargo_motion/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "cargo_motion/trace.json",
+      "contentDigest": "a29116dc82f207a3c6aa5cac85a536aa3fb74df39aab47bbc405ac2a0c149053",
+      "browserMonotonicMs": 4565,
+      "simulationTick": 272,
+      "sequenceIndex": 28
+    },
+    {
+      "id": "no_empty_delivery/avatar-past-gate.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "no_empty_delivery/avatar-past-gate.png",
+      "contentDigest": "0bc53b69ad61c79ef552c9d72535e10d7ed61cf92520474c17e7c04d3fe8f7cb",
+      "browserMonotonicMs": 515,
+      "simulationTick": 304,
+      "sequenceIndex": 29
+    },
+    {
+      "id": "no_empty_delivery/player-at-empty-delivery.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "no_empty_delivery/player-at-empty-delivery.png",
+      "contentDigest": "934b0735207b018cb2956c832c737160a992b939bc10ef48d67bfda6c3ce37ff",
+      "browserMonotonicMs": 1045,
+      "simulationTick": 336,
+      "sequenceIndex": 30
+    },
+    {
+      "id": "no_empty_delivery/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "no_empty_delivery/trace.json",
+      "contentDigest": "db9f52796488f150ac95cb468ba31c201b83c505af5a8ffb89592254d6559389",
+      "browserMonotonicMs": 1045,
+      "simulationTick": 336,
+      "sequenceIndex": 31
+    },
+    {
+      "id": "deliver/cargo-boarded.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "deliver/cargo-boarded.png",
+      "contentDigest": "54f3ea02762c89c7845807f4bb18b759d90594a09d789333c15ed8bdc29efde8",
+      "browserMonotonicMs": 691,
+      "simulationTick": 41,
+      "sequenceIndex": 32
+    },
+    {
+      "id": "deliver/in-motion.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "deliver/in-motion.png",
+      "contentDigest": "478367b35fbad06361e5c663599c52df9fe6de8d17d9302d1b6f85a28e764118",
+      "browserMonotonicMs": 3125,
+      "simulationTick": 187,
+      "sequenceIndex": 33
+    },
+    {
+      "id": "deliver/upper-dock.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "deliver/upper-dock.png",
+      "contentDigest": "a8146d179ce89c159f8efbf90dfc5ba05996cb3b014d07fc16682e34871f8cae",
+      "browserMonotonicMs": 5511,
+      "simulationTick": 330,
+      "sequenceIndex": 34
+    },
+    {
+      "id": "deliver/box-past-gate.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "deliver/box-past-gate.png",
+      "contentDigest": "2e51f41ecec5592e2368aec2ee34b2c0beffc8ddc06be4ebcf9618afad3b1c64",
+      "browserMonotonicMs": 5881,
+      "simulationTick": 352,
+      "sequenceIndex": 35
+    },
+    {
+      "id": "deliver/delivery.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "deliver/delivery.png",
+      "contentDigest": "610f6cab670b270eaea9d7a30ffe6b888ccc5f47da88e2f2b97e92b76676317d",
+      "browserMonotonicMs": 6379,
+      "simulationTick": 380,
+      "sequenceIndex": 36
+    },
+    {
+      "id": "deliver/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "deliver/trace.json",
+      "contentDigest": "f39175d0fd25f4d5c5ed00f85067231b85daed54a222ba5527eef076314bed94",
+      "browserMonotonicMs": 6379,
+      "simulationTick": 380,
+      "sequenceIndex": 37
+    },
+    {
+      "id": "recover_and_deliver/failure.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "recover_and_deliver/failure.png",
+      "contentDigest": "923ad7027516fe8a2ade3a0890cbef16fe0178915c555e693e853cb24224c106",
+      "browserMonotonicMs": 1288,
+      "simulationTick": 68,
+      "sequenceIndex": 38
+    },
+    {
+      "id": "recover_and_deliver/retry.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "recover_and_deliver/retry.png",
+      "contentDigest": "8fd0470fd546a70e47a25caa2d8ea98960e64ea0800a1f03d42b4852b65a61f6",
+      "browserMonotonicMs": 1322,
+      "simulationTick": 2,
+      "sequenceIndex": 39
+    },
+    {
+      "id": "recover_and_deliver/cargo-boarded.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "recover_and_deliver/cargo-boarded.png",
+      "contentDigest": "54f3ea02762c89c7845807f4bb18b759d90594a09d789333c15ed8bdc29efde8",
+      "browserMonotonicMs": 1980,
+      "simulationTick": 41,
+      "sequenceIndex": 40
+    },
+    {
+      "id": "recover_and_deliver/in-motion.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "recover_and_deliver/in-motion.png",
+      "contentDigest": "478367b35fbad06361e5c663599c52df9fe6de8d17d9302d1b6f85a28e764118",
+      "browserMonotonicMs": 4414,
+      "simulationTick": 187,
+      "sequenceIndex": 41
+    },
+    {
+      "id": "recover_and_deliver/upper-dock.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "recover_and_deliver/upper-dock.png",
+      "contentDigest": "a8146d179ce89c159f8efbf90dfc5ba05996cb3b014d07fc16682e34871f8cae",
+      "browserMonotonicMs": 6784,
+      "simulationTick": 330,
+      "sequenceIndex": 42
+    },
+    {
+      "id": "recover_and_deliver/box-past-gate.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "recover_and_deliver/box-past-gate.png",
+      "contentDigest": "2e51f41ecec5592e2368aec2ee34b2c0beffc8ddc06be4ebcf9618afad3b1c64",
+      "browserMonotonicMs": 7138,
+      "simulationTick": 352,
+      "sequenceIndex": 43
+    },
+    {
+      "id": "recover_and_deliver/delivery.png",
+      "evidenceType": "event_aligned_frame",
+      "evidenceSource": "chromium",
+      "storagePath": "recover_and_deliver/delivery.png",
+      "contentDigest": "610f6cab670b270eaea9d7a30ffe6b888ccc5f47da88e2f2b97e92b76676317d",
+      "browserMonotonicMs": 7652,
+      "simulationTick": 380,
+      "sequenceIndex": 44
+    },
+    {
+      "id": "recover_and_deliver/trace.json",
+      "evidenceType": "case_trace",
+      "evidenceSource": "chromium_and_runtime",
+      "storagePath": "recover_and_deliver/trace.json",
+      "contentDigest": "3e0a6d733752994a201534774635d2a69a3b0d2958b2fa46001bf03208cec3af",
+      "browserMonotonicMs": 7652,
+      "simulationTick": 380,
+      "sequenceIndex": 45
+    }
+  ],
+  "casePlan": [
+    {
+      "id": "launch",
+      "stage": "prerequisite",
+      "priority": "P0",
+      "family": "prerequisites"
+    },
+    {
+      "id": "probe",
+      "stage": "prerequisite",
+      "priority": "P0",
+      "family": "prerequisites"
+    },
+    {
+      "id": "platform_trajectory",
+      "stage": "functional",
+      "priority": "P1",
+      "family": "platform-motion",
+      "caseType": "positive"
+    },
+    {
+      "id": "actual_support",
+      "stage": "functional",
+      "priority": "P1",
+      "family": "platform-carry",
+      "caseType": "positive"
+    },
+    {
+      "id": "no_remote_carry",
+      "stage": "functional",
+      "priority": "P1",
+      "family": "platform-carry",
+      "caseType": "negative"
+    },
+    {
+      "id": "platform_feedback",
+      "stage": "visual",
+      "priority": "P2",
+      "family": "platform-feedback",
+      "caseType": "positive"
+    },
+    {
+      "id": "blocked_outside_window",
+      "stage": "functional",
+      "priority": "P1",
+      "family": "gate-window",
+      "caseType": "negative"
+    },
+    {
+      "id": "pass_during_window",
+      "stage": "functional",
+      "priority": "P1",
+      "family": "gate-window",
+      "caseType": "positive"
+    },
+    {
+      "id": "blocks_when_closed_again",
+      "stage": "functional",
+      "priority": "P1",
+      "family": "gate-window",
+      "caseType": "boundary"
+    },
+    {
+      "id": "gate_feedback",
+      "stage": "visual",
+      "priority": "P2",
+      "family": "gate-feedback",
+      "caseType": "positive"
+    },
+    {
+      "id": "cargo_motion",
+      "stage": "functional",
+      "priority": "P1",
+      "family": "cargo-carry",
+      "caseType": "positive"
+    },
+    {
+      "id": "no_empty_delivery",
+      "stage": "functional",
+      "priority": "P1",
+      "family": "cargo-delivery",
+      "caseType": "negative"
+    },
+    {
+      "id": "deliver",
+      "stage": "journey",
+      "priority": "P1",
+      "family": "player-journey",
+      "caseType": "positive"
+    },
+    {
+      "id": "recover_and_deliver",
+      "stage": "journey",
+      "priority": "P1",
+      "family": "player-journey",
+      "caseType": "recovery"
+    }
+  ],
+  "requiredJourneyCases": [
+    "deliver",
+    "recover_and_deliver"
+  ],
+  "summary": {
+    "strictTaskSuccess": true,
+    "functionalInterval": [
+      1,
+      1
+    ],
+    "functionalCoverage": 1,
+    "visualCoverage": 0,
+    "journeys": {
+      "passed": 2,
+      "planned": 2
+    },
+    "stages": {
+      "buildAndLaunch": {
+        "planned": 2,
+        "passed": 2,
+        "failed": 0,
+        "blocked": 0,
+        "unverified": 0,
+        "verifiedPassRate": 1
+      },
+      "functionalChecks": {
+        "planned": 8,
+        "passed": 8,
+        "failed": 0,
+        "blocked": 0,
+        "unverified": 0,
+        "verifiedPassRate": 1
+      },
+      "functionalByCaseType": {
+        "positive": {
+          "planned": 4,
+          "passed": 4,
+          "failed": 0,
+          "blocked": 0,
+          "unverified": 0,
+          "verifiedPassRate": 1
+        },
+        "negative": {
+          "planned": 3,
+          "passed": 3,
+          "failed": 0,
+          "blocked": 0,
+          "unverified": 0,
+          "verifiedPassRate": 1
+        },
+        "boundary": {
+          "planned": 1,
+          "passed": 1,
+          "failed": 0,
+          "blocked": 0,
+          "unverified": 0,
+          "verifiedPassRate": 1
+        },
+        "recovery": {
+          "planned": 0,
+          "passed": 0,
+          "failed": 0,
+          "blocked": 0,
+          "unverified": 0,
+          "verifiedPassRate": null
+        }
+      },
+      "scriptedPlaythrough": {
+        "planned": 2,
+        "passed": 2,
+        "failed": 0,
+        "blocked": 0,
+        "unverified": 0,
+        "verifiedPassRate": 1
+      },
+      "visualFeedback": {
+        "planned": 2,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 0,
+        "unverified": 2,
+        "verifiedPassRate": null
+      },
+      "completenessAndRecovery": {
+        "planned": 3,
+        "passed": 3,
+        "failed": 0,
+        "blocked": 0,
+        "unverified": 0,
+        "verifiedPassRate": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "artifactVersion": "3702ca20283a3e57f82ada134c846dd123b93d2e1ba0e0fb2557fe6ce54f183d",
+  "rubricVersion": "p04-experience-0.2",
+  "reviewer": "阿里云百炼 qwen4-max",
+  "promptVersion": "p04-dashscope-2",
+  "limitations": "单版本、已知任务目标的旧试玩轨迹，由独立 API 会话重评。动态质感依据关键帧。主动续玩尚无独立试验数据。",
+  "items": [
+    {
+      "id": "first-impression",
+      "level": 3,
+      "frames": [
+        "play-00.png"
+      ],
+      "reason": "play-00.png 中低台、悬空升降台与高台闸门构成清晰的等距对角线，橙色警示条、绿色交付区与深色背景形成明确焦点，'Bridge the gap.' 标题直接点题，但主体偏小、整体色调偏灰使第一眼冲击略逊于满档。"
+    },
+    {
+      "id": "art-coherence",
+      "level": 3,
+      "frames": [
+        "play-00.png",
+        "play-04.png",
+        "play-07.png",
+        "play-12.png"
+      ],
+      "reason": "play-00.png、play-04.png、play-07.png 到 play-12.png 各阶段保持同一套青灰金属台面、橙色边缘条纹、琥珀色闸门与绿色交付垫配色，HUD 标签（LOW DOCK/HIGH DOCK、GATE CLOSED/OPEN、LIFT CYCLE）字体与描边风格统一，材质细节较简洁但主题可辨认。"
+    },
+    {
+      "id": "motion-quality",
+      "level": 3,
+      "frames": [
+        "play-02.png",
+        "play-04.png",
+        "play-06.png",
+        "play-07.png",
+        "play-22.png",
+        "play-23.png"
+      ],
+      "reason": "play-02→04→06→07.png 显示升降台随 LIFT CYCLE 2.1→4.7s 平滑抬升且角色与货箱同步随行、投影随之位移，play-22→23.png 在 883→891 刻间闸门由 CLOSED 变 OPEN 并抬起、货箱被推过闸口，启停与过闸反馈衔接连贯，但缺少更密集的连续帧来验证重量感细节。"
+    },
+    {
+      "id": "decisions-control",
+      "level": 2,
+      "frames": [
+        "play-08.png",
+        "play-18.png",
+        "play-23.png"
+      ],
+      "reason": "同一 highDock 阶段，尝试0在 play-08.png（tick304）GATE OPEN 时按 D 顺利过闸交付，而尝试1在 play-18.png（tick447）GATE CLOSED 时按 D 被挡、cargoX 停在8.2，直到 play-23.png（tick891）门开才通过，说明推进时机这一可控选择会改变结果，但取舍基本只有等门开的单一维度。"
+    },
+    {
+      "id": "pacing-challenge",
+      "level": 2,
+      "frames": [
+        "play-18.png",
+        "play-22.png",
+        "play-23.png"
+      ],
+      "reason": "错过后恢复轨迹清晰：play-18.png 撞闭门有 GATE CLOSED 与 LIFT CYCLE 反馈，随后 play-22.png（tick883）仍闭门纯等待、到 play-23.png（tick891）开门即过，挑战可理解且能继续，但 tick447→891 的整轮等待中玩家只能原地停滞，参与感有限。"
+    }
+  ],
+  "unknownItems": [
+    {
+      "id": "learning-variation",
+      "level": null,
+      "frames": [
+        "play-18.png",
+        "play-22.png",
+        "play-23.png"
+      ],
+      "reason": "尝试1在 play-18.png 错过后仅按原路线等到下一轮，于 play-22.png→play-23.png 门开再推，缺少改变推箱时机或摆位的前后可比对照，无法判定有无可验证进步，证据不足。"
+    }
+  ],
+  "shortReview": "最有意思的是 play-08.png 抓准 GATE OPEN 一气推箱过闸、到 play-12.png 交付的顺畅时机权衡；最拖慢节奏的是尝试1在 play-18.png 撞上闭门后，从 tick447 一路空等到 play-22.png（tick883）才见 play-23.png 开门，整轮几乎只能原地停滞。",
+  "requests": [
+    {
+      "dimension": "visual-appeal",
+      "model": "qwen4-max",
+      "usage": {
+        "prompt_tokens": 6603,
+        "total_tokens": 7098,
+        "completion_tokens": 495,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 5296,
+          "text_tokens": 1307
+        },
+        "completion_tokens_details": {}
+      },
+      "frames": [
+        "play-00.png",
+        "play-02.png",
+        "play-04.png",
+        "play-06.png",
+        "play-07.png",
+        "play-12.png",
+        "play-22.png",
+        "play-23.png"
+      ]
+    },
+    {
+      "dimension": "core-fun",
+      "model": "qwen4-max",
+      "usage": {
+        "prompt_tokens": 8783,
+        "total_tokens": 9232,
+        "completion_tokens": 449,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 5296,
+          "text_tokens": 3487
+        },
+        "completion_tokens_details": {}
+      },
+      "frames": [
+        "play-00.png",
+        "play-01.png",
+        "play-08.png",
+        "play-12.png",
+        "play-18.png",
+        "play-22.png",
+        "play-23.png",
+        "play-25.png"
+      ]
+    }
+  ]
+}

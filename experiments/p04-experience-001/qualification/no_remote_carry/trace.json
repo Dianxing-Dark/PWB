@@ -1,0 +1,2343 @@
+{
+  "caseId": "no_remote_carry",
+  "scenarioId": "adjacent_low_ledge",
+  "trace": [
+    {
+      "attemptId": 0,
+      "tick": 0,
+      "platform": {
+        "position": [
+          -2.5,
+          0,
+          0
+        ],
+        "phase": "lowDock",
+        "phaseTick": 0
+      },
+      "avatar": {
+        "position": [
+          -7,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 1
+    },
+    {
+      "attemptId": 0,
+      "tick": 0,
+      "platform": {
+        "position": [
+          -2.5,
+          0,
+          0
+        ],
+        "phase": "lowDock",
+        "phaseTick": 0
+      },
+      "avatar": {
+        "position": [
+          -7,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 1
+    },
+    {
+      "attemptId": 0,
+      "tick": 0,
+      "platform": {
+        "position": [
+          -2.5,
+          0,
+          0
+        ],
+        "phase": "lowDock",
+        "phaseTick": 0
+      },
+      "avatar": {
+        "position": [
+          -7,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 17
+    },
+    {
+      "attemptId": 0,
+      "tick": 1,
+      "platform": {
+        "position": [
+          -2.5,
+          0,
+          0
+        ],
+        "phase": "lowDock",
+        "phaseTick": 1
+      },
+      "avatar": {
+        "position": [
+          -7,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 33
+    },
+    {
+      "attemptId": 1,
+      "tick": 118,
+      "platform": {
+        "position": [
+          -2.5,
+          0,
+          0
+        ],
+        "phase": "lowDock",
+        "phaseTick": 118
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 33
+    },
+    {
+      "attemptId": 1,
+      "tick": 118,
+      "platform": {
+        "position": [
+          -2.5,
+          0,
+          0
+        ],
+        "phase": "lowDock",
+        "phaseTick": 118
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 33
+    },
+    {
+      "attemptId": 1,
+      "tick": 120,
+      "platform": {
+        "position": [
+          -2.5,
+          0,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 120
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 67
+    },
+    {
+      "attemptId": 1,
+      "tick": 120,
+      "platform": {
+        "position": [
+          -2.5,
+          0,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 120
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 67
+    },
+    {
+      "attemptId": 1,
+      "tick": 121,
+      "platform": {
+        "position": [
+          -2.453333333333333,
+          0.02266666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 121
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 83
+    },
+    {
+      "attemptId": 1,
+      "tick": 122,
+      "platform": {
+        "position": [
+          -2.4066666666666667,
+          0.04533333333333334,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 122
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 99
+    },
+    {
+      "attemptId": 1,
+      "tick": 123,
+      "platform": {
+        "position": [
+          -2.36,
+          0.068,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 123
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 115
+    },
+    {
+      "attemptId": 1,
+      "tick": 124,
+      "platform": {
+        "position": [
+          -2.3133333333333335,
+          0.09066666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 124
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 131
+    },
+    {
+      "attemptId": 1,
+      "tick": 125,
+      "platform": {
+        "position": [
+          -2.2666666666666666,
+          0.11333333333333333,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 125
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 147
+    },
+    {
+      "attemptId": 1,
+      "tick": 126,
+      "platform": {
+        "position": [
+          -2.2199999999999998,
+          0.136,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 126
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 163
+    },
+    {
+      "attemptId": 1,
+      "tick": 127,
+      "platform": {
+        "position": [
+          -2.1733333333333333,
+          0.15866666666666668,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 127
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 179
+    },
+    {
+      "attemptId": 1,
+      "tick": 128,
+      "platform": {
+        "position": [
+          -2.1266666666666665,
+          0.18133333333333335,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 128
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 195
+    },
+    {
+      "attemptId": 1,
+      "tick": 129,
+      "platform": {
+        "position": [
+          -2.08,
+          0.204,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 129
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 211
+    },
+    {
+      "attemptId": 1,
+      "tick": 130,
+      "platform": {
+        "position": [
+          -2.033333333333333,
+          0.22666666666666666,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 130
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 227
+    },
+    {
+      "attemptId": 1,
+      "tick": 131,
+      "platform": {
+        "position": [
+          -1.9866666666666668,
+          0.24933333333333332,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 131
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 243
+    },
+    {
+      "attemptId": 1,
+      "tick": 132,
+      "platform": {
+        "position": [
+          -1.94,
+          0.272,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 132
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 259
+    },
+    {
+      "attemptId": 1,
+      "tick": 133,
+      "platform": {
+        "position": [
+          -1.8933333333333333,
+          0.2946666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 133
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 275
+    },
+    {
+      "attemptId": 1,
+      "tick": 134,
+      "platform": {
+        "position": [
+          -1.8466666666666667,
+          0.31733333333333336,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 134
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 291
+    },
+    {
+      "attemptId": 1,
+      "tick": 135,
+      "platform": {
+        "position": [
+          -1.7999999999999998,
+          0.34,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 135
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 307
+    },
+    {
+      "attemptId": 1,
+      "tick": 136,
+      "platform": {
+        "position": [
+          -1.7533333333333334,
+          0.3626666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 136
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 323
+    },
+    {
+      "attemptId": 1,
+      "tick": 137,
+      "platform": {
+        "position": [
+          -1.7066666666666666,
+          0.3853333333333333,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 137
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 339
+    },
+    {
+      "attemptId": 1,
+      "tick": 138,
+      "platform": {
+        "position": [
+          -1.6600000000000001,
+          0.408,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 138
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 355
+    },
+    {
+      "attemptId": 1,
+      "tick": 139,
+      "platform": {
+        "position": [
+          -1.6133333333333333,
+          0.4306666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 139
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 371
+    },
+    {
+      "attemptId": 1,
+      "tick": 139,
+      "platform": {
+        "position": [
+          -1.6133333333333333,
+          0.4306666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 139
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 387
+    },
+    {
+      "attemptId": 1,
+      "tick": 140,
+      "platform": {
+        "position": [
+          -1.5666666666666667,
+          0.4533333333333333,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 140
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 403
+    },
+    {
+      "attemptId": 1,
+      "tick": 141,
+      "platform": {
+        "position": [
+          -1.52,
+          0.47600000000000003,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 141
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 419
+    },
+    {
+      "attemptId": 1,
+      "tick": 142,
+      "platform": {
+        "position": [
+          -1.4733333333333334,
+          0.49866666666666665,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 142
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 435
+    },
+    {
+      "attemptId": 1,
+      "tick": 143,
+      "platform": {
+        "position": [
+          -1.4266666666666667,
+          0.5213333333333333,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 143
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 451
+    },
+    {
+      "attemptId": 1,
+      "tick": 144,
+      "platform": {
+        "position": [
+          -1.38,
+          0.544,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 144
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 467
+    },
+    {
+      "attemptId": 1,
+      "tick": 145,
+      "platform": {
+        "position": [
+          -1.3333333333333335,
+          0.5666666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 145
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 483
+    },
+    {
+      "attemptId": 1,
+      "tick": 146,
+      "platform": {
+        "position": [
+          -1.2866666666666666,
+          0.5893333333333334,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 146
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 499
+    },
+    {
+      "attemptId": 1,
+      "tick": 147,
+      "platform": {
+        "position": [
+          -1.24,
+          0.612,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 147
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 515
+    },
+    {
+      "attemptId": 1,
+      "tick": 148,
+      "platform": {
+        "position": [
+          -1.1933333333333334,
+          0.6346666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 148
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 531
+    },
+    {
+      "attemptId": 1,
+      "tick": 149,
+      "platform": {
+        "position": [
+          -1.1466666666666667,
+          0.6573333333333333,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 149
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 547
+    },
+    {
+      "attemptId": 1,
+      "tick": 150,
+      "platform": {
+        "position": [
+          -1.0999999999999999,
+          0.68,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 150
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 563
+    },
+    {
+      "attemptId": 1,
+      "tick": 151,
+      "platform": {
+        "position": [
+          -1.0533333333333332,
+          0.7026666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 151
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 579
+    },
+    {
+      "attemptId": 1,
+      "tick": 152,
+      "platform": {
+        "position": [
+          -1.0066666666666666,
+          0.7253333333333334,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 152
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 595
+    },
+    {
+      "attemptId": 1,
+      "tick": 153,
+      "platform": {
+        "position": [
+          -0.96,
+          0.748,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 153
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 611
+    },
+    {
+      "attemptId": 1,
+      "tick": 154,
+      "platform": {
+        "position": [
+          -0.9133333333333333,
+          0.7706666666666666,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 154
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 627
+    },
+    {
+      "attemptId": 1,
+      "tick": 155,
+      "platform": {
+        "position": [
+          -0.8666666666666667,
+          0.7933333333333333,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 155
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 643
+    },
+    {
+      "attemptId": 1,
+      "tick": 156,
+      "platform": {
+        "position": [
+          -0.8200000000000001,
+          0.816,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 156
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 659
+    },
+    {
+      "attemptId": 1,
+      "tick": 157,
+      "platform": {
+        "position": [
+          -0.7733333333333332,
+          0.8386666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 157
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 675
+    },
+    {
+      "attemptId": 1,
+      "tick": 158,
+      "platform": {
+        "position": [
+          -0.7266666666666666,
+          0.8613333333333334,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 158
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 691
+    },
+    {
+      "attemptId": 1,
+      "tick": 159,
+      "platform": {
+        "position": [
+          -0.6799999999999999,
+          0.884,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 159
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 707
+    },
+    {
+      "attemptId": 1,
+      "tick": 160,
+      "platform": {
+        "position": [
+          -0.6333333333333333,
+          0.9066666666666666,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 160
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 723
+    },
+    {
+      "attemptId": 1,
+      "tick": 161,
+      "platform": {
+        "position": [
+          -0.5866666666666669,
+          0.9293333333333332,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 161
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 739
+    },
+    {
+      "attemptId": 1,
+      "tick": 162,
+      "platform": {
+        "position": [
+          -0.5399999999999998,
+          0.9520000000000001,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 162
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 755
+    },
+    {
+      "attemptId": 1,
+      "tick": 163,
+      "platform": {
+        "position": [
+          -0.4933333333333332,
+          0.9746666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 163
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 771
+    },
+    {
+      "attemptId": 1,
+      "tick": 163,
+      "platform": {
+        "position": [
+          -0.4933333333333332,
+          0.9746666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 163
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 787
+    },
+    {
+      "attemptId": 1,
+      "tick": 164,
+      "platform": {
+        "position": [
+          -0.44666666666666677,
+          0.9973333333333333,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 164
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 803
+    },
+    {
+      "attemptId": 1,
+      "tick": 165,
+      "platform": {
+        "position": [
+          -0.3999999999999999,
+          1.02,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 165
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 819
+    },
+    {
+      "attemptId": 1,
+      "tick": 166,
+      "platform": {
+        "position": [
+          -0.3533333333333335,
+          1.0426666666666666,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 166
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 835
+    },
+    {
+      "attemptId": 1,
+      "tick": 167,
+      "platform": {
+        "position": [
+          -0.30666666666666664,
+          1.0653333333333335,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 167
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 851
+    },
+    {
+      "attemptId": 1,
+      "tick": 168,
+      "platform": {
+        "position": [
+          -0.2599999999999998,
+          1.088,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 168
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 867
+    },
+    {
+      "attemptId": 1,
+      "tick": 169,
+      "platform": {
+        "position": [
+          -0.21333333333333337,
+          1.1106666666666667,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 169
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 883
+    },
+    {
+      "attemptId": 1,
+      "tick": 170,
+      "platform": {
+        "position": [
+          -0.16666666666666696,
+          1.1333333333333333,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 170
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 899
+    },
+    {
+      "attemptId": 1,
+      "tick": 171,
+      "platform": {
+        "position": [
+          -0.11999999999999966,
+          1.1560000000000001,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 171
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 915
+    },
+    {
+      "attemptId": 1,
+      "tick": 172,
+      "platform": {
+        "position": [
+          -0.07333333333333325,
+          1.1786666666666668,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 172
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 931
+    },
+    {
+      "attemptId": 1,
+      "tick": 173,
+      "platform": {
+        "position": [
+          -0.02666666666666684,
+          1.2013333333333334,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 173
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 947
+    },
+    {
+      "attemptId": 1,
+      "tick": 174,
+      "platform": {
+        "position": [
+          0.020000000000000018,
+          1.224,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 174
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 963
+    },
+    {
+      "attemptId": 1,
+      "tick": 175,
+      "platform": {
+        "position": [
+          0.06666666666666643,
+          1.2466666666666666,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 175
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 979
+    },
+    {
+      "attemptId": 1,
+      "tick": 177,
+      "platform": {
+        "position": [
+          0.16000000000000014,
+          1.292,
+          0
+        ],
+        "phase": "outbound",
+        "phaseTick": 177
+      },
+      "avatar": {
+        "position": [
+          -5.45,
+          0,
+          1.3
+        ],
+        "supportSurface": "lowDock"
+      },
+      "box": {
+        "position": [
+          -5.85,
+          0,
+          0
+        ],
+        "supportSurface": "lowDock"
+      },
+      "gate": {
+        "passable": false
+      },
+      "cargoDelivered": false,
+      "outcome": "none",
+      "browserMs": 1013
+    }
+  ],
+  "inputs": [],
+  "stateEvents": [
+    {
+      "sequence": 1,
+      "type": "attempt_restarted",
+      "attemptId": 1,
+      "tick": 118,
+      "data": {}
+    },
+    {
+      "sequence": 2,
+      "type": "platform_phase_changed",
+      "attemptId": 1,
+      "tick": 120,
+      "data": {
+        "previousPhase": "lowDock",
+        "phase": "outbound",
+        "phaseTick": 120
+      }
+    }
+  ],
+  "pageErrors": [],
+  "resourceErrors": [],
+  "notes": {
+    "replayClock": "virtual"
+  },
+  "elapsedMs": 2088
+}
