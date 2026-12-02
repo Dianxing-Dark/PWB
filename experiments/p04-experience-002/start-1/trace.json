@@ -1,0 +1,3237 @@
+{
+  "runId": "start-1",
+  "task": "P04",
+  "rubricVersion": "p04-experience-0.2",
+  "artifactVersion": "3702ca20283a3e57f82ada134c846dd123b93d2e1ba0e0fb2557fe6ce54f183d",
+  "browserVersion": "158.0.8127.89",
+  "playerModel": "qwen4-max",
+  "promptVersion": "p04-player-followup-1",
+  "clock": "virtual",
+  "turns": [
+    {
+      "phase": "first-delivery",
+      "frame": "play-00.png",
+      "gameTimeMs": 53,
+      "modelWallTimeMs": 2879,
+      "response": {
+        "commands": [
+          "d 1200"
+        ],
+        "reason": "按说明按住D，把人和货箱一起推到右侧升降台上；先用中等时长观察位置。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-8f025e6a-69bc-93ad-abaf-a0bee3483291",
+      "usage": {
+        "prompt_tokens": 959,
+        "total_tokens": 998,
+        "completion_tokens": 39,
+        "prompt_tokens_details": {
+          "cached_tokens": 768,
+          "image_tokens": 662,
+          "text_tokens": 297
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "first-delivery",
+      "frame": "play-01.png",
+      "gameTimeMs": 1253,
+      "modelWallTimeMs": 1938,
+      "response": {
+        "commands": [
+          "wait 4000"
+        ],
+        "reason": "人和货箱已在升降台上，按说明松开D等待电梯上升；当前周期1.2/10s，先等4秒观察是否到达高台。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-44a85df6-0570-9a46-9559-91347cce4c14",
+      "usage": {
+        "prompt_tokens": 1015,
+        "total_tokens": 1080,
+        "completion_tokens": 65,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 353
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "first-delivery",
+      "frame": "play-02.png",
+      "gameTimeMs": 5253,
+      "modelWallTimeMs": 1917,
+      "response": {
+        "commands": [
+          "d 1500"
+        ],
+        "reason": "电梯已到高台且门开启，按说明按住D把货箱推过闸门进入交付区；先用中等时长观察是否到位。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-27cc8269-581f-9e74-b40c-975501b37211",
+      "usage": {
+        "prompt_tokens": 1073,
+        "total_tokens": 1120,
+        "completion_tokens": 47,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 411
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "offer",
+      "frame": "play-03.png",
+      "gameTimeMs": 6753,
+      "modelWallTimeMs": 2147,
+      "response": {
+        "choice": "continue",
+        "reason": "刚完成一次交付，机制简单但想再试一局，探索推箱与升降节奏的更快路线。"
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-4c435485-2b9d-92ea-ad2f-358a14a98aed",
+      "usage": {
+        "prompt_tokens": 2198,
+        "total_tokens": 2230,
+        "completion_tokens": 32,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1986,
+          "text_tokens": 212
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-03.png",
+      "gameTimeMs": 6753,
+      "modelWallTimeMs": 1823,
+      "response": {
+        "commands": [
+          "r",
+          "wait 500"
+        ],
+        "reason": "货物已送达，按R重开一局再玩一次。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-52ecd597-1690-9af4-9225-223e7dc74195",
+      "usage": {
+        "prompt_tokens": 968,
+        "total_tokens": 1000,
+        "completion_tokens": 32,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 306
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-05.png",
+      "gameTimeMs": 7285,
+      "modelWallTimeMs": 1621,
+      "response": {
+        "commands": [
+          "d 600"
+        ],
+        "reason": "新一局开始，按提示按住D推箱子到升降机上。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-a0651bf3-967d-9b6a-9f39-e1e0e4ec4d7b",
+      "usage": {
+        "prompt_tokens": 1018,
+        "total_tokens": 1049,
+        "completion_tokens": 31,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 356
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-06.png",
+      "gameTimeMs": 7885,
+      "modelWallTimeMs": 2647,
+      "response": {
+        "commands": [
+          "d 400",
+          "wait 1500"
+        ],
+        "reason": "继续按D把箱子推到升降机中部，然后松开等待升降机上升。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-63d6bb67-8193-9f6a-a792-3da8d7394683",
+      "usage": {
+        "prompt_tokens": 1053,
+        "total_tokens": 1092,
+        "completion_tokens": 39,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 391
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-08.png",
+      "gameTimeMs": 9785,
+      "modelWallTimeMs": 2410,
+      "response": {
+        "commands": [
+          "wait 2500"
+        ],
+        "reason": "升降机正在上升（3.0/10s），先等待到高层平台再推箱子。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-e3f14120-f0f2-9eed-a7e8-ab37c3d8d7ef",
+      "usage": {
+        "prompt_tokens": 1103,
+        "total_tokens": 1142,
+        "completion_tokens": 39,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 441
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-09.png",
+      "gameTimeMs": 12285,
+      "modelWallTimeMs": 2108,
+      "response": {
+        "commands": [
+          "wait 2500",
+          "d 600"
+        ],
+        "reason": "升降机已升到高层且闸门开启，再等它完全到位后按D把箱子推过闸门送入交付区。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-8db9f200-7b2c-9bc7-98c6-35c6abd0cc20",
+      "usage": {
+        "prompt_tokens": 1147,
+        "total_tokens": 1196,
+        "completion_tokens": 49,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 485
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-11.png",
+      "gameTimeMs": 15385,
+      "modelWallTimeMs": 1884,
+      "response": {
+        "commands": [
+          "wait 1500",
+          "d 400"
+        ],
+        "reason": "升降机正在下降（8.6/10s），闸门已关，先等它落到底层再按D把箱子推上高层平台。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-e0682100-7918-9a73-b4b8-defb7216e964",
+      "usage": {
+        "prompt_tokens": 1207,
+        "total_tokens": 1263,
+        "completion_tokens": 56,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 545
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-13.png",
+      "gameTimeMs": 17285,
+      "modelWallTimeMs": 1864,
+      "response": {
+        "commands": [
+          "r",
+          "wait 500"
+        ],
+        "reason": "货物掉落失败，按R重开一局再试。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-a97431c5-1987-9e97-bce4-1013de6e50e2",
+      "usage": {
+        "prompt_tokens": 1274,
+        "total_tokens": 1305,
+        "completion_tokens": 31,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 612
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-15.png",
+      "gameTimeMs": 17817,
+      "modelWallTimeMs": 2209,
+      "response": {
+        "commands": [
+          "d 600",
+          "wait 1500"
+        ],
+        "reason": "新一局刚开始，按D把箱子推到升降机上，然后松开等待上升。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-318bb28d-cb28-95bf-a43c-d3c3709e6cac",
+      "usage": {
+        "prompt_tokens": 1311,
+        "total_tokens": 1352,
+        "completion_tokens": 41,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 649
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-17.png",
+      "gameTimeMs": 19917,
+      "modelWallTimeMs": 2054,
+      "response": {
+        "commands": [
+          "wait 2500",
+          "wait 1500"
+        ],
+        "reason": "升降机正在上升（2.6/10s），闸门关闭。先等待约4秒让它升到高层并开启闸门，再决定推箱子时机。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-8d13ac64-c914-9a56-bb40-35e971898a8d",
+      "usage": {
+        "prompt_tokens": 1355,
+        "total_tokens": 1413,
+        "completion_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 693
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-19.png",
+      "gameTimeMs": 23917,
+      "modelWallTimeMs": 2359,
+      "response": {
+        "commands": [
+          "d 700"
+        ],
+        "reason": "升降机已到高层且闸门开启，按D把箱子推过闸门送入交付区。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-ec42f7e9-a571-90a9-b737-2ba1f243f280",
+      "usage": {
+        "prompt_tokens": 1383,
+        "total_tokens": 1418,
+        "completion_tokens": 35,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 721
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-20.png",
+      "gameTimeMs": 24617,
+      "modelWallTimeMs": 2440,
+      "response": {
+        "commands": [
+          "wait 2700",
+          "d 500"
+        ],
+        "reason": "闸门已关（周期7.3s），等约2.7秒到下一轮高层开门时再按D推箱子过闸。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-a7ef462d-3d30-9ec4-9339-b6e46116797a",
+      "usage": {
+        "prompt_tokens": 1386,
+        "total_tokens": 1440,
+        "completion_tokens": 54,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 724
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-22.png",
+      "gameTimeMs": 27817,
+      "modelWallTimeMs": 4320,
+      "response": {
+        "commands": [
+          "r",
+          "wait 500"
+        ],
+        "reason": "货物再次掉落失败，按R重开。这次计划更精确：先短推把箱子和人都送上平台，等高层开门后再一次性长推过闸。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-8fbeb177-b0e5-97d6-b241-aef8f439bc73",
+      "usage": {
+        "prompt_tokens": 1400,
+        "total_tokens": 1454,
+        "completion_tokens": 54,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 738
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-24.png",
+      "gameTimeMs": 28349,
+      "modelWallTimeMs": 2135,
+      "response": {
+        "commands": [
+          "d 450",
+          "wait 1200"
+        ],
+        "reason": "新一局刚开始，先用短推把人和箱子送上低层升降平台（避免推过头掉落），然后松开等待升降机上升。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-2e9a8b16-660f-99ba-a27e-6a9c08c7a34e",
+      "usage": {
+        "prompt_tokens": 1410,
+        "total_tokens": 1461,
+        "completion_tokens": 51,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 748
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-26.png",
+      "gameTimeMs": 29999,
+      "modelWallTimeMs": 2093,
+      "response": {
+        "commands": [
+          "wait 2800",
+          "d 700"
+        ],
+        "reason": "人和箱子已安全在升降机上，周期2.2s正在上升。等2.8秒到约5s高层开门后，再按D推箱子过闸送入交付区。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-ca12f289-efbb-98c8-b1b3-3181500881d6",
+      "usage": {
+        "prompt_tokens": 1417,
+        "total_tokens": 1481,
+        "completion_tokens": 64,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 755
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-28.png",
+      "gameTimeMs": 33499,
+      "modelWallTimeMs": 2458,
+      "response": {
+        "commands": [
+          "d 400",
+          "wait 1500"
+        ],
+        "reason": "闸门开启且人在箱子后方，按D推箱过闸送入绿色交付区，随后松开观察是否送达。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-40109d26-5eee-93a4-a59a-790c88483fdb",
+      "usage": {
+        "prompt_tokens": 1426,
+        "total_tokens": 1474,
+        "completion_tokens": 48,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 764
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-30.png",
+      "gameTimeMs": 35399,
+      "modelWallTimeMs": 2490,
+      "response": {
+        "commands": [
+          "wait 2400",
+          "d 500"
+        ],
+        "reason": "周期7.6s闸门关闭，等2.4秒到新一轮高层开门（约10s），再按D推箱过闸。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-f7eb7d34-40fa-95a6-be08-c23e6d780aab",
+      "usage": {
+        "prompt_tokens": 1442,
+        "total_tokens": 1497,
+        "completion_tokens": 55,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 780
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-32.png",
+      "gameTimeMs": 38299,
+      "modelWallTimeMs": 2353,
+      "response": {
+        "commands": [
+          "wait 4500",
+          "d 350"
+        ],
+        "reason": "周期0.5s闸门关闭，等4.5秒到高层开门（约5s），再短推350ms把箱子送过闸门进交付区。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-8a611831-781f-981e-97db-547fad943a02",
+      "usage": {
+        "prompt_tokens": 1456,
+        "total_tokens": 1517,
+        "completion_tokens": 61,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 794
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-34.png",
+      "gameTimeMs": 43149,
+      "modelWallTimeMs": 1909,
+      "response": {
+        "commands": [
+          "d 600"
+        ],
+        "reason": "闸门开启，人在箱子左侧后方，按D推箱向右进入绿色交付区。",
+        "stop": false
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-b22f9137-6134-96db-a205-3097ae2655a4",
+      "usage": {
+        "prompt_tokens": 1459,
+        "total_tokens": 1494,
+        "completion_tokens": 35,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 797
+        },
+        "completion_tokens_details": {}
+      }
+    },
+    {
+      "phase": "optional-play",
+      "frame": "play-35.png",
+      "gameTimeMs": 43749,
+      "modelWallTimeMs": 1849,
+      "response": {
+        "commands": [],
+        "reason": "货物已成功送达，显示Cargo delivered，任务完成，结束游戏。",
+        "stop": true
+      },
+      "model": "qwen4-max",
+      "requestId": "chatcmpl-0810f5c9-3951-918d-bcc7-b77ab95f1674",
+      "usage": {
+        "prompt_tokens": 1463,
+        "total_tokens": 1489,
+        "completion_tokens": 26,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "image_tokens": 662,
+          "text_tokens": 801
+        },
+        "completion_tokens_details": {}
+      }
+    }
+  ],
+  "actions": [
+    {
+      "type": "entry",
+      "frame": "play-00.png",
+      "state": {
+        "attemptId": 0,
+        "tick": 2,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 2
+        },
+        "avatar": {
+          "position": [
+            -7,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "box": {
+          "position": [
+            -5.85,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 53
+      }
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 1200,
+      "frame": "play-01.png",
+      "state": {
+        "attemptId": 0,
+        "tick": 74,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 74
+        },
+        "avatar": {
+          "position": [
+            -1.5999999999999885,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            -0.8249999999999913,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 1253
+      },
+      "phase": "first-delivery",
+      "toolWallTimeMs": 5705
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 4000,
+      "frame": "play-02.png",
+      "state": {
+        "attemptId": 0,
+        "tick": 314,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 314
+        },
+        "avatar": {
+          "position": [
+            5.400000000000012,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            6.175000000000009,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 5253
+      },
+      "phase": "first-delivery",
+      "toolWallTimeMs": 16279
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 1500,
+      "frame": "play-03.png",
+      "state": {
+        "attemptId": 0,
+        "tick": 386,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 386
+        },
+        "avatar": {
+          "position": [
+            10.799999999999992,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "box": {
+          "position": [
+            11.57499999999998,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": true,
+        "outcome": "victory",
+        "browserMs": 6753
+      },
+      "phase": "first-delivery",
+      "toolWallTimeMs": 6872
+    },
+    {
+      "type": "restart",
+      "frame": "play-04.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 2,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 2
+        },
+        "avatar": {
+          "position": [
+            -7,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "box": {
+          "position": [
+            -5.85,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 6785
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 1001
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 500,
+      "frame": "play-05.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 32,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 32
+        },
+        "avatar": {
+          "position": [
+            -7,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "box": {
+          "position": [
+            -5.85,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 7285
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 3148
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 600,
+      "frame": "play-06.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 68,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 68
+        },
+        "avatar": {
+          "position": [
+            -4.299999999999994,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            -3.524999999999994,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 7885
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 1171
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 400,
+      "frame": "play-07.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 92,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 92
+        },
+        "avatar": {
+          "position": [
+            -2.4999999999999893,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            -1.7249999999999908,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 8285
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 495
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 1500,
+      "frame": "play-08.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 182,
+        "platform": {
+          "position": [
+            0.39333333333333353,
+            1.4053333333333333,
+            0
+          ],
+          "phase": "outbound",
+          "phaseTick": 182
+        },
+        "avatar": {
+          "position": [
+            0.3933333333333442,
+            1.4053333333333333,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            1.1683333333333428,
+            1.4053333333333333,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 9785
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 4108
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 2500,
+      "frame": "play-09.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 332,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 332
+        },
+        "avatar": {
+          "position": [
+            4.500000000000011,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            5.275000000000009,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 12285
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 3313
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 2500,
+      "frame": "play-10.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 482,
+        "platform": {
+          "position": [
+            3.006666666666666,
+            2.6746666666666665,
+            0
+          ],
+          "phase": "inbound",
+          "phaseTick": 482
+        },
+        "avatar": {
+          "position": [
+            3.0066666666666766,
+            2.6746666666666665,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            3.781666666666675,
+            2.6746666666666665,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 14785
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 5697
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 600,
+      "frame": "play-11.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 518,
+        "platform": {
+          "position": [
+            1.3266666666666662,
+            1.8586666666666665,
+            0
+          ],
+          "phase": "inbound",
+          "phaseTick": 518
+        },
+        "avatar": {
+          "position": [
+            4.120000000000017,
+            1.8740000000000003,
+            0
+          ],
+          "supportSurface": null
+        },
+        "box": {
+          "position": [
+            4.883333333333348,
+            1.6283333333333336,
+            0
+          ],
+          "supportSurface": null
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 15385
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 1722
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 1500,
+      "frame": "play-12.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 550,
+        "platform": {
+          "position": [
+            -0.16666666666666696,
+            1.1333333333333333,
+            0
+          ],
+          "phase": "inbound",
+          "phaseTick": 550
+        },
+        "avatar": {
+          "position": [
+            4.120000000000017,
+            -1.2459999999999993,
+            0
+          ],
+          "supportSurface": null
+        },
+        "box": {
+          "position": [
+            4.883333333333348,
+            -3.2516666666666674,
+            0
+          ],
+          "supportSurface": null
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "failure",
+        "browserMs": 16885
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 1945
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 400,
+      "frame": "play-13.png",
+      "state": {
+        "attemptId": 1,
+        "tick": 550,
+        "platform": {
+          "position": [
+            -0.16666666666666696,
+            1.1333333333333333,
+            0
+          ],
+          "phase": "inbound",
+          "phaseTick": 550
+        },
+        "avatar": {
+          "position": [
+            4.120000000000017,
+            -1.2459999999999993,
+            0
+          ],
+          "supportSurface": null
+        },
+        "box": {
+          "position": [
+            4.883333333333348,
+            -3.2516666666666674,
+            0
+          ],
+          "supportSurface": null
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "failure",
+        "browserMs": 17285
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 556
+    },
+    {
+      "type": "restart",
+      "frame": "play-14.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 2,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 2
+        },
+        "avatar": {
+          "position": [
+            -7,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "box": {
+          "position": [
+            -5.85,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 17317
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 791
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 500,
+      "frame": "play-15.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 32,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 32
+        },
+        "avatar": {
+          "position": [
+            -7,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "box": {
+          "position": [
+            -5.85,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 17817
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 1411
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 600,
+      "frame": "play-16.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 68,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 68
+        },
+        "avatar": {
+          "position": [
+            -4.299999999999994,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            -3.524999999999994,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 18417
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 757
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 1500,
+      "frame": "play-17.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 158,
+        "platform": {
+          "position": [
+            -0.7266666666666666,
+            0.8613333333333334,
+            0
+          ],
+          "phase": "outbound",
+          "phaseTick": 158
+        },
+        "avatar": {
+          "position": [
+            -2.5266666666666566,
+            0.8613333333333334,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            -1.7516666666666592,
+            0.8613333333333334,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 19917
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 2940
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 2500,
+      "frame": "play-18.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 308,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 308
+        },
+        "avatar": {
+          "position": [
+            2.700000000000011,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            3.4750000000000076,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 22417
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 3315
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 1500,
+      "frame": "play-19.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 398,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 398
+        },
+        "avatar": {
+          "position": [
+            2.700000000000011,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            3.4750000000000076,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 23917
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 1979
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 700,
+      "frame": "play-20.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 440,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 440
+        },
+        "avatar": {
+          "position": [
+            5.850000000000018,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            6.625000000000015,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 24617
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 2662
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 2700,
+      "frame": "play-21.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 602,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 2
+        },
+        "avatar": {
+          "position": [
+            -1.1499999999999817,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            -0.3749999999999849,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 27317
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 5118
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 500,
+      "frame": "play-22.png",
+      "state": {
+        "attemptId": 2,
+        "tick": 632,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 32
+        },
+        "avatar": {
+          "position": [
+            1.1000000000000176,
+            -0.6,
+            0
+          ],
+          "supportSurface": null
+        },
+        "box": {
+          "position": [
+            1.1250000000000149,
+            -1.7549999999999994,
+            0
+          ],
+          "supportSurface": null
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 27817
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 798
+    },
+    {
+      "type": "restart",
+      "frame": "play-23.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 2,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 2
+        },
+        "avatar": {
+          "position": [
+            -7,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "box": {
+          "position": [
+            -5.85,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 27849
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 467
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 500,
+      "frame": "play-24.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 31,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 31
+        },
+        "avatar": {
+          "position": [
+            -7,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "box": {
+          "position": [
+            -5.85,
+            0,
+            0
+          ],
+          "supportSurface": "lowDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 28349
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 637
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 450,
+      "frame": "play-25.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 58,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 58
+        },
+        "avatar": {
+          "position": [
+            -4.974999999999995,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            -4.199999999999996,
+            0,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 28799
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 849
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 1200,
+      "frame": "play-26.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 130,
+        "platform": {
+          "position": [
+            -2.033333333333333,
+            0.22666666666666666,
+            0
+          ],
+          "phase": "outbound",
+          "phaseTick": 130
+        },
+        "avatar": {
+          "position": [
+            -4.5083333333333275,
+            0.22666666666666666,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            -3.733333333333328,
+            0.22666666666666666,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 29999
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 2901
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 2800,
+      "frame": "play-27.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 298,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 298
+        },
+        "avatar": {
+          "position": [
+            2.025000000000011,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            2.8000000000000087,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 32799
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 6667
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 700,
+      "frame": "play-28.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 341,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 341
+        },
+        "avatar": {
+          "position": [
+            5.250000000000019,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "box": {
+          "position": [
+            6.025000000000016,
+            3.4,
+            0
+          ],
+          "supportSurface": "platform"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 33499
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 2908
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 400,
+      "frame": "play-29.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 365,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 365
+        },
+        "avatar": {
+          "position": [
+            7.050000000000023,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "box": {
+          "position": [
+            7.825000000000021,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 33899
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 904
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 1500,
+      "frame": "play-30.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 455,
+        "platform": {
+          "position": [
+            4.266666666666667,
+            3.2866666666666666,
+            0
+          ],
+          "phase": "inbound",
+          "phaseTick": 455
+        },
+        "avatar": {
+          "position": [
+            7.050000000000023,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "box": {
+          "position": [
+            7.825000000000021,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 35399
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 5035
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 2400,
+      "frame": "play-31.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 599,
+        "platform": {
+          "position": [
+            -2.453333333333333,
+            0.02266666666666667,
+            0
+          ],
+          "phase": "inbound",
+          "phaseTick": 599
+        },
+        "avatar": {
+          "position": [
+            7.050000000000023,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "box": {
+          "position": [
+            7.825000000000021,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 37799
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 8041
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 500,
+      "frame": "play-32.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 629,
+        "platform": {
+          "position": [
+            -2.5,
+            0,
+            0
+          ],
+          "phase": "lowDock",
+          "phaseTick": 29
+        },
+        "avatar": {
+          "position": [
+            7.490000000000019,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "box": {
+          "position": [
+            8.200000000000019,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "gate": {
+          "passable": false
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 38299
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 1934
+    },
+    {
+      "type": "wait",
+      "key": "wait",
+      "durationMs": 4500,
+      "frame": "play-33.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 898,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 298
+        },
+        "avatar": {
+          "position": [
+            7.490000000000019,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "box": {
+          "position": [
+            8.200000000000019,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 42799
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 13280
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 350,
+      "frame": "play-34.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 919,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 319
+        },
+        "avatar": {
+          "position": [
+            9.065000000000005,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "box": {
+          "position": [
+            9.775000000000004,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": false,
+        "outcome": "none",
+        "browserMs": 43149
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 2056
+    },
+    {
+      "type": "hold",
+      "key": "d",
+      "durationMs": 600,
+      "frame": "play-35.png",
+      "state": {
+        "attemptId": 3,
+        "tick": 943,
+        "platform": {
+          "position": [
+            4.5,
+            3.4,
+            0
+          ],
+          "phase": "highDock",
+          "phaseTick": 343
+        },
+        "avatar": {
+          "position": [
+            10.864999999999988,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "box": {
+          "position": [
+            11.574999999999987,
+            3.4,
+            0
+          ],
+          "supportSurface": "highDock"
+        },
+        "gate": {
+          "passable": true
+        },
+        "cargoDelivered": true,
+        "outcome": "victory",
+        "browserMs": 43749
+      },
+      "phase": "optional-play",
+      "toolWallTimeMs": 1121
+    }
+  ],
+  "events": [
+    {
+      "sequence": 1,
+      "type": "contact_changed",
+      "attemptId": 0,
+      "tick": 19,
+      "data": {
+        "actorId": "box",
+        "objectId": "lowDock",
+        "supportSurface": "lowDock",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 2,
+      "type": "contact_changed",
+      "attemptId": 0,
+      "tick": 19,
+      "data": {
+        "actorId": "box",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 3,
+      "type": "contact_changed",
+      "attemptId": 0,
+      "tick": 29,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "lowDock",
+        "supportSurface": "lowDock",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 4,
+      "type": "contact_changed",
+      "attemptId": 0,
+      "tick": 29,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 5,
+      "type": "platform_phase_changed",
+      "attemptId": 0,
+      "tick": 120,
+      "data": {
+        "previousPhase": "lowDock",
+        "phase": "outbound",
+        "phaseTick": 120
+      }
+    },
+    {
+      "sequence": 6,
+      "type": "platform_phase_changed",
+      "attemptId": 0,
+      "tick": 270,
+      "data": {
+        "previousPhase": "outbound",
+        "phase": "highDock",
+        "phaseTick": 270
+      }
+    },
+    {
+      "sequence": 7,
+      "type": "door_state_changed",
+      "attemptId": 0,
+      "tick": 285,
+      "data": {
+        "passable": true,
+        "phaseTick": 285
+      }
+    },
+    {
+      "sequence": 8,
+      "type": "contact_changed",
+      "attemptId": 0,
+      "tick": 325,
+      "data": {
+        "actorId": "box",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 9,
+      "type": "contact_changed",
+      "attemptId": 0,
+      "tick": 325,
+      "data": {
+        "actorId": "box",
+        "objectId": "highDock",
+        "supportSurface": "highDock",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 10,
+      "type": "contact_changed",
+      "attemptId": 0,
+      "tick": 336,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 11,
+      "type": "contact_changed",
+      "attemptId": 0,
+      "tick": 336,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "highDock",
+        "supportSurface": "highDock",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 12,
+      "type": "gate_crossed",
+      "attemptId": 0,
+      "tick": 348,
+      "data": {
+        "actorId": "box",
+        "phaseTick": 348
+      }
+    },
+    {
+      "sequence": 13,
+      "type": "gate_crossed",
+      "attemptId": 0,
+      "tick": 358,
+      "data": {
+        "actorId": "avatar",
+        "phaseTick": 358
+      }
+    },
+    {
+      "sequence": 14,
+      "type": "outcome_changed",
+      "attemptId": 0,
+      "tick": 386,
+      "data": {
+        "outcome": "victory"
+      }
+    },
+    {
+      "sequence": 15,
+      "type": "attempt_restarted",
+      "attemptId": 1,
+      "tick": 0,
+      "data": {}
+    },
+    {
+      "sequence": 16,
+      "type": "contact_changed",
+      "attemptId": 1,
+      "tick": 49,
+      "data": {
+        "actorId": "box",
+        "objectId": "lowDock",
+        "supportSurface": "lowDock",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 17,
+      "type": "contact_changed",
+      "attemptId": 1,
+      "tick": 49,
+      "data": {
+        "actorId": "box",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 18,
+      "type": "contact_changed",
+      "attemptId": 1,
+      "tick": 59,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "lowDock",
+        "supportSurface": "lowDock",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 19,
+      "type": "contact_changed",
+      "attemptId": 1,
+      "tick": 59,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 20,
+      "type": "platform_phase_changed",
+      "attemptId": 1,
+      "tick": 120,
+      "data": {
+        "previousPhase": "lowDock",
+        "phase": "outbound",
+        "phaseTick": 120
+      }
+    },
+    {
+      "sequence": 21,
+      "type": "platform_phase_changed",
+      "attemptId": 1,
+      "tick": 270,
+      "data": {
+        "previousPhase": "outbound",
+        "phase": "highDock",
+        "phaseTick": 270
+      }
+    },
+    {
+      "sequence": 22,
+      "type": "door_state_changed",
+      "attemptId": 1,
+      "tick": 285,
+      "data": {
+        "passable": true,
+        "phaseTick": 285
+      }
+    },
+    {
+      "sequence": 23,
+      "type": "door_state_changed",
+      "attemptId": 1,
+      "tick": 405,
+      "data": {
+        "passable": false,
+        "phaseTick": 405
+      }
+    },
+    {
+      "sequence": 24,
+      "type": "platform_phase_changed",
+      "attemptId": 1,
+      "tick": 450,
+      "data": {
+        "previousPhase": "highDock",
+        "phase": "inbound",
+        "phaseTick": 450
+      }
+    },
+    {
+      "sequence": 25,
+      "type": "contact_changed",
+      "attemptId": 1,
+      "tick": 505,
+      "data": {
+        "actorId": "box",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 26,
+      "type": "contact_changed",
+      "attemptId": 1,
+      "tick": 516,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 27,
+      "type": "outcome_changed",
+      "attemptId": 1,
+      "tick": 550,
+      "data": {
+        "outcome": "failure"
+      }
+    },
+    {
+      "sequence": 28,
+      "type": "attempt_restarted",
+      "attemptId": 2,
+      "tick": 0,
+      "data": {}
+    },
+    {
+      "sequence": 29,
+      "type": "contact_changed",
+      "attemptId": 2,
+      "tick": 49,
+      "data": {
+        "actorId": "box",
+        "objectId": "lowDock",
+        "supportSurface": "lowDock",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 30,
+      "type": "contact_changed",
+      "attemptId": 2,
+      "tick": 49,
+      "data": {
+        "actorId": "box",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 31,
+      "type": "contact_changed",
+      "attemptId": 2,
+      "tick": 59,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "lowDock",
+        "supportSurface": "lowDock",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 32,
+      "type": "contact_changed",
+      "attemptId": 2,
+      "tick": 59,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 33,
+      "type": "platform_phase_changed",
+      "attemptId": 2,
+      "tick": 120,
+      "data": {
+        "previousPhase": "lowDock",
+        "phase": "outbound",
+        "phaseTick": 120
+      }
+    },
+    {
+      "sequence": 34,
+      "type": "platform_phase_changed",
+      "attemptId": 2,
+      "tick": 270,
+      "data": {
+        "previousPhase": "outbound",
+        "phase": "highDock",
+        "phaseTick": 270
+      }
+    },
+    {
+      "sequence": 35,
+      "type": "door_state_changed",
+      "attemptId": 2,
+      "tick": 285,
+      "data": {
+        "passable": true,
+        "phaseTick": 285
+      }
+    },
+    {
+      "sequence": 36,
+      "type": "door_state_changed",
+      "attemptId": 2,
+      "tick": 405,
+      "data": {
+        "passable": false,
+        "phaseTick": 405
+      }
+    },
+    {
+      "sequence": 37,
+      "type": "platform_phase_changed",
+      "attemptId": 2,
+      "tick": 450,
+      "data": {
+        "previousPhase": "highDock",
+        "phase": "inbound",
+        "phaseTick": 450
+      }
+    },
+    {
+      "sequence": 38,
+      "type": "platform_phase_changed",
+      "attemptId": 2,
+      "tick": 600,
+      "data": {
+        "previousPhase": "inbound",
+        "phase": "lowDock",
+        "phaseTick": 0
+      }
+    },
+    {
+      "sequence": 39,
+      "type": "contact_changed",
+      "attemptId": 2,
+      "tick": 607,
+      "data": {
+        "actorId": "box",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 40,
+      "type": "contact_changed",
+      "attemptId": 2,
+      "tick": 618,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 41,
+      "type": "attempt_restarted",
+      "attemptId": 3,
+      "tick": 0,
+      "data": {}
+    },
+    {
+      "sequence": 42,
+      "type": "contact_changed",
+      "attemptId": 3,
+      "tick": 48,
+      "data": {
+        "actorId": "box",
+        "objectId": "lowDock",
+        "supportSurface": "lowDock",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 43,
+      "type": "contact_changed",
+      "attemptId": 3,
+      "tick": 48,
+      "data": {
+        "actorId": "box",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 44,
+      "type": "contact_changed",
+      "attemptId": 3,
+      "tick": 58,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "lowDock",
+        "supportSurface": "lowDock",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 45,
+      "type": "contact_changed",
+      "attemptId": 3,
+      "tick": 58,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 46,
+      "type": "platform_phase_changed",
+      "attemptId": 3,
+      "tick": 120,
+      "data": {
+        "previousPhase": "lowDock",
+        "phase": "outbound",
+        "phaseTick": 120
+      }
+    },
+    {
+      "sequence": 47,
+      "type": "platform_phase_changed",
+      "attemptId": 3,
+      "tick": 270,
+      "data": {
+        "previousPhase": "outbound",
+        "phase": "highDock",
+        "phaseTick": 270
+      }
+    },
+    {
+      "sequence": 48,
+      "type": "door_state_changed",
+      "attemptId": 3,
+      "tick": 285,
+      "data": {
+        "passable": true,
+        "phaseTick": 285
+      }
+    },
+    {
+      "sequence": 49,
+      "type": "contact_changed",
+      "attemptId": 3,
+      "tick": 354,
+      "data": {
+        "actorId": "box",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 50,
+      "type": "contact_changed",
+      "attemptId": 3,
+      "tick": 354,
+      "data": {
+        "actorId": "box",
+        "objectId": "highDock",
+        "supportSurface": "highDock",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 51,
+      "type": "contact_changed",
+      "attemptId": 3,
+      "tick": 365,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "platform",
+        "supportSurface": "platform",
+        "touching": false
+      }
+    },
+    {
+      "sequence": 52,
+      "type": "contact_changed",
+      "attemptId": 3,
+      "tick": 365,
+      "data": {
+        "actorId": "avatar",
+        "objectId": "highDock",
+        "supportSurface": "highDock",
+        "touching": true
+      }
+    },
+    {
+      "sequence": 53,
+      "type": "door_state_changed",
+      "attemptId": 3,
+      "tick": 405,
+      "data": {
+        "passable": false,
+        "phaseTick": 405
+      }
+    },
+    {
+      "sequence": 54,
+      "type": "platform_phase_changed",
+      "attemptId": 3,
+      "tick": 450,
+      "data": {
+        "previousPhase": "highDock",
+        "phase": "inbound",
+        "phaseTick": 450
+      }
+    },
+    {
+      "sequence": 55,
+      "type": "platform_phase_changed",
+      "attemptId": 3,
+      "tick": 600,
+      "data": {
+        "previousPhase": "inbound",
+        "phase": "lowDock",
+        "phaseTick": 0
+      }
+    },
+    {
+      "sequence": 56,
+      "type": "platform_phase_changed",
+      "attemptId": 3,
+      "tick": 720,
+      "data": {
+        "previousPhase": "lowDock",
+        "phase": "outbound",
+        "phaseTick": 120
+      }
+    },
+    {
+      "sequence": 57,
+      "type": "platform_phase_changed",
+      "attemptId": 3,
+      "tick": 870,
+      "data": {
+        "previousPhase": "outbound",
+        "phase": "highDock",
+        "phaseTick": 270
+      }
+    },
+    {
+      "sequence": 58,
+      "type": "door_state_changed",
+      "attemptId": 3,
+      "tick": 885,
+      "data": {
+        "passable": true,
+        "phaseTick": 285
+      }
+    },
+    {
+      "sequence": 59,
+      "type": "gate_crossed",
+      "attemptId": 3,
+      "tick": 905,
+      "data": {
+        "actorId": "box",
+        "phaseTick": 305
+      }
+    },
+    {
+      "sequence": 60,
+      "type": "gate_crossed",
+      "attemptId": 3,
+      "tick": 915,
+      "data": {
+        "actorId": "avatar",
+        "phaseTick": 315
+      }
+    },
+    {
+      "sequence": 61,
+      "type": "outcome_changed",
+      "attemptId": 3,
+      "tick": 943,
+      "data": {
+        "outcome": "victory"
+      }
+    }
+  ],
+  "endReason": "player-stopped",
+  "firstDeliveryFrame": "play-03.png",
+  "offerPresented": true,
+  "offer": {
+    "choice": "continue",
+    "reason": "刚完成一次交付，机制简单但想再试一局，探索推箱与升降节奏的更快路线。"
+  },
+  "activeIntervals": [
+    {
+      "attemptId": 1,
+      "fromTick": 32,
+      "toTick": 38,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 38,
+      "toTick": 44,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 44,
+      "toTick": 50,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 50,
+      "toTick": 56,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 56,
+      "toTick": 62,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 62,
+      "toTick": 68,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 68,
+      "toTick": 74,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 74,
+      "toTick": 80,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 80,
+      "toTick": 86,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 86,
+      "toTick": 92,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 482,
+      "toTick": 488,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 488,
+      "toTick": 494,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 494,
+      "toTick": 500,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 500,
+      "toTick": 506,
+      "elapsedMs": 100,
+      "actors": [
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 1,
+      "fromTick": 506,
+      "toTick": 512,
+      "elapsedMs": 100,
+      "actors": [
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 31,
+      "toTick": 38,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 38,
+      "toTick": 44,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 44,
+      "toTick": 50,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 50,
+      "toTick": 55,
+      "elapsedMs": 83.33333333333333,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 55,
+      "toTick": 58,
+      "elapsedMs": 50,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 298,
+      "toTick": 305,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 305,
+      "toTick": 311,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 311,
+      "toTick": 317,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 317,
+      "toTick": 322,
+      "elapsedMs": 83.33333333333333,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 322,
+      "toTick": 329,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 329,
+      "toTick": 335,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 335,
+      "toTick": 341,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 341,
+      "toTick": 346,
+      "elapsedMs": 83.33333333333333,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 346,
+      "toTick": 353,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 353,
+      "toTick": 359,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 359,
+      "toTick": 365,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 599,
+      "toTick": 605,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 898,
+      "toTick": 905,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 905,
+      "toTick": 911,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 911,
+      "toTick": 917,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 917,
+      "toTick": 919,
+      "elapsedMs": 33.333333333333336,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 919,
+      "toTick": 926,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 926,
+      "toTick": 932,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 932,
+      "toTick": 938,
+      "elapsedMs": 100,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    },
+    {
+      "attemptId": 3,
+      "fromTick": 938,
+      "toTick": 943,
+      "elapsedMs": 83.33333333333333,
+      "actors": [
+        "box",
+        "avatar"
+      ]
+    }
+  ]
+}

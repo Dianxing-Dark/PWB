@@ -1,0 +1,37 @@
+{
+  "task": "P04",
+  "artifactVersion": "3702ca20283a3e57f82ada134c846dd123b93d2e1ba0e0fb2557fe6ce54f183d",
+  "rubricVersion": "p04-experience-0.2",
+  "promptVersion": "p04-strategy-judge-2",
+  "judgeModel": "qwen4-max",
+  "id": "learning-variation",
+  "level": 2,
+  "frames": [
+    "play-04.png",
+    "play-06.png",
+    "play-12.png",
+    "play-13.png",
+    "play-21.png",
+    "play-30.png",
+    "play-31.png",
+    "play-36.png",
+    "play-45.png",
+    "play-46.png"
+  ],
+  "reason": "基线在首个开窗时把货箱推到闸前却错过窗口，只能等下一轮才过闸交付；调整改为先等待、再于后续开窗一次推箱过闸并交付，复验从另一开局重放同一操作得到相同结果。存在可练的推箱时机动作且重放可重复，但调整后仍在同一开窗轮次完成、未见少等一轮或新解法，收益范围较窄，故给2档。",
+  "request": {
+    "model": "qwen4-max",
+    "requestId": "chatcmpl-64002c95-997c-934f-b1e0-248c06ec8386",
+    "usage": {
+      "prompt_tokens": 11314,
+      "total_tokens": 11496,
+      "completion_tokens": 182,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 6620,
+        "text_tokens": 4694
+      },
+      "completion_tokens_details": {}
+    }
+  }
+}

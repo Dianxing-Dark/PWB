@@ -13,7 +13,7 @@ Open the printed localhost URL. Hold `D` to push the crate and player onto the l
 
 ## Evaluate P04
 
-Start with the [published P04 evaluation](experiments/p04-experience-001/report.md). It includes the full qualification result, player inputs and captured frames, the `qwen4-max` review, and a 605.1-second single-page stability run. The v0.2 score is **56.5–78.5/100**. Strategy improvement and voluntary continuation are still unmeasured.
+The v0.2 follow-up scored **64.71/100** and passed functional qualification. All six model players reached the continuation choice and two chose to keep playing. The [follow-up report](experiments/p04-experience-002/report.md) includes the individual scores and traces. The [initial evaluation](experiments/p04-experience-001/report.md) contains the functional qualification, original play traces, multimodal review, and 605.1-second single-page stability run. The [gate timing control](experiments/p04-experience-002/timing-control/README.md) verifies first-window delivery with ordinary keyboard inputs.
 
 | Dimension | Points | Evidence |
 | --- | ---: | --- |
@@ -32,12 +32,18 @@ Run these commands from the repository root. `p04-game.mjs` prints a fresh artif
 
 The player accepts commands such as `d 670`, `wait 400`, `r`, and `quit` on standard input. It applies browser keyboard input and saves a frame after each action. The stability runner uses one page and a real clock for 600 seconds, cycling through standard delivery, delivery after a missed gate window, and delivery after a fall and retry.
 
-Set `DASHSCOPE_API_KEY` in the process environment for model scoring. `DASHSCOPE_BASE_URL` can point to the matching Model Studio region or workspace. The judge accepts `qwen4-max` and `qwen3.8-max`.
+Set `DASHSCOPE_API_KEY` in the process environment for model calls. `DASHSCOPE_BASE_URL` can point to the matching Model Studio region or workspace. The judge accepts `qwen4-max` and `qwen3.8-max`.
 
     node scripts/judge-p04-dashscope.mjs <play.json> <review.json> qwen4-max
     node scripts/score-p04-experience.mjs <functional.json> <play.json> <soak.json> <review.json> <report.md>
 
-The scorer selects the rubric from the review version and emits Markdown and JSON reports. The next P04 experiments will add a comparable before-and-after strategy trial and a voluntary continuation run with an explicit option to stop.
+For the v0.2 follow-up, use the same artifact and original play trace. The player model attempts a strategy change against the reproduced missed-window baseline. In six separate sessions, it also tries a first delivery and gets a free choice to quit or continue after success. The strategy judge uses a separate API request. The scorer computes the continuation metrics from eligible player traces.
+
+    node scripts/evaluate-p04-followup.mjs <artifact> <play.json> <new-trial-directory> qwen4-max
+    node scripts/judge-p04-strategy.mjs <new-trial-directory>/followup.json <strategy-judgment.json> qwen4-max
+    node scripts/score-p04-experience.mjs <functional.json> <play.json> <soak.json> <review.json> <report.md> <new-trial-directory>/followup.json <strategy-judgment.json>
+
+The scorer emits Markdown and JSON reports. In the optional phase, active time is sampled during held movement keys and verified from position changes relative to the supporting surface or from new surface contacts. Passive lift rides, blocked inputs, repeated movement segments, and model or tool latency are excluded. At least four eligible sessions are required to score continuation.
 
 ## Other pilot tasks
 

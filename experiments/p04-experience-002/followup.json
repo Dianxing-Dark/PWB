@@ -1,0 +1,83 @@
+{
+  "task": "P04",
+  "rubricVersion": "p04-experience-0.2",
+  "artifactVersion": "3702ca20283a3e57f82ada134c846dd123b93d2e1ba0e0fb2557fe6ce54f183d",
+  "playerModel": "qwen4-max",
+  "strategy": {
+    "trace": "strategy/trace.json",
+    "baseline": {
+      "attemptId": 1,
+      "boxCrossTick": 898,
+      "victoryTick": 936,
+      "crossingWindow": 2
+    },
+    "adjusted": {
+      "attemptId": 3,
+      "boxCrossTick": 908,
+      "victoryTick": 946,
+      "crossingWindow": 2
+    },
+    "repeated": {
+      "attemptId": 4,
+      "boxCrossTick": 909,
+      "victoryTick": 947,
+      "crossingWindow": 2
+    }
+  },
+  "starts": [
+    {
+      "runId": "start-1",
+      "trace": "start-1/trace.json",
+      "firstDeliveryFrame": "play-03.png",
+      "offerPresented": true,
+      "choice": "continue",
+      "activeMs": 3816.666666666667,
+      "endReason": "player-stopped"
+    },
+    {
+      "runId": "start-2",
+      "trace": "start-2/trace.json",
+      "firstDeliveryFrame": "play-05.png",
+      "offerPresented": true,
+      "choice": "exit",
+      "activeMs": 0,
+      "endReason": "player-exited-at-offer"
+    },
+    {
+      "runId": "start-3",
+      "trace": "start-3/trace.json",
+      "firstDeliveryFrame": "play-06.png",
+      "offerPresented": true,
+      "choice": "exit",
+      "activeMs": 0,
+      "endReason": "player-exited-at-offer"
+    },
+    {
+      "runId": "start-4",
+      "trace": "start-4/trace.json",
+      "firstDeliveryFrame": "play-21.png",
+      "offerPresented": true,
+      "choice": "exit",
+      "activeMs": 0,
+      "endReason": "player-exited-at-offer"
+    },
+    {
+      "runId": "start-5",
+      "trace": "start-5/trace.json",
+      "firstDeliveryFrame": "play-08.png",
+      "offerPresented": true,
+      "choice": "exit",
+      "activeMs": 0,
+      "endReason": "player-exited-at-offer"
+    },
+    {
+      "runId": "start-6",
+      "trace": "start-6/trace.json",
+      "firstDeliveryFrame": "play-10.png",
+      "offerPresented": true,
+      "choice": "continue",
+      "activeMs": 2700,
+      "endReason": "player-stopped"
+    }
+  ]
+}
