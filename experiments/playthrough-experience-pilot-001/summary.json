@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-06",
+  "protocol": "P04-v0.2 weights, task-specific anchors and legal controls",
+  "source": "../../runs/pwb-exp-dec06",
+  "games": [
+    {
+      "id": "P01",
+      "origin": "generated",
+      "gate": "PASS",
+      "scheduled": 6,
+      "naturalWins": 0,
+      "offers": 0,
+      "eligible": 0,
+      "continued": 0,
+      "measuredWeight": 52,
+      "total": null,
+      "bounds": [
+        37.5,
+        85.5
+      ],
+      "items": [
+        {
+          "id": "first-impression",
+          "weight": 10,
+          "status": "measured",
+          "points": 7.5
+        },
+        {
+          "id": "art-coherence",
+          "weight": 10,
+          "status": "measured",
+          "points": 10
+        },
+        {
+          "id": "motion-quality",
+          "weight": 10,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "decisions-control",
+          "weight": 16,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "pacing-challenge",
+          "weight": 12,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "learning-variation",
+          "weight": 12,
+          "status": "measured",
+          "points": 0
+        },
+        {
+          "id": "continuous-session",
+          "weight": 10,
+          "status": "measured",
+          "points": 10
+        },
+        {
+          "id": "repeated-delivery",
+          "weight": 5,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "repeated-recovery",
+          "weight": 5,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "optional-continuation",
+          "weight": 5,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "optional-active-time",
+          "weight": 5,
+          "status": "UNKNOWN",
+          "points": null
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "origin": "generated",
+      "gate": "PASS",
+      "scheduled": 6,
+      "naturalWins": 2,
+      "offers": 2,
+      "eligible": 2,
+      "continued": 0,
+      "measuredWeight": 80,
+      "total": null,
+      "bounds": [
+        51.5,
+        71.5
+      ],
+      "items": [
+        {
+          "id": "first-impression",
+          "weight": 10,
+          "status": "measured",
+          "points": 7.5
+        },
+        {
+          "id": "art-coherence",
+          "weight": 10,
+          "status": "measured",
+          "points": 10
+        },
+        {
+          "id": "motion-quality",
+          "weight": 10,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "decisions-control",
+          "weight": 16,
+          "status": "measured",
+          "points": 8
+        },
+        {
+          "id": "pacing-challenge",
+          "weight": 12,
+          "status": "measured",
+          "points": 6
+        },
+        {
+          "id": "learning-variation",
+          "weight": 12,
+          "status": "measured",
+          "points": 0
+        },
+        {
+          "id": "continuous-session",
+          "weight": 10,
+          "status": "measured",
+          "points": 10
+        },
+        {
+          "id": "repeated-delivery",
+          "weight": 5,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "repeated-recovery",
+          "weight": 5,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "optional-continuation",
+          "weight": 5,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "optional-active-time",
+          "weight": 5,
+          "status": "UNKNOWN",
+          "points": null
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "origin": "generated",
+      "gate": "PASS",
+      "scheduled": 6,
+      "naturalWins": 6,
+      "offers": 6,
+      "eligible": 6,
+      "continued": 6,
+      "measuredWeight": 100,
+      "total": 71.74,
+      "bounds": [
+        71.74,
+        71.74
+      ],
+      "items": [
+        {
+          "id": "first-impression",
+          "weight": 10,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "art-coherence",
+          "weight": 10,
+          "status": "measured",
+          "points": 10
+        },
+        {
+          "id": "motion-quality",
+          "weight": 10,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "decisions-control",
+          "weight": 16,
+          "status": "measured",
+          "points": 16
+        },
+        {
+          "id": "pacing-challenge",
+          "weight": 12,
+          "status": "measured",
+          "points": 6
+        },
+        {
+          "id": "learning-variation",
+          "weight": 12,
+          "status": "measured",
+          "points": 0
+        },
+        {
+          "id": "continuous-session",
+          "weight": 10,
+          "status": "measured",
+          "points": 10
+        },
+        {
+          "id": "repeated-delivery",
+          "weight": 5,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "repeated-recovery",
+          "weight": 5,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "optional-continuation",
+          "weight": 5,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "optional-active-time",
+          "weight": 5,
+          "status": "measured",
+          "points": 4.74
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "origin": "reference",
+      "gate": "PASS",
+      "scheduled": 6,
+      "naturalWins": 2,
+      "offers": 0,
+      "eligible": 0,
+      "continued": 0,
+      "measuredWeight": 64,
+      "total": null,
+      "bounds": [
+        33.75,
+        69.5
+      ],
+      "items": [
+        {
+          "id": "first-impression",
+          "weight": 10,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "art-coherence",
+          "weight": 10,
+          "status": "measured",
+          "points": 7.5
+        },
+        {
+          "id": "motion-quality",
+          "weight": 10,
+          "status": "measured",
+          "points": 5
+        },
+        {
+          "id": "decisions-control",
+          "weight": 16,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "pacing-challenge",
+          "weight": 12,
+          "status": "measured",
+          "points": 6
+        },
+        {
+          "id": "learning-variation",
+          "weight": 12,
+          "status": "measured",
+          "points": 0
+        },
+        {
+          "id": "continuous-session",
+          "weight": 10,
+          "status": "measured",
+          "points": 10
+        },
+        {
+          "id": "repeated-delivery",
+          "weight": 5,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "repeated-recovery",
+          "weight": 5,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "optional-continuation",
+          "weight": 5,
+          "status": "UNKNOWN",
+          "points": null
+        },
+        {
+          "id": "optional-active-time",
+          "weight": 5,
+          "status": "UNKNOWN",
+          "points": null
+        }
+      ]
+    }
+  ],
+  "branchFollowupP05": [
+    {
+      "run": "start-1",
+      "first": "lower",
+      "crossedOther": false,
+      "completedOther": false
+    },
+    {
+      "run": "start-2",
+      "first": "lower",
+      "crossedOther": true,
+      "completedOther": true
+    },
+    {
+      "run": "start-3",
+      "first": "lower",
+      "crossedOther": true,
+      "completedOther": true
+    },
+    {
+      "run": "start-4",
+      "first": "lower",
+      "crossedOther": true,
+      "completedOther": true
+    },
+    {
+      "run": "start-5",
+      "first": "lower",
+      "crossedOther": true,
+      "completedOther": false
+    },
+    {
+      "run": "start-6",
+      "first": "lower",
+      "crossedOther": true,
+      "completedOther": true
+    }
+  ]
+}

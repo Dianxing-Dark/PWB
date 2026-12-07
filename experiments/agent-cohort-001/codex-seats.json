@@ -1,0 +1,8 @@
+{
+  "protocol": "codex-console-1",
+  "note": "Real independent subagent chats, in fixed start-1 through start-6 order; local codex-seat request IDs identify console exchanges, not DashScope API calls.",
+  "P01": ["01a24f12-f561-70b2-9588-d827a28ac244", "01a24f13-16f7-7f93-8cd1-ffc47e54103a", "01a24f13-3a38-7de2-a13e-7080b0c7d25c", "01a24f13-7c23-7d11-812f-730c33ea6efa", "01a24f15-3e95-76c3-a991-485aae71f82e", "01a24f17-5b91-7420-9368-a7585d8ae38d"],
+  "P02": ["01a24f17-79ef-79d3-a5f0-19cb7ea0c1c4", "01a24f17-b742-7bd0-9955-8e13a96a87a3", "01a24f17-d49d-7222-a8d2-d0ad66c9188c", "01a24f17-f112-7860-b9f7-7215343734e0", "01a24f19-674c-7ee1-a983-33fd3e7c6540", "01a24f19-bbf2-7ca0-9585-a20f65875598"],
+  "P06": ["01a24f1a-5cb2-7721-857d-0726daa1b9ec", "01a24f1a-a66c-7da1-b8db-593420135e85", "01a24f1a-c7d1-79b3-8ef3-67a2e0df2c76", "01a24f1b-02eb-7920-b059-e27e0709bc55", "01a24f1b-8702-7e93-8089-b4017590a25d", "01a24f1b-ce03-7b50-bd1c-c4abe447c0f0"],
+  "qualitativeOnly": {"P01":"01a24f0f-a0dd-7bc3-9eb7-041957bf0472", "P02":"01a24f0f-c07b-7023-b74a-1449dddc61e6"}
+}

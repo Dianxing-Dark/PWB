@@ -1,6 +1,6 @@
 # PlayableWorld-Bench
 
-A benchmark for playability in coding-agent-generated interactive worlds. **Current focus is P04 Highline Freight.** We are using this browser-native 3D cargo puzzle to finish the capture, scoring, and replay workflow before expanding experience evaluation to other tasks.
+A benchmark for playability in coding-agent-generated interactive worlds. **P04 Highline Freight is the worked example.** Its evidence workflow has been adapted to [four further playthroughs](experiments/playthrough-experience-pilot-001/README.md) and [20 local mechanism tasks](experiments/local-experience-pilot-001/README.md). The reports distinguish free model play, scripted routes, reference implementations and generated submissions.
 
 ## Play P04 Highline Freight
 
@@ -45,7 +45,15 @@ For the v0.2 follow-up, use the same artifact and original play trace. The playe
 
 The scorer emits Markdown and JSON reports. In the optional phase, active time is sampled during held movement keys and verified from position changes relative to the supporting surface or from new surface contacts. Passive lift rides, blocked inputs, repeated movement segments, and model or tool latency are excluded. At least four eligible sessions are required to score continuation.
 
+When comparing several builds on one machine, `PWB_P04_PARALLEL_PAGES` limits pages per follow-up runner (default 4), and `PWB_P04_CAPTURE_TIMEOUT_MS` sets the screenshot timeout (default 5000). On compatible Macs, `PWB_P04_ANGLE_BACKEND=metal` enables hardware rendering; the default is SwiftShader. Use the same settings across compared model-play batches. The follow-up report records all three settings.
+
 ## Other pilot tasks
+
+All **25 registered tasks** have playable reference layouts; only **5** are full playthrough tasks. See the [experience evaluation plans for the other 24 tasks](pilot/experience/README.md). These are task-specific protocols, not 24 new gameplay ratings. Run `node scripts/experience-plans.mjs --check` to cross-check coverage, or `node scripts/experience-plans.mjs --task P05` to read a card alongside its functional cases.
+
+The [formal four-game experience results](experiments/playthrough-formal-002/README.md) and [gap review](experiments/playthrough-formal-002/review.md) distinguish scored items, insufficient voluntary choices and structurally unmeasurable repetitions. No historical or incomplete score is rescaled to 100.
+
+The [independent agent cohorts](experiments/agent-cohort-001/README.md) add fresh screen-only plays and four complete natural-play scorecards, plus a separate standardized demonstration/takeover comparison. P06's replay-enabled derivative is versioned separately from the original reference.
 
 ### Run P01
 

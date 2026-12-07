@@ -1,0 +1,206 @@
+{
+  "id": "P02",
+  "player": "codex-native-blind-1",
+  "playerProtocol": "codex-console-1",
+  "artifactVersion": "922d993e8a825088653eec970b3b2171116eb0da2c53ffcd53a23a2199d976d8",
+  "gate": "PASS",
+  "starts": 6,
+  "completeRegistry": true,
+  "valid": 6,
+  "wins": 6,
+  "offers": 6,
+  "continues": 0,
+  "earned": 48.5,
+  "coveredWeight": 84,
+  "bounds": [
+    48.5,
+    64.5
+  ],
+  "score": null,
+  "samples": [
+    {
+      "run": "start-1",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 8840,
+      "firstWin": "a0:t515",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P02/start-1/trace.json",
+      "requests": 5
+    },
+    {
+      "run": "start-2",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 8970,
+      "firstWin": "a0:t522",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P02/start-2/trace.json",
+      "requests": 5
+    },
+    {
+      "run": "start-3",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 8830,
+      "firstWin": "a0:t514",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P02/start-3/trace.json",
+      "requests": 5
+    },
+    {
+      "run": "start-4",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 8735,
+      "firstWin": "a0:t508",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P02/start-4/trace.json",
+      "requests": 5
+    },
+    {
+      "run": "start-5",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 8780,
+      "firstWin": "a0:t511",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P02/start-5/trace.json",
+      "requests": 5
+    },
+    {
+      "run": "start-6",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 8845,
+      "firstWin": "a0:t512",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P02/start-6/trace.json",
+      "requests": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "first-impression",
+      "name": "第一眼吸引力",
+      "weight": 10,
+      "points": 7.5,
+      "reason": "L3/4 · F001 · 首图呈现完整的继电器站场景：左侧入口角色、木箱与A/B踏板、橙色警示的OPEN PIT、右侧红色封闭闸门与绿色EXIT形成清晰的空间分区，青绿/橙红对比明确，标题Interlock与任务说明引导视线；但整体为偏暗的示意图风格，元素较小且分散，焦点鲜明度略逊于最强锚点。"
+    },
+    {
+      "id": "art-coherence",
+      "name": "构图与风格",
+      "weight": 10,
+      "points": 10,
+      "reason": "L4/4 · F002, F061, F082 · F002、F061、F082 三个阶段共用同一深青网格底、等宽字体与橙/青配色，层次清晰（标题—状态条—操作区）；危险区橙色斜纹、A/B 板与门的状态色一致变化，形成可辨认的电路联锁主题。"
+    },
+    {
+      "id": "motion-quality",
+      "name": "动态质感",
+      "weight": 10,
+      "points": 5,
+      "reason": "L2/4 · F014, F015, F016, F017, F018, F019 · F014–F019为同一连续序列（tick 450→470，每步4刻），玩家圆点自B板右侧沿导线逐帧右移：F016抵达门左缘、F017–F018叠于开启的门带上、F019越至门右侧，穿门动作衔接成立且无跳变；但角色仅为带朝向刻痕的圆点，无启停缓动或状态反馈表现，属简洁水平。"
+    },
+    {
+      "id": "decisions-control",
+      "name": "选择与掌控感",
+      "weight": 16,
+      "points": null,
+      "reason": "缺少选择项自己的一对已执行操作、结果与对应画面，或缺少模型玩家记录。"
+    },
+    {
+      "id": "pacing-challenge",
+      "name": "节奏与挑战",
+      "weight": 12,
+      "points": 6,
+      "reason": "L2/4 · F088, F089, F090, F091 · 两段操作均从A1 B0门闭出发，经s/d/s/wait序列触发B板、双板计时至100%并开门（F089/F091），能区分踩B与等待阶段；但未见根据危险边界调整路线或失败恢复的证据，两段路径几乎相同且无阶段切换反馈。"
+    },
+    {
+      "id": "learning-variation",
+      "name": "策略调整与进步",
+      "weight": 12,
+      "points": 0,
+      "reason": "L0/4 · F092, F093, F094 · 三方对照在避坑、摆箱、保持双板与放行上均无可复验收益：基线F092本身已零触坑、零重试、零中断双板并一次通关，调整F093各项指标完全相同（仅输入时长8840→8330ms的微小差异），重放F094与F093逐步一致，不构成独立泛化或稳定改善。"
+    },
+    {
+      "id": "continuous-session",
+      "name": "同会话运行",
+      "weight": 10,
+      "points": 10,
+      "reason": "One real page: 602355 ms through last checked route/heartbeat, 82 native restarts; host elapsed 602391 ms."
+    },
+    {
+      "id": "repeated-delivery",
+      "name": "标准交付重复",
+      "weight": 5,
+      "points": 5,
+      "reason": "verified completed rounds (uncapped): 正常双板过门 21, 危险区重试 21, 短踩 B 后重新计时 20; target 10 each; verified"
+    },
+    {
+      "id": "repeated-recovery",
+      "name": "偏离后恢复",
+      "weight": 5,
+      "points": 5,
+      "reason": "verified completed rounds (uncapped): 正常双板过门 21, 危险区重试 21, 短踩 B 后重新计时 20; target 10 each; verified"
+    },
+    {
+      "id": "optional-continuation",
+      "name": "主动续玩比例",
+      "weight": 5,
+      "points": 0,
+      "reason": "independent starts 6/6; verified natural wins 6; offers 6; eligible denominator 6; chose continue 0, exit 6; continued with gameplay 0. Verified model-player proxy; not human retention."
+    },
+    {
+      "id": "optional-active-time",
+      "name": "续玩有效时长",
+      "weight": 5,
+      "points": 0,
+      "reason": "6 eligible samples; cap each at 10000 ms before averaging; exit = 0. Verified model-player proxy; not human retention."
+    }
+  ],
+  "soak": {
+    "verified": true,
+    "counts": [
+      21,
+      21,
+      20
+    ],
+    "checkedMs": 602355
+  },
+  "sources": {
+    "judge": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/judged/P02.json",
+    "packet": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/judged/P02-packet.json",
+    "native": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/pwb-exp-dec06/plates/P02/evidence.json",
+    "cohort": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P02"
+  }
+}

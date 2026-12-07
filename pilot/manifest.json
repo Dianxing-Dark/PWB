@@ -344,10 +344,10 @@
   "candidateInventory": "candidate-inventory.json",
   "runReportSchema": "evaluator/run-report.schema.json",
   "implementationSummary": {
-    "runnableTasks": 19,
-    "implementedChecks": 155,
+    "runnableTasks": 25,
+    "implementedChecks": 202,
     "candidateTasks": 30,
-    "plannedPilotTasks": 19,
+    "plannedPilotTasks": 25,
     "matched2dControls": 3,
     "runnable2dControls": 3
   }

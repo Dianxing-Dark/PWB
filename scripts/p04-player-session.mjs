@@ -3,6 +3,10 @@ import { join } from "node:path";
 export const commandPattern = /^(?:[wasd]|wait) \d{1,4}$/;
 
 export async function openP04Player(browser, server, folder) {
+  const captureTimeoutMs = Number(process.env.PWB_P04_CAPTURE_TIMEOUT_MS ?? 5000);
+  if (!Number.isInteger(captureTimeoutMs) || captureTimeoutMs < 1000 || captureTimeoutMs > 120000) {
+    throw new Error("PWB_P04_CAPTURE_TIMEOUT_MS must be an integer from 1000 to 120000.");
+  }
   const page = await browser.newPage({ viewport: { width: 960, height: 720 } });
   const actions = [];
   const snapshot = () => page.evaluate(() => ({ ...window.__gameTest.getSnapshot(), browserMs: performance.now() }));
@@ -10,7 +14,7 @@ export async function openP04Player(browser, server, folder) {
 
   async function capture(action) {
     const frame = `play-${String(actions.length).padStart(2, "0")}.png`;
-    await page.screenshot({ path: join(folder, frame), timeout: 5000 });
+    await page.screenshot({ path: join(folder, frame), timeout: captureTimeoutMs });
     const entry = { ...action, frame, state: await snapshot() };
     actions.push(entry);
     return entry;

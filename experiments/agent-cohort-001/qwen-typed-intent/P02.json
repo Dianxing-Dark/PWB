@@ -1,0 +1,206 @@
+{
+  "id": "P02",
+  "player": "qwen4-max",
+  "playerProtocol": "visual-memory-1",
+  "artifactVersion": "922d993e8a825088653eec970b3b2171116eb0da2c53ffcd53a23a2199d976d8",
+  "gate": "PASS",
+  "starts": 6,
+  "completeRegistry": true,
+  "valid": 5,
+  "wins": 5,
+  "offers": 5,
+  "continues": 0,
+  "earned": 76.5,
+  "coveredWeight": 100,
+  "bounds": [
+    76.5,
+    76.5
+  ],
+  "score": 76.5,
+  "samples": [
+    {
+      "run": "start-1",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 49010,
+      "firstWin": "a4:t1252",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P02/start-1/trace.json",
+      "requests": 20
+    },
+    {
+      "run": "start-2",
+      "won": false,
+      "offered": false,
+      "choice": null,
+      "eligible": false,
+      "continued": false,
+      "capability": "not-reached",
+      "activeMs": null,
+      "end": "tool-turn-budget",
+      "firstInputMs": 30450,
+      "firstWin": null,
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P02/start-2/trace.json",
+      "requests": 24
+    },
+    {
+      "run": "start-3",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 19730,
+      "firstWin": "a2:t662",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P02/start-3/trace.json",
+      "requests": 15
+    },
+    {
+      "run": "start-4",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 20660,
+      "firstWin": "a1:t995",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P02/start-4/trace.json",
+      "requests": 14
+    },
+    {
+      "run": "start-5",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 18130,
+      "firstWin": "a0:t1067",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P02/start-5/trace.json",
+      "requests": 10
+    },
+    {
+      "run": "start-6",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 40160,
+      "firstWin": "a4:t717",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P02/start-6/trace.json",
+      "requests": 16
+    }
+  ],
+  "items": [
+    {
+      "id": "first-impression",
+      "name": "第一眼吸引力",
+      "weight": 10,
+      "points": 7.5,
+      "reason": "L3/4 · F001 · 首图呈现完整的继电器站场景：左侧入口角色、木箱与A/B踏板、橙色警示的OPEN PIT、右侧红色封闭闸门与绿色EXIT形成清晰的空间分区，青绿/橙红对比明确，标题Interlock与任务说明引导视线；但整体为偏暗的示意图风格，元素较小且分散，焦点鲜明度略逊于最强锚点。"
+    },
+    {
+      "id": "art-coherence",
+      "name": "构图与风格",
+      "weight": 10,
+      "points": 10,
+      "reason": "L4/4 · F002, F061, F082 · F002、F061、F082 三个阶段共用同一深青网格底、等宽字体与橙/青配色，层次清晰（标题—状态条—操作区）；危险区橙色斜纹、A/B 板与门的状态色一致变化，形成可辨认的电路联锁主题。"
+    },
+    {
+      "id": "motion-quality",
+      "name": "动态质感",
+      "weight": 10,
+      "points": 5,
+      "reason": "L2/4 · F014, F015, F016, F017, F018, F019 · F014–F019为同一连续序列（tick 450→470，每步4刻），玩家圆点自B板右侧沿导线逐帧右移：F016抵达门左缘、F017–F018叠于开启的门带上、F019越至门右侧，穿门动作衔接成立且无跳变；但角色仅为带朝向刻痕的圆点，无启停缓动或状态反馈表现，属简洁水平。"
+    },
+    {
+      "id": "decisions-control",
+      "name": "选择与掌控感",
+      "weight": 16,
+      "points": 16,
+      "reason": "L4/4 · F088, F089, F090, F091 · F089与F091起始局面相同（A1 B0门闭，位置6.25,0,3.17）：F089直行s后弹出'You fell into the pit'失败、门仍SEALEAD；F091改走w/d绕行再s站上B，显示B ENGAGED、INTERLOCK 100%、GATE OPEN，同局面对照把直行入坑与绕行留板放行明确联系起来。"
+    },
+    {
+      "id": "pacing-challenge",
+      "name": "节奏与挑战",
+      "weight": 12,
+      "points": 6,
+      "reason": "L2/4 · F093, F095 · F093显示尝试4中d摆箱后s/a触及危险区进入失败态，F095显示尝试1中d摆箱、s实触B使B ENGAGED但门仍闭、互锁0%；两段可区分摆箱、踩B与等待阶段，但未见根据危险边界调整路线或重建计时推进通关的反馈。"
+    },
+    {
+      "id": "learning-variation",
+      "name": "策略调整与进步",
+      "weight": 12,
+      "points": 12,
+      "reason": "L4/4 · F096, F097, F098 · 基线F096（ATTEMPT 05）经3次触坑、4次重试才通关；调整F097与重放F098均一次通关，轨迹显示先w绕到z≈1.4边界外再d推进，0触坑0重试，双板充能至120刻后放行并保持开启，输入复验重现同一绕行与板门推进。"
+    },
+    {
+      "id": "continuous-session",
+      "name": "同会话运行",
+      "weight": 10,
+      "points": 10,
+      "reason": "One real page: 602355 ms through last checked route/heartbeat, 82 native restarts; host elapsed 602391 ms."
+    },
+    {
+      "id": "repeated-delivery",
+      "name": "标准交付重复",
+      "weight": 5,
+      "points": 5,
+      "reason": "verified completed rounds (uncapped): 正常双板过门 21, 危险区重试 21, 短踩 B 后重新计时 20; target 10 each; verified"
+    },
+    {
+      "id": "repeated-recovery",
+      "name": "偏离后恢复",
+      "weight": 5,
+      "points": 5,
+      "reason": "verified completed rounds (uncapped): 正常双板过门 21, 危险区重试 21, 短踩 B 后重新计时 20; target 10 each; verified"
+    },
+    {
+      "id": "optional-continuation",
+      "name": "主动续玩比例",
+      "weight": 5,
+      "points": 0,
+      "reason": "independent starts 6/6; verified natural wins 5; offers 5; eligible denominator 5; chose continue 0, exit 5; continued with gameplay 0. Verified model-player proxy; not human retention."
+    },
+    {
+      "id": "optional-active-time",
+      "name": "续玩有效时长",
+      "weight": 5,
+      "points": 0,
+      "reason": "5 eligible samples; cap each at 10000 ms before averaging; exit = 0. Verified model-player proxy; not human retention."
+    }
+  ],
+  "soak": {
+    "verified": true,
+    "counts": [
+      21,
+      21,
+      20
+    ],
+    "checkedMs": 602355
+  },
+  "sources": {
+    "judge": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/judged-typed-intent/P02.json",
+    "packet": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/judged-typed-intent/P02-packet.json",
+    "native": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/pwb-exp-dec06/plates/P02/evidence.json",
+    "cohort": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P02"
+  }
+}

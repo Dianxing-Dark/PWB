@@ -1,0 +1,196 @@
+{
+  "id": "P06",
+  "player": "qwen4-max",
+  "playerProtocol": "visual-memory-1",
+  "artifactVersion": "9614ad82c523a115ebac8cd4470d067a0481531c67bacc56538342948f9e56a6",
+  "gate": "PASS",
+  "starts": 6,
+  "completeRegistry": true,
+  "valid": 3,
+  "wins": 3,
+  "offers": 3,
+  "continues": 0,
+  "earned": 55,
+  "coveredWeight": 90,
+  "bounds": [
+    55,
+    65
+  ],
+  "score": null,
+  "samples": [
+    {
+      "run": "start-1",
+      "won": false,
+      "offered": false,
+      "choice": null,
+      "eligible": false,
+      "continued": false,
+      "capability": "not-reached",
+      "activeMs": null,
+      "end": "tool-turn-budget",
+      "firstInputMs": 28610,
+      "firstWin": null,
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P06/start-1/trace.json",
+      "requests": 24
+    },
+    {
+      "run": "start-2",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 6460,
+      "firstWin": "a0:t387",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P06/start-2/trace.json",
+      "requests": 10
+    },
+    {
+      "run": "start-3",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P06/start-3/trace.json",
+      "error": "trace error: The operation was aborted due to timeout"
+    },
+    {
+      "run": "start-4",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 6990,
+      "firstWin": "a0:t420",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P06/start-4/trace.json",
+      "requests": 13
+    },
+    {
+      "run": "start-5",
+      "won": false,
+      "offered": false,
+      "choice": null,
+      "eligible": false,
+      "continued": false,
+      "capability": "not-reached",
+      "activeMs": null,
+      "end": "tool-turn-budget",
+      "firstInputMs": 25330,
+      "firstWin": null,
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P06/start-5/trace.json",
+      "requests": 24
+    },
+    {
+      "run": "start-6",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 16050,
+      "firstWin": "a0:t963",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P06/start-6/trace.json",
+      "requests": 21
+    }
+  ],
+  "items": [
+    {
+      "id": "first-impression",
+      "name": "第一眼吸引力",
+      "weight": 10,
+      "points": 5,
+      "reason": "L2/4 · F001 · 首图呈现完整的平台场景，橙色屏障、工人角色与蓝/绿色垫在深色背景上可辨，空间层次清楚；但物体细小、画面大面积留白且对比平淡，缺乏鲜明的视觉焦点。"
+    },
+    {
+      "id": "art-coherence",
+      "name": "构图与风格",
+      "weight": 10,
+      "points": 5,
+      "reason": "L2/4 · F005, F043, F046 · 三帧共用同一深蓝背景、灰色平台与橙色屏障，界面标题、按键提示和底部状态栏布局一致，风格大体统一；但场景为极简几何体，材质与细节有限，工人/发射器仅靠色块区分，主题可辨认度一般。"
+    },
+    {
+      "id": "motion-quality",
+      "name": "动态质感",
+      "weight": 10,
+      "points": 5,
+      "reason": "L2/4 · F011, F012, F013, F014, F017, F018 · F011–F014（tick 102→111，每步3刻）中角色逐步移向蓝色踏板，位移连续无跳变；关机后F017发射器顶由橙转绿、踏板转绿且状态栏同步为Disabled，F018红色脉冲线消失，动作与反馈衔接成立但表现仅为简单换色与线条显隐，缺乏启停过渡的表现力。"
+    },
+    {
+      "id": "decisions-control",
+      "name": "选择与掌控感",
+      "weight": 16,
+      "points": 8,
+      "reason": "L2/4 · F059, F060, F061, F062 · F060中w移动使Mission从In progress变为Exit reached（胜利），而F062中d+wait未改变阶段仍为In progress，两次操作在发射器已关闭、工人已救的相近状态下产生了可辨的不同推进后果；但缺少掩护/暴露或关机交互的对照取证，无法达到更高锚点。"
+    },
+    {
+      "id": "pacing-challenge",
+      "name": "节奏与挑战",
+      "weight": 12,
+      "points": 6,
+      "reason": "L2/4 · F063, F064, F065, F066 · F063→F064显示发射器Disabled、工人已救后按w仅9刻即Exit reached，可从关机与工人状态读出撤离时机；但F065→F066的a加wait共34刻无阶段切换，未见利用掩护等待或重试反馈推进下一段的证据。"
+    },
+    {
+      "id": "learning-variation",
+      "name": "策略调整与进步",
+      "weight": 12,
+      "points": 6,
+      "reason": "L2/4 · F067, F068, F069 · 基线F067关机在tick208、救援tick649，调整后F068提前到tick28关机、tick214救援且中弹仍为0，复验F069重现同一关机→救援进度；但三帧Mission均为In progress、通关0，出口段仍在无效徘徊，未达更深进度。"
+    },
+    {
+      "id": "continuous-session",
+      "name": "同会话运行",
+      "weight": 10,
+      "points": 10,
+      "reason": "One real page: 600152.8 ms through last checked route/heartbeat, 40 native restarts; host elapsed 600275 ms."
+    },
+    {
+      "id": "repeated-delivery",
+      "name": "标准交付重复",
+      "weight": 5,
+      "points": 5,
+      "reason": "verified completed rounds (uncapped): 直接救援撤离 10, 中弹重试后撤离 10, 独立非终态偏离后撤离 10; target 10 each; verified"
+    },
+    {
+      "id": "repeated-recovery",
+      "name": "偏离后恢复",
+      "weight": 5,
+      "points": 5,
+      "reason": "verified completed rounds (uncapped): 直接救援撤离 10, 中弹重试后撤离 10, 独立非终态偏离后撤离 10; target 10 each; verified"
+    },
+    {
+      "id": "optional-continuation",
+      "name": "主动续玩比例",
+      "weight": 5,
+      "points": null,
+      "reason": "independent starts 6/6; verified natural wins 3; offers 3; eligible denominator 3; chose continue 0, exit 3; continued with gameplay 0. UNKNOWN — need exactly six independent starts and ≥4 auditable choices."
+    },
+    {
+      "id": "optional-active-time",
+      "name": "续玩有效时长",
+      "weight": 5,
+      "points": null,
+      "reason": "3 eligible samples; cap each at 10000 ms before averaging; exit = 0. UNKNOWN — need exactly six independent starts and ≥4 auditable choices."
+    }
+  ],
+  "soak": {
+    "verified": true,
+    "counts": [
+      10,
+      10,
+      10
+    ],
+    "checkedMs": 600152.8000000119
+  },
+  "sources": {
+    "judge": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/judged/P06.json",
+    "packet": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/judged/P06-packet.json",
+    "native": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/rescue-repeat/evidence.json",
+    "cohort": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/model/P06"
+  }
+}

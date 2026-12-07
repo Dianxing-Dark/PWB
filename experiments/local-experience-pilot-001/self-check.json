@@ -1,0 +1,15 @@
+{
+  "reference": 20,
+  "generated": 3,
+  "itemDecisions": 253,
+  "frameRoles": 260,
+  "PNGFiles": 248,
+  "trialChecks": 69,
+  "replayHashes": 32,
+  "judgeReceipts": 23,
+  "gradedItems": 85,
+  "scopedSoaks": 2,
+  "reportSha256": "9f519c056fbe23dc03a903b18a344ed5a88004a3487fa548effc2b60158a1f3f",
+  "submittedSealSha256": "9cb397fb183c0349863d67628ba2fb474d9549c65e2ff75913fd24bc885f6830",
+  "checkedAt": "2026-12-06T14:11:43.181Z"
+}

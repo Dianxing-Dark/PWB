@@ -1,0 +1,760 @@
+{
+  "date": "2026-12-07",
+  "kind": "agent-cohort-results",
+  "naturalItemsScored": 44,
+  "standardizedItemsScored": 44,
+  "games": [
+    {
+      "id": "P01",
+      "version": "原冻结版",
+      "natural": {
+        "source": "codex-first-win/P01.md",
+        "player": "codex-native-blind-1",
+        "score": 74,
+        "items": [
+          {
+            "id": "first-impression",
+            "name": "第一眼吸引力",
+            "weight": 10,
+            "points": 7.5,
+            "reason": "L3/4 · F001 · 首图以等距双层平台、坡道与闸门构成完整空间，蓝色角色、橙色货箱和青绿描边在暗底上形成清晰对比，右侧大标题与步骤面板强化焦点；但整体色调偏冷暗、主体尺寸较小，视觉冲击略逊于鲜明夺人的程度。"
+          },
+          {
+            "id": "art-coherence",
+            "name": "构图与风格",
+            "weight": 10,
+            "points": 7.5,
+            "reason": "L3/4 · F002, F056, F082 · 三帧均为同一等距金库场景，深蓝网格底、青绿描边与橙棕货箱材质统一，右侧任务面板与图例风格一致；下层A板、坡道、上层B板与门区层次清楚，主题可辨认，但仅见单一场景的不同状态，细节变化有限。"
+          },
+          {
+            "id": "motion-quality",
+            "name": "动态质感",
+            "weight": 10,
+            "points": 5,
+            "reason": "L2/4 · F024, F025, F026, F027, F028, F029 · F024–F029为同一连续序列（tick 491→510，间隔3–4刻），玩家从门前逐步前移穿过开启的门区，位置逐帧小幅推进、无跳变或剪接，动作衔接成立；但仅有位移与脚下光环，未见明显的启停或状态变化表现，表现简洁。"
+          },
+          {
+            "id": "decisions-control",
+            "name": "选择与掌控感",
+            "weight": 16,
+            "points": 16,
+            "reason": "L4/4 · F085, F086, F087, F088 · 两次尝试均从同一下层起点(0,0,3.19)、A1 B0门闭的相近板态出发：F086中s+d使玩家移到坡道底端且保持存活、无阶段切换；F088中更长的s使支撑变为无支撑，随后d导致跌落失败（Signal lost，y=-3.61）。不同走法直接造成保住位置与跌落的后果差异，可归因于操作。"
+          },
+          {
+            "id": "pacing-challenge",
+            "name": "节奏与挑战",
+            "weight": 12,
+            "points": 6,
+            "reason": "L2/4 · F089, F090, F091, F092 · 两段均为双板已就位后的等门计时：F089→F090 等待约120刻后按 w 抵达出口并出现 Vault cleared，F091→F092 仅 wait 后门开但仍停在上板未走出；有明确进展与计时反馈，但操作主体是重复的站板等待，无坡道定位或重摆箱的引导性反馈。"
+          },
+          {
+            "id": "learning-variation",
+            "name": "策略调整与进步",
+            "weight": 12,
+            "points": 12,
+            "reason": "L4/4 · F093, F094, F095 · 基线F093在tick277跌落失败后重试才通关（1次失败/1次重试，输入14120ms）；调整F094从同一入口(0,0,3.2)出发，避开原失足点、零失败零重试直接通关（8910ms），复验F095以相同轨迹重现该收益，同等进度下恢复成本明显降低。"
+          },
+          {
+            "id": "continuous-session",
+            "name": "同会话运行",
+            "weight": 10,
+            "points": 10,
+            "reason": "One real page: 608692 ms through last checked route/heartbeat, 83 native restarts; host elapsed 608700 ms."
+          },
+          {
+            "id": "repeated-delivery",
+            "name": "标准交付重复",
+            "weight": 5,
+            "points": 5,
+            "reason": "verified completed rounds (uncapped): 正常双板过门 21, 跌落重试 21, 短踩 B 后重新计时 21; target 10 each; verified"
+          },
+          {
+            "id": "repeated-recovery",
+            "name": "偏离后恢复",
+            "weight": 5,
+            "points": 5,
+            "reason": "verified completed rounds (uncapped): 正常双板过门 21, 跌落重试 21, 短踩 B 后重新计时 21; target 10 each; verified"
+          },
+          {
+            "id": "optional-continuation",
+            "name": "主动续玩比例",
+            "weight": 5,
+            "points": 0,
+            "reason": "independent starts 6/6; verified natural wins 6; offers 4; eligible denominator 4; chose continue 0, exit 4; continued with gameplay 0. Verified model-player proxy; not human retention."
+          },
+          {
+            "id": "optional-active-time",
+            "name": "续玩有效时长",
+            "weight": 5,
+            "points": 0,
+            "reason": "4 eligible samples; cap each at 10000 ms before averaging; exit = 0. Verified model-player proxy; not human retention."
+          }
+        ],
+        "wins": 6,
+        "eligible": 4,
+        "continued": 0
+      },
+      "panels": [
+        {
+          "player": "qwen4-max",
+          "source": "qwen/P01.md",
+          "wins": 1,
+          "eligible": 1,
+          "continued": 0,
+          "score": null,
+          "missing": [
+            "optional-continuation",
+            "optional-active-time"
+          ]
+        },
+        {
+          "player": "codex-native-blind-1",
+          "source": "codex-first-win/P01.md",
+          "wins": 6,
+          "eligible": 4,
+          "continued": 0,
+          "score": 74,
+          "missing": []
+        }
+      ],
+      "standardized": {
+        "artifactVersion": "8fed037aaf77ad44054f9b159272b3592ae8d9d6cae6c6be59d6349a224d83ee",
+        "baseSource": "../playthrough-formal-002/P01.md",
+        "source": "../../runs/agent-cohort-001/standardized/report.md",
+        "exits": 6,
+        "eligible": 6,
+        "items": [
+          {
+            "id": "first-impression",
+            "weight": 10,
+            "points": 7.5
+          },
+          {
+            "id": "art-coherence",
+            "weight": 10,
+            "points": 7.5
+          },
+          {
+            "id": "motion-quality",
+            "weight": 10,
+            "points": 5
+          },
+          {
+            "id": "decisions-control",
+            "weight": 16,
+            "points": 16
+          },
+          {
+            "id": "pacing-challenge",
+            "weight": 12,
+            "points": 3
+          },
+          {
+            "id": "learning-variation",
+            "weight": 12,
+            "points": 0
+          },
+          {
+            "id": "continuous-session",
+            "weight": 10,
+            "points": 10
+          },
+          {
+            "id": "repeated-delivery",
+            "weight": 5,
+            "points": 5
+          },
+          {
+            "id": "repeated-recovery",
+            "weight": 5,
+            "points": 5
+          },
+          {
+            "id": "standardized-optional-continuation",
+            "numerator": 0,
+            "denominator": 6,
+            "weight": 5,
+            "points": 0
+          },
+          {
+            "id": "standardized-optional-active-time",
+            "numerator": 0,
+            "denominator": 60000,
+            "weight": 5,
+            "points": 0
+          }
+        ],
+        "total": 59
+      }
+    },
+    {
+      "id": "P02",
+      "version": "原冻结版",
+      "natural": {
+        "source": "qwen-typed-intent/P02.md",
+        "player": "qwen4-max",
+        "score": 76.5,
+        "items": [
+          {
+            "id": "first-impression",
+            "name": "第一眼吸引力",
+            "weight": 10,
+            "points": 7.5,
+            "reason": "L3/4 · F001 · 首图呈现完整的继电器站场景：左侧入口角色、木箱与A/B踏板、橙色警示的OPEN PIT、右侧红色封闭闸门与绿色EXIT形成清晰的空间分区，青绿/橙红对比明确，标题Interlock与任务说明引导视线；但整体为偏暗的示意图风格，元素较小且分散，焦点鲜明度略逊于最强锚点。"
+          },
+          {
+            "id": "art-coherence",
+            "name": "构图与风格",
+            "weight": 10,
+            "points": 10,
+            "reason": "L4/4 · F002, F061, F082 · F002、F061、F082 三个阶段共用同一深青网格底、等宽字体与橙/青配色，层次清晰（标题—状态条—操作区）；危险区橙色斜纹、A/B 板与门的状态色一致变化，形成可辨认的电路联锁主题。"
+          },
+          {
+            "id": "motion-quality",
+            "name": "动态质感",
+            "weight": 10,
+            "points": 5,
+            "reason": "L2/4 · F014, F015, F016, F017, F018, F019 · F014–F019为同一连续序列（tick 450→470，每步4刻），玩家圆点自B板右侧沿导线逐帧右移：F016抵达门左缘、F017–F018叠于开启的门带上、F019越至门右侧，穿门动作衔接成立且无跳变；但角色仅为带朝向刻痕的圆点，无启停缓动或状态反馈表现，属简洁水平。"
+          },
+          {
+            "id": "decisions-control",
+            "name": "选择与掌控感",
+            "weight": 16,
+            "points": 16,
+            "reason": "L4/4 · F088, F089, F090, F091 · F089与F091起始局面相同（A1 B0门闭，位置6.25,0,3.17）：F089直行s后弹出'You fell into the pit'失败、门仍SEALEAD；F091改走w/d绕行再s站上B，显示B ENGAGED、INTERLOCK 100%、GATE OPEN，同局面对照把直行入坑与绕行留板放行明确联系起来。"
+          },
+          {
+            "id": "pacing-challenge",
+            "name": "节奏与挑战",
+            "weight": 12,
+            "points": 6,
+            "reason": "L2/4 · F093, F095 · F093显示尝试4中d摆箱后s/a触及危险区进入失败态，F095显示尝试1中d摆箱、s实触B使B ENGAGED但门仍闭、互锁0%；两段可区分摆箱、踩B与等待阶段，但未见根据危险边界调整路线或重建计时推进通关的反馈。"
+          },
+          {
+            "id": "learning-variation",
+            "name": "策略调整与进步",
+            "weight": 12,
+            "points": 12,
+            "reason": "L4/4 · F096, F097, F098 · 基线F096（ATTEMPT 05）经3次触坑、4次重试才通关；调整F097与重放F098均一次通关，轨迹显示先w绕到z≈1.4边界外再d推进，0触坑0重试，双板充能至120刻后放行并保持开启，输入复验重现同一绕行与板门推进。"
+          },
+          {
+            "id": "continuous-session",
+            "name": "同会话运行",
+            "weight": 10,
+            "points": 10,
+            "reason": "One real page: 602355 ms through last checked route/heartbeat, 82 native restarts; host elapsed 602391 ms."
+          },
+          {
+            "id": "repeated-delivery",
+            "name": "标准交付重复",
+            "weight": 5,
+            "points": 5,
+            "reason": "verified completed rounds (uncapped): 正常双板过门 21, 危险区重试 21, 短踩 B 后重新计时 20; target 10 each; verified"
+          },
+          {
+            "id": "repeated-recovery",
+            "name": "偏离后恢复",
+            "weight": 5,
+            "points": 5,
+            "reason": "verified completed rounds (uncapped): 正常双板过门 21, 危险区重试 21, 短踩 B 后重新计时 20; target 10 each; verified"
+          },
+          {
+            "id": "optional-continuation",
+            "name": "主动续玩比例",
+            "weight": 5,
+            "points": 0,
+            "reason": "independent starts 6/6; verified natural wins 5; offers 5; eligible denominator 5; chose continue 0, exit 5; continued with gameplay 0. Verified model-player proxy; not human retention."
+          },
+          {
+            "id": "optional-active-time",
+            "name": "续玩有效时长",
+            "weight": 5,
+            "points": 0,
+            "reason": "5 eligible samples; cap each at 10000 ms before averaging; exit = 0. Verified model-player proxy; not human retention."
+          }
+        ],
+        "wins": 5,
+        "eligible": 5,
+        "continued": 0
+      },
+      "panels": [
+        {
+          "player": "qwen4-max",
+          "source": "qwen-typed-intent/P02.md",
+          "wins": 5,
+          "eligible": 5,
+          "continued": 0,
+          "score": 76.5,
+          "missing": []
+        },
+        {
+          "player": "codex-native-blind-1",
+          "source": "codex/P02.md",
+          "wins": 6,
+          "eligible": 6,
+          "continued": 0,
+          "score": null,
+          "missing": [
+            "decisions-control"
+          ]
+        }
+      ],
+      "standardized": {
+        "artifactVersion": "922d993e8a825088653eec970b3b2171116eb0da2c53ffcd53a23a2199d976d8",
+        "baseSource": "../playthrough-formal-002/P02.md",
+        "source": "../../runs/agent-cohort-001/standardized/report.md",
+        "exits": 6,
+        "eligible": 6,
+        "items": [
+          {
+            "id": "first-impression",
+            "weight": 10,
+            "points": 7.5
+          },
+          {
+            "id": "art-coherence",
+            "weight": 10,
+            "points": 10
+          },
+          {
+            "id": "motion-quality",
+            "weight": 10,
+            "points": 5
+          },
+          {
+            "id": "decisions-control",
+            "weight": 16,
+            "points": 12
+          },
+          {
+            "id": "pacing-challenge",
+            "weight": 12,
+            "points": 6
+          },
+          {
+            "id": "learning-variation",
+            "weight": 12,
+            "points": 0
+          },
+          {
+            "id": "continuous-session",
+            "weight": 10,
+            "points": 10
+          },
+          {
+            "id": "repeated-delivery",
+            "weight": 5,
+            "points": 5
+          },
+          {
+            "id": "repeated-recovery",
+            "weight": 5,
+            "points": 5
+          },
+          {
+            "id": "standardized-optional-continuation",
+            "numerator": 0,
+            "denominator": 6,
+            "weight": 5,
+            "points": 0
+          },
+          {
+            "id": "standardized-optional-active-time",
+            "numerator": 0,
+            "denominator": 60000,
+            "weight": 5,
+            "points": 0
+          }
+        ],
+        "total": 60.5
+      }
+    },
+    {
+      "id": "P05",
+      "version": "原冻结版",
+      "natural": {
+        "source": "../playthrough-formal-002/P05.md",
+        "player": "qwen4-max",
+        "score": 71.737,
+        "items": [
+          {
+            "id": "first-impression",
+            "name": "第一眼吸引力",
+            "weight": 10,
+            "status": "measured",
+            "points": 5,
+            "lower": 5,
+            "upper": 5,
+            "reason": "L2/4 · F001 · F001中入口平台、角色与蓝/橙双路线标牌构成完整可读的场景，空间纵深清晰，但整体色调偏暗、主体为低对比的小白块角色，缺乏鲜明的视觉吸引焦点。"
+          },
+          {
+            "id": "art-coherence",
+            "name": "构图与风格",
+            "weight": 10,
+            "status": "measured",
+            "points": 10,
+            "lower": 10,
+            "upper": 10,
+            "reason": "L4/4 · F002, F090, F121 · F002分岔处与F090共享出口两个阶段布局清楚，深蓝网格底、青/琥珀双色路线编码、低多边形材质与统一的深色面板UI贯穿始终，钥匙-锁-出口主题可辨认；F121结算弹窗沿用同一配色与字体风格。"
+          },
+          {
+            "id": "motion-quality",
+            "name": "动态质感",
+            "weight": 10,
+            "status": "measured",
+            "points": 5,
+            "lower": 5,
+            "upper": 5,
+            "reason": "L2/4 · F003, F004, F005, F006, F007, F008 · F003–F008为同一连续序列（tick116→130，间隔2–3刻），角色沿下层通道向蓝锁平滑推进、镜头随动一致，拾取后钥匙由竖立变为背负且提示同步切换，主要动作衔接成立但表现简洁，未见开锁/过门等更具表现力的启停反馈。"
+          },
+          {
+            "id": "decisions-control",
+            "name": "选择与掌控感",
+            "weight": 16,
+            "status": "measured",
+            "points": 16,
+            "lower": 16,
+            "upper": 16,
+            "reason": "L4/4 · F122, F123, F124, F125 · 两次独立空库存开局分别自主走通两条分支：F123显示Lower门OPEN、Upper仍LOCKED，角色在蓝色直道上穿门；F125显示Upper门OPEN、Lower仍LOCKED，角色在琥珀色坡道高台上穿门。结合F122/F124可见蓝钥位于左侧直道、琥珀钥需爬右侧坡道，地形与找钥路径不同（位移26.57对31.32），画面与事件共同说明路线取舍差异。"
+          },
+          {
+            "id": "pacing-challenge",
+            "name": "节奏与挑战",
+            "weight": 12,
+            "status": "measured",
+            "points": 6,
+            "lower": 6,
+            "upper": 6,
+            "reason": "L2/4 · F127, F129 · F127中a/w/wait共78刻未拾钥、库存0且门仍LOCKED，属无反馈的无效移动；F129中w后取到blue钥匙（库存1）并出现'Approach the Blue lock and press E'提示，取钥可辨但两段均未见开锁或纠错过程，路线反馈有限。"
+          },
+          {
+            "id": "learning-variation",
+            "name": "策略调整与进步",
+            "weight": 12,
+            "status": "measured",
+            "points": 0,
+            "lower": 0,
+            "upper": 0,
+            "reason": "L0/4 · F130, F131, F132 · 三局均经下层门到达同一出口（F130/F131/F132），但基线在tick132即拾得蓝钥匙、无折返且仅一次无效E，输入10000ms/弦长26.37；调整与重放反而多次左右试探至tick220/193才拾钥，输入11220ms、弦长28.23/28.49，无效E仍为1，操作代价未降低。"
+          },
+          {
+            "id": "continuous-session",
+            "name": "同会话运行",
+            "weight": 10,
+            "status": "measured",
+            "points": 10,
+            "lower": 10,
+            "upper": 10,
+            "reason": "One real page: 607771 ms through last checked route/heartbeat, 61 native restarts; host elapsed 607881 ms."
+          },
+          {
+            "id": "repeated-delivery",
+            "name": "标准交付重复",
+            "weight": 5,
+            "status": "measured",
+            "points": 5,
+            "lower": 5,
+            "upper": 5,
+            "reason": "verified completed rounds (uncapped): 直接取钥开门 32, 下层漏取蓝钥匙后折返 15, 上层漏取琥珀钥匙后折返 15; target 10 each; verified"
+          },
+          {
+            "id": "repeated-recovery",
+            "name": "偏离后恢复",
+            "weight": 5,
+            "status": "measured",
+            "points": 5,
+            "lower": 5,
+            "upper": 5,
+            "reason": "verified completed rounds (uncapped): 直接取钥开门 32, 下层漏取蓝钥匙后折返 15, 上层漏取琥珀钥匙后折返 15; target 10 each; verified"
+          },
+          {
+            "id": "optional-continuation",
+            "name": "主动续玩比例",
+            "weight": 5,
+            "status": "measured",
+            "points": 5,
+            "lower": 5,
+            "upper": 5,
+            "reason": "independent starts 6/6; verified natural wins 6; offers 6; eligible denominator 6; chose continue 6, exit 0; continued with gameplay 6. Verified model-player proxy; not human retention."
+          },
+          {
+            "id": "optional-active-time",
+            "name": "续玩有效时长",
+            "weight": 5,
+            "status": "measured",
+            "points": 4.738,
+            "lower": 4.738,
+            "upper": 4.738,
+            "reason": "6 eligible samples; cap each at 10000 ms before averaging; exit = 0. Verified model-player proxy; not human retention."
+          }
+        ],
+        "wins": 6,
+        "eligible": 6,
+        "continued": 6
+      },
+      "panels": [
+        {
+          "player": "qwen4-max",
+          "source": "../playthrough-formal-002/P05.md",
+          "wins": 6,
+          "eligible": 6,
+          "continued": 6,
+          "score": 71.737,
+          "missing": []
+        }
+      ],
+      "standardized": {
+        "artifactVersion": "662d510e5c4eb98edad5ff770bdd41969aea9cf08f753b9de6864cc54f338a18",
+        "baseSource": "../playthrough-formal-002/P05.md",
+        "source": "../../runs/agent-cohort-001/standardized/report.md",
+        "exits": 6,
+        "eligible": 6,
+        "items": [
+          {
+            "id": "first-impression",
+            "weight": 10,
+            "points": 5
+          },
+          {
+            "id": "art-coherence",
+            "weight": 10,
+            "points": 10
+          },
+          {
+            "id": "motion-quality",
+            "weight": 10,
+            "points": 5
+          },
+          {
+            "id": "decisions-control",
+            "weight": 16,
+            "points": 16
+          },
+          {
+            "id": "pacing-challenge",
+            "weight": 12,
+            "points": 6
+          },
+          {
+            "id": "learning-variation",
+            "weight": 12,
+            "points": 0
+          },
+          {
+            "id": "continuous-session",
+            "weight": 10,
+            "points": 10
+          },
+          {
+            "id": "repeated-delivery",
+            "weight": 5,
+            "points": 5
+          },
+          {
+            "id": "repeated-recovery",
+            "weight": 5,
+            "points": 5
+          },
+          {
+            "id": "standardized-optional-continuation",
+            "numerator": 0,
+            "denominator": 6,
+            "weight": 5,
+            "points": 0
+          },
+          {
+            "id": "standardized-optional-active-time",
+            "numerator": 0,
+            "denominator": 60000,
+            "weight": 5,
+            "points": 0
+          }
+        ],
+        "total": 62
+      }
+    },
+    {
+      "id": "P06",
+      "version": "独立胜后可重玩版",
+      "natural": {
+        "source": "codex/P06.md",
+        "player": "codex-native-blind-1",
+        "score": 48.94861111111111,
+        "items": [
+          {
+            "id": "first-impression",
+            "name": "第一眼吸引力",
+            "weight": 10,
+            "points": 5,
+            "reason": "L2/4 · F001 · 首图呈现完整的平台场景，橙色屏障、工人角色与蓝/绿色垫在深色背景上可辨，空间透视清楚；但物体细小、画面大面积留白且对比平淡，缺乏鲜明突出的视觉焦点。"
+          },
+          {
+            "id": "art-coherence",
+            "name": "构图与风格",
+            "weight": 10,
+            "points": 5,
+            "reason": "L2/4 · F005, F043, F046 · 三帧保持统一的深蓝背景、灰色平台与一致的顶部按键栏和底部状态面板，屏障/发射器/工人/出口配色可辨；但场景为极简几何体，材质与细节有限，且各阶段布局几乎相同，仅靠颜色与文字区分。"
+          },
+          {
+            "id": "motion-quality",
+            "name": "动态质感",
+            "weight": 10,
+            "points": 5,
+            "reason": "L2/4 · F011, F012, F013, F014, F017, F018 · F011–F014（tick 102/105/108/111，每步3刻）中白色角色逐帧向蓝色停机垫平移并踏上垫面，位移连续无跳变；F017–F018（tick 113/116）关机后发射器顶灯由橙转绿、红色脉冲线消失，状态切换与动作衔接成立，但表现仅为颜色与线条的简洁开关，未见更丰富的启停过渡。"
+          },
+          {
+            "id": "decisions-control",
+            "name": "选择与掌控感",
+            "weight": 16,
+            "points": 4,
+            "reason": "L1/4 · F060, F062 · F060中s后角色仅小幅移动、仍停在屏障左侧，F062中d使角色绕过屏障到达工人旁(3.01,0,1.7)，两次操作产生可辨的位置差异；但两帧发射器均已Disabled、任务均In progress，未见掩护/暴露或关机带来的不同后果，也无救援或出口取证。"
+          },
+          {
+            "id": "pacing-challenge",
+            "name": "节奏与挑战",
+            "weight": 12,
+            "points": 9,
+            "reason": "L3/4 · F063, F064, F065, F066 · 两段带模拟刻的操作均显示关机后整周期无脉冲的安静期被用于绕行推进：F064在160-164刻按E救出工人（Last action变为Worker rescued），F066同段仅移动至关机待救援位、工人未救，形成可对照的推进差异；但缺少脉冲开启/掩护等待或重试反馈的片段，未完整展示利用时机推进到下一段的全过程。"
+          },
+          {
+            "id": "learning-variation",
+            "name": "策略调整与进步",
+            "weight": 12,
+            "points": 0,
+            "reason": "L0/4 · F067, F068, F069 · 基线F067已完整完成关机→救援→出口胜利（通关1、中弹0），调整后F068与重放F069指标完全相同且输入时长更长（3570ms→3800ms），无更深进度或减少中弹/无效操作的改善；重放轨迹逐tick一致，不构成独立泛化。"
+          },
+          {
+            "id": "continuous-session",
+            "name": "同会话运行",
+            "weight": 10,
+            "points": 10,
+            "reason": "One real page: 600152.8 ms through last checked route/heartbeat, 40 native restarts; host elapsed 600275 ms."
+          },
+          {
+            "id": "repeated-delivery",
+            "name": "标准交付重复",
+            "weight": 5,
+            "points": 5,
+            "reason": "verified completed rounds (uncapped): 直接救援撤离 10, 中弹重试后撤离 10, 独立非终态偏离后撤离 10; target 10 each; verified"
+          },
+          {
+            "id": "repeated-recovery",
+            "name": "偏离后恢复",
+            "weight": 5,
+            "points": 5,
+            "reason": "verified completed rounds (uncapped): 直接救援撤离 10, 中弹重试后撤离 10, 独立非终态偏离后撤离 10; target 10 each; verified"
+          },
+          {
+            "id": "optional-continuation",
+            "name": "主动续玩比例",
+            "weight": 5,
+            "points": 0.8333333333333333,
+            "reason": "independent starts 6/6; verified natural wins 6; offers 6; eligible denominator 6; chose continue 1, exit 5; continued with gameplay 1. Verified model-player proxy; not human retention."
+          },
+          {
+            "id": "optional-active-time",
+            "name": "续玩有效时长",
+            "weight": 5,
+            "points": 0.11527777777777777,
+            "reason": "6 eligible samples; cap each at 10000 ms before averaging; exit = 0. Verified model-player proxy; not human retention."
+          }
+        ],
+        "wins": 6,
+        "eligible": 6,
+        "continued": 1
+      },
+      "panels": [
+        {
+          "player": "qwen4-max",
+          "source": "qwen/P06.md",
+          "wins": 3,
+          "eligible": 3,
+          "continued": 0,
+          "score": null,
+          "missing": [
+            "optional-continuation",
+            "optional-active-time"
+          ]
+        },
+        {
+          "player": "codex-native-blind-1",
+          "source": "codex/P06.md",
+          "wins": 6,
+          "eligible": 6,
+          "continued": 1,
+          "score": 48.94861111111111,
+          "missing": []
+        }
+      ],
+      "standardized": {
+        "artifactVersion": "9614ad82c523a115ebac8cd4470d067a0481531c67bacc56538342948f9e56a6",
+        "baseSource": "qwen/P06.md",
+        "source": "../../runs/agent-cohort-001/standardized/report.md",
+        "exits": 6,
+        "eligible": 6,
+        "items": [
+          {
+            "id": "first-impression",
+            "weight": 10,
+            "points": 5
+          },
+          {
+            "id": "art-coherence",
+            "weight": 10,
+            "points": 5
+          },
+          {
+            "id": "motion-quality",
+            "weight": 10,
+            "points": 5
+          },
+          {
+            "id": "decisions-control",
+            "weight": 16,
+            "points": 8
+          },
+          {
+            "id": "pacing-challenge",
+            "weight": 12,
+            "points": 6
+          },
+          {
+            "id": "learning-variation",
+            "weight": 12,
+            "points": 6
+          },
+          {
+            "id": "continuous-session",
+            "weight": 10,
+            "points": 10
+          },
+          {
+            "id": "repeated-delivery",
+            "weight": 5,
+            "points": 5
+          },
+          {
+            "id": "repeated-recovery",
+            "weight": 5,
+            "points": 5
+          },
+          {
+            "id": "standardized-optional-continuation",
+            "numerator": 0,
+            "denominator": 6,
+            "weight": 5,
+            "points": 0
+          },
+          {
+            "id": "standardized-optional-active-time",
+            "numerator": 0,
+            "denominator": 60000,
+            "weight": 5,
+            "points": 0
+          }
+        ],
+        "total": 55
+      }
+    }
+  ]
+}

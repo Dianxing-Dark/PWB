@@ -42,7 +42,8 @@ export async function artifactDigest(folder) {
   return digest(JSON.stringify(payloads));
 }
 
-export async function startBrowser() {
+export async function startBrowser({ angleBackend = "swiftshader" } = {}) {
+  if (!["swiftshader", "metal"].includes(angleBackend)) throw new Error("Unsupported ANGLE backend.");
   const executablePath = process.env.CHROME_PATH || [
     "C:/Program Files/Google/Chrome/Application/chrome.exe",
     "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
@@ -58,7 +59,8 @@ export async function startBrowser() {
   const browserEnv = { ...process.env, TMPDIR: temp, TMP: temp, TEMP: temp };
 
   const browser = await chromium.launch({ executablePath, headless: true, env: browserEnv,
-    args: ["--disable-background-networking", "--disable-sync", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
+    args: ["--disable-background-networking", "--disable-sync", `--use-angle=${angleBackend}`,
+      angleBackend === "metal" ? "--enable-gpu" : "--enable-unsafe-swiftshader"] });
   return { browser, base };
 }
 

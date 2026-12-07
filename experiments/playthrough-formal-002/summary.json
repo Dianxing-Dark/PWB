@@ -1,0 +1,971 @@
+{
+  "date": "2026-12-07",
+  "protocol": "playthrough-core-2",
+  "kind": "formal-frozen-cohort",
+  "model": "qwen4-max",
+  "providerCalls": {
+    "fresh": 1,
+    "reused": 27
+  },
+  "failures": [],
+  "calibrationStatus": "pass",
+  "games": [
+    {
+      "id": "P01",
+      "artifactVersion": "8fed037aaf77ad44054f9b159272b3592ae8d9d6cae6c6be59d6349a224d83ee",
+      "packetDigest": "29de5f2eb5ffd58d25852784463143ab38acf26fb9cff3d0dfeff88f1c18c005",
+      "gate": "PASS",
+      "starts": 6,
+      "won": 0,
+      "eligible": 0,
+      "measured": 9,
+      "coveredWeight": 90,
+      "earned": 59,
+      "bounds": [
+        59,
+        69
+      ],
+      "score": null,
+      "preflight": [
+        {
+          "id": "first-impression",
+          "ready": true,
+          "frames": [
+            "F001"
+          ]
+        },
+        {
+          "id": "art-coherence",
+          "ready": true,
+          "frames": [
+            "F002",
+            "F056",
+            "F082"
+          ]
+        },
+        {
+          "id": "motion-quality",
+          "ready": true,
+          "frames": [
+            "F024",
+            "F025",
+            "F026",
+            "F027",
+            "F028",
+            "F029"
+          ]
+        },
+        {
+          "id": "decisions-control",
+          "ready": true,
+          "frames": [
+            "F085",
+            "F086",
+            "F087",
+            "F088"
+          ]
+        },
+        {
+          "id": "pacing-challenge",
+          "ready": true,
+          "frames": [
+            "F089",
+            "F090",
+            "F091",
+            "F092"
+          ]
+        },
+        {
+          "id": "learning-variation",
+          "ready": true,
+          "frames": [
+            "F093",
+            "F094",
+            "F095"
+          ]
+        }
+      ],
+      "motionWitness": {
+        "protocol": "native-gate-crossing-1",
+        "samples": [
+          {
+            "frame": "F024",
+            "tick": 491,
+            "position": [
+              4.163336342344337e-17,
+              2.15,
+              -1.9099999999999926
+            ],
+            "sha256": "f9f73896f40d441f3a4d0a133e23697d3d6d67cbf6f3603a38144b56816d67d3"
+          },
+          {
+            "frame": "F025",
+            "tick": 495,
+            "position": [
+              4.163336342344337e-17,
+              2.15,
+              -2.149999999999993
+            ],
+            "sha256": "145d4040733263a4d45bfb6f62097277d68b9e3d5613aee03f49f982271d4386"
+          },
+          {
+            "frame": "F026",
+            "tick": 499,
+            "position": [
+              4.163336342344337e-17,
+              2.15,
+              -2.389999999999993
+            ],
+            "sha256": "b60d29fb2f416bb4ba6517dc1748efbda88ba86511474af82d13634f9bdd9b5d"
+          },
+          {
+            "frame": "F027",
+            "tick": 502,
+            "position": [
+              4.163336342344337e-17,
+              2.15,
+              -2.569999999999993
+            ],
+            "sha256": "675e5bd1ef7d1531567e38b91b0698f4e6287db5a749c740f156460d15e65389"
+          },
+          {
+            "frame": "F028",
+            "tick": 506,
+            "position": [
+              4.163336342344337e-17,
+              2.15,
+              -2.8099999999999934
+            ],
+            "sha256": "9733d5122f70020710ea642b29a33b8c85006fbc0661d956d6a48c77a091b792"
+          },
+          {
+            "frame": "F029",
+            "tick": 510,
+            "position": [
+              4.163336342344337e-17,
+              2.15,
+              -3.0499999999999936
+            ],
+            "sha256": "94408d38978fc9dc5b7d2fb94149c01966c83da7717d8c2c0345e1aa778554eb"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "first-impression",
+          "name": "第一眼吸引力",
+          "weight": 10,
+          "status": "measured",
+          "points": 7.5,
+          "lower": 7.5,
+          "upper": 7.5,
+          "reason": "L3/4 · F001 · 首图以等距双层平台、坡道与闸门构成完整空间，蓝色角色、橙色货箱和青绿描边在暗底上形成清晰对比，右侧大标题与步骤面板强化焦点；但整体色调偏冷暗、主体尺寸较小，视觉冲击略逊于鲜明夺人的程度。"
+        },
+        {
+          "id": "art-coherence",
+          "name": "构图与风格",
+          "weight": 10,
+          "status": "measured",
+          "points": 7.5,
+          "lower": 7.5,
+          "upper": 7.5,
+          "reason": "L3/4 · F002, F056, F082 · 三帧均为同一等距金库场景，深蓝网格底、青绿描边与橙棕货箱材质统一，右侧任务面板与图例风格一致；下层A板、坡道、上层B板与门区层次清楚，主题可辨认，但仅见单一场景的不同状态，细节变化有限。"
+        },
+        {
+          "id": "motion-quality",
+          "name": "动态质感",
+          "weight": 10,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "L2/4 · F024, F025, F026, F027, F028, F029 · F024–F029为同一连续序列（tick 491→510，间隔3–4刻），玩家从门前逐步前移穿过开启的门区，位置逐帧小幅推进、无跳变或剪接，动作衔接成立；但仅有位移与脚下光环，未见明显的启停或状态变化表现，表现简洁。"
+        },
+        {
+          "id": "decisions-control",
+          "name": "选择与掌控感",
+          "weight": 16,
+          "status": "measured",
+          "points": 16,
+          "lower": 16,
+          "upper": 16,
+          "reason": "L4/4 · F085, F086, F087, F088 · 两次尝试均从相同下层默认入口(0,0,3.67)、A1 B0门闭的相近板态出发：F086在d后加w，支撑变为无支撑并触发Signal lost跌落失败；F088仅d后wait，玩家停在坡道旁(2.52,0,3.67)存活且A保持。是否追加w这一走法选择可直接归因于跌落与保住的后果差异。"
+        },
+        {
+          "id": "pacing-challenge",
+          "name": "节奏与挑战",
+          "weight": 12,
+          "status": "measured",
+          "points": 3,
+          "lower": 3,
+          "upper": 3,
+          "reason": "L1/4 · F089, F090, F091, F092 · F090中w推箱使A板点亮（Seat the cargo绿点），但随后wait无阶段切换、门仍闭；F092中s后退跌出平台变为无支撑，尝试由02增至03且进度归零。两段有可见反馈与复位，但等待与跌落未引导下一步，恢复主要是重复。"
+        },
+        {
+          "id": "learning-variation",
+          "name": "策略调整与进步",
+          "weight": 12,
+          "status": "measured",
+          "points": 0,
+          "lower": 0,
+          "upper": 0,
+          "reason": "L0/4 · F093, F094, F095 · 基线F093与调整/复验F094、F095的踩到B、到达坡道、门放行、双板充能最高刻均为0，三帧均显示GATE LOCKED 0.0/2.0s；调整后仍在同一边缘(约y=-3.6)反复跌落失败，复验逐tick重现同样失足点，未保住A之外的任何新里程碑，也无同等进度下恢复成本下降（失败4次对7次仅因更早停手）。"
+        },
+        {
+          "id": "continuous-session",
+          "name": "同会话运行",
+          "weight": 10,
+          "status": "measured",
+          "points": 10,
+          "lower": 10,
+          "upper": 10,
+          "reason": "One real page: 608692 ms through last checked route/heartbeat, 83 native restarts; host elapsed 608700 ms."
+        },
+        {
+          "id": "repeated-delivery",
+          "name": "标准交付重复",
+          "weight": 5,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "verified completed rounds (uncapped): 正常双板过门 21, 跌落重试 21, 短踩 B 后重新计时 21; target 10 each; verified"
+        },
+        {
+          "id": "repeated-recovery",
+          "name": "偏离后恢复",
+          "weight": 5,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "verified completed rounds (uncapped): 正常双板过门 21, 跌落重试 21, 短踩 B 后重新计时 21; target 10 each; verified"
+        },
+        {
+          "id": "optional-continuation",
+          "name": "主动续玩比例",
+          "weight": 5,
+          "status": "no-milestone",
+          "points": null,
+          "lower": 0,
+          "upper": 5,
+          "reason": "independent starts 6/6; verified natural wins 0; offers 0; eligible denominator 0; chose continue 0, exit 0; continued with gameplay 0. UNKNOWN — need exactly six independent starts and ≥4 auditable choices."
+        },
+        {
+          "id": "optional-active-time",
+          "name": "续玩有效时长",
+          "weight": 5,
+          "status": "no-milestone",
+          "points": null,
+          "lower": 0,
+          "upper": 5,
+          "reason": "0 eligible samples; cap each at 10000 ms before averaging; exit = 0. UNKNOWN — need exactly six independent starts and ≥4 auditable choices."
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "artifactVersion": "922d993e8a825088653eec970b3b2171116eb0da2c53ffcd53a23a2199d976d8",
+      "packetDigest": "3dced26a7498322e432c2f1fbf580084b933fd1d3f468ef0803e4509438bc8cf",
+      "gate": "PASS",
+      "starts": 6,
+      "won": 2,
+      "eligible": 2,
+      "measured": 9,
+      "coveredWeight": 90,
+      "earned": 60.5,
+      "bounds": [
+        60.5,
+        70.5
+      ],
+      "score": null,
+      "preflight": [
+        {
+          "id": "first-impression",
+          "ready": true,
+          "frames": [
+            "F001"
+          ]
+        },
+        {
+          "id": "art-coherence",
+          "ready": true,
+          "frames": [
+            "F002",
+            "F061",
+            "F082"
+          ]
+        },
+        {
+          "id": "motion-quality",
+          "ready": true,
+          "frames": [
+            "F014",
+            "F015",
+            "F016",
+            "F017",
+            "F018",
+            "F019"
+          ]
+        },
+        {
+          "id": "decisions-control",
+          "ready": true,
+          "frames": [
+            "F088",
+            "F089",
+            "F090",
+            "F091"
+          ]
+        },
+        {
+          "id": "pacing-challenge",
+          "ready": true,
+          "frames": [
+            "F092",
+            "F093",
+            "F094",
+            "F095"
+          ]
+        },
+        {
+          "id": "learning-variation",
+          "ready": true,
+          "frames": [
+            "F096",
+            "F097",
+            "F098"
+          ]
+        }
+      ],
+      "motionWitness": {
+        "protocol": "native-gate-crossing-1",
+        "samples": [
+          {
+            "frame": "F014",
+            "tick": 450,
+            "position": [
+              12.7,
+              0,
+              5.016666666666667
+            ],
+            "sha256": "3f23ec0749f3841a4a2c4c5554bc8a2bde0a452bc2a23126327b0cef40a76902"
+          },
+          {
+            "frame": "F015",
+            "tick": 454,
+            "position": [
+              12.9,
+              0,
+              5.016666666666667
+            ],
+            "sha256": "04ef46e9e70d11717811468a2af6496036cface47a4196fa035fac5e11060f91"
+          },
+          {
+            "frame": "F016",
+            "tick": 458,
+            "position": [
+              13.1,
+              0,
+              5.016666666666667
+            ],
+            "sha256": "d0973f19551708cd24f567f06f08a3223d5ef3e72176dd562bc513d1060f19e3"
+          },
+          {
+            "frame": "F017",
+            "tick": 462,
+            "position": [
+              13.3,
+              0,
+              5.016666666666667
+            ],
+            "sha256": "537e28f74b56215dd5997de6de0303fc66459aa48c31749c9459a48ebd325af2"
+          },
+          {
+            "frame": "F018",
+            "tick": 466,
+            "position": [
+              13.5,
+              0,
+              5.016666666666667
+            ],
+            "sha256": "fd09f0f8f6d4743a9b4c9a2b90ea764fa49f1a9bf405033762f3d9c7e28e7c41"
+          },
+          {
+            "frame": "F019",
+            "tick": 470,
+            "position": [
+              13.7,
+              0,
+              5.016666666666667
+            ],
+            "sha256": "7694ad9993a3188f92da1410cb348db5eb260ee37de1626c843434b64aed7f10"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "first-impression",
+          "name": "第一眼吸引力",
+          "weight": 10,
+          "status": "measured",
+          "points": 7.5,
+          "lower": 7.5,
+          "upper": 7.5,
+          "reason": "L3/4 · F001 · 首图呈现完整的继电器站场景：左侧入口角色、木箱与A/B踏板、橙色警示的OPEN PIT、右侧红色封闭闸门与绿色EXIT形成清晰的空间分区，青绿/橙红对比明确，标题Interlock与任务说明引导视线；但整体为偏暗的示意图风格，元素较小且分散，焦点鲜明度略逊于最强锚点。"
+        },
+        {
+          "id": "art-coherence",
+          "name": "构图与风格",
+          "weight": 10,
+          "status": "measured",
+          "points": 10,
+          "lower": 10,
+          "upper": 10,
+          "reason": "L4/4 · F002, F061, F082 · F002、F061、F082 三个阶段共用同一深青网格底、等宽字体与橙/青配色，层次清晰（标题—状态条—操作区）；危险区橙色斜纹、A/B 板与门的状态色一致变化，形成可辨认的电路联锁主题。"
+        },
+        {
+          "id": "motion-quality",
+          "name": "动态质感",
+          "weight": 10,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "L2/4 · F014, F015, F016, F017, F018, F019 · F014–F019为同一连续序列（tick 450→470，每步4刻），玩家圆点自B板右侧沿导线逐帧右移：F016抵达门左缘、F017–F018叠于开启的门带上、F019越至门右侧，穿门动作衔接成立且无跳变；但角色仅为带朝向刻痕的圆点，无启停缓动或状态反馈表现，属简洁水平。"
+        },
+        {
+          "id": "decisions-control",
+          "name": "选择与掌控感",
+          "weight": 16,
+          "status": "measured",
+          "points": 12,
+          "lower": 12,
+          "upper": 12,
+          "reason": "L3/4 · F088, F089, F090, F091 · 同一初始局面（A1 B0 门闭，位置6.2,0,3.17）下两次动作形成对照：F089先向下再向左的路线触及深坑导致失败弹窗；F091改为向右推箱使A释放、再向下停在坑右侧安全位（8,0,6.77），把直行/绕行与入坑结果联系起来。但未见站上B充能或门放行的后续结果，故未达4。"
+        },
+        {
+          "id": "pacing-challenge",
+          "name": "节奏与挑战",
+          "weight": 12,
+          "status": "measured",
+          "points": 6,
+          "lower": 6,
+          "upper": 6,
+          "reason": "L2/4 · F093, F095 · F093显示尝试1触坑失败（A释放、门闭），F095为尝试4改从坑上方绕行后停在(9.2,0,4.07)，B仍IDLE、互锁0%、门闭，能区分摆箱/踩B/门等待且失败后有路线调整与重试恢复，但两段均未站上B或推进计时，调整与恢复反馈有限。"
+        },
+        {
+          "id": "learning-variation",
+          "name": "策略调整与进步",
+          "weight": 12,
+          "status": "measured",
+          "points": 0,
+          "lower": 0,
+          "upper": 0,
+          "reason": "L0/4 · F096, F097, F098 · 基线F096零触坑、零失败且50390ms通关，而调整后F097与重放F098均出现1次触坑、1次失败重试、踩B次数由2增至4、输入时长反升至53000ms；三方在避坑、摆箱与放行上无可复验收益，重放轨迹与调整完全一致不构成独立泛化。"
+        },
+        {
+          "id": "continuous-session",
+          "name": "同会话运行",
+          "weight": 10,
+          "status": "measured",
+          "points": 10,
+          "lower": 10,
+          "upper": 10,
+          "reason": "One real page: 602355 ms through last checked route/heartbeat, 82 native restarts; host elapsed 602391 ms."
+        },
+        {
+          "id": "repeated-delivery",
+          "name": "标准交付重复",
+          "weight": 5,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "verified completed rounds (uncapped): 正常双板过门 21, 危险区重试 21, 短踩 B 后重新计时 20; target 10 each; verified"
+        },
+        {
+          "id": "repeated-recovery",
+          "name": "偏离后恢复",
+          "weight": 5,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "verified completed rounds (uncapped): 正常双板过门 21, 危险区重试 21, 短踩 B 后重新计时 20; target 10 each; verified"
+        },
+        {
+          "id": "optional-continuation",
+          "name": "主动续玩比例",
+          "weight": 5,
+          "status": "sample-threshold",
+          "points": null,
+          "lower": 0,
+          "upper": 5,
+          "reason": "independent starts 6/6; verified natural wins 2; offers 2; eligible denominator 2; chose continue 0, exit 2; continued with gameplay 0. UNKNOWN — need exactly six independent starts and ≥4 auditable choices."
+        },
+        {
+          "id": "optional-active-time",
+          "name": "续玩有效时长",
+          "weight": 5,
+          "status": "sample-threshold",
+          "points": null,
+          "lower": 0,
+          "upper": 5,
+          "reason": "2 eligible samples; cap each at 10000 ms before averaging; exit = 0. UNKNOWN — need exactly six independent starts and ≥4 auditable choices."
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "artifactVersion": "662d510e5c4eb98edad5ff770bdd41969aea9cf08f753b9de6864cc54f338a18",
+      "packetDigest": "85682e55c5761a905c91db78c938f664f9950bc07c9fff158c7d11fdc461edb4",
+      "gate": "PASS",
+      "starts": 6,
+      "won": 6,
+      "eligible": 6,
+      "measured": 11,
+      "coveredWeight": 100,
+      "earned": 71.737,
+      "bounds": [
+        71.737,
+        71.737
+      ],
+      "score": 71.737,
+      "preflight": [
+        {
+          "id": "first-impression",
+          "ready": true,
+          "frames": [
+            "F001"
+          ]
+        },
+        {
+          "id": "art-coherence",
+          "ready": true,
+          "frames": [
+            "F002",
+            "F090",
+            "F121"
+          ]
+        },
+        {
+          "id": "motion-quality",
+          "ready": true,
+          "frames": [
+            "F003",
+            "F004",
+            "F005",
+            "F006",
+            "F007",
+            "F008"
+          ]
+        },
+        {
+          "id": "decisions-control",
+          "ready": true,
+          "frames": [
+            "F122",
+            "F123",
+            "F124",
+            "F125"
+          ]
+        },
+        {
+          "id": "pacing-challenge",
+          "ready": true,
+          "frames": [
+            "F126",
+            "F127",
+            "F128",
+            "F129"
+          ]
+        },
+        {
+          "id": "learning-variation",
+          "ready": true,
+          "frames": [
+            "F130",
+            "F131",
+            "F132"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "first-impression",
+          "name": "第一眼吸引力",
+          "weight": 10,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "L2/4 · F001 · F001中入口平台、角色与蓝/橙双路线标牌构成完整可读的场景，空间纵深清晰，但整体色调偏暗、主体为低对比的小白块角色，缺乏鲜明的视觉吸引焦点。"
+        },
+        {
+          "id": "art-coherence",
+          "name": "构图与风格",
+          "weight": 10,
+          "status": "measured",
+          "points": 10,
+          "lower": 10,
+          "upper": 10,
+          "reason": "L4/4 · F002, F090, F121 · F002分岔处与F090共享出口两个阶段布局清楚，深蓝网格底、青/琥珀双色路线编码、低多边形材质与统一的深色面板UI贯穿始终，钥匙-锁-出口主题可辨认；F121结算弹窗沿用同一配色与字体风格。"
+        },
+        {
+          "id": "motion-quality",
+          "name": "动态质感",
+          "weight": 10,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "L2/4 · F003, F004, F005, F006, F007, F008 · F003–F008为同一连续序列（tick116→130，间隔2–3刻），角色沿下层通道向蓝锁平滑推进、镜头随动一致，拾取后钥匙由竖立变为背负且提示同步切换，主要动作衔接成立但表现简洁，未见开锁/过门等更具表现力的启停反馈。"
+        },
+        {
+          "id": "decisions-control",
+          "name": "选择与掌控感",
+          "weight": 16,
+          "status": "measured",
+          "points": 16,
+          "lower": 16,
+          "upper": 16,
+          "reason": "L4/4 · F122, F123, F124, F125 · 两次独立空库存开局分别自主走通两条分支：F123显示Lower门OPEN、Upper仍LOCKED，角色在蓝色直道上穿门；F125显示Upper门OPEN、Lower仍LOCKED，角色在琥珀色坡道高台上穿门。结合F122/F124可见蓝钥位于左侧直道、琥珀钥需爬右侧坡道，地形与找钥路径不同（位移26.57对31.32），画面与事件共同说明路线取舍差异。"
+        },
+        {
+          "id": "pacing-challenge",
+          "name": "节奏与挑战",
+          "weight": 12,
+          "status": "measured",
+          "points": 6,
+          "lower": 6,
+          "upper": 6,
+          "reason": "L2/4 · F127, F129 · F127中a/w/wait共78刻未拾钥、库存0且门仍LOCKED，属无反馈的无效移动；F129中w后取到blue钥匙（库存1）并出现'Approach the Blue lock and press E'提示，取钥可辨但两段均未见开锁或纠错过程，路线反馈有限。"
+        },
+        {
+          "id": "learning-variation",
+          "name": "策略调整与进步",
+          "weight": 12,
+          "status": "measured",
+          "points": 0,
+          "lower": 0,
+          "upper": 0,
+          "reason": "L0/4 · F130, F131, F132 · 三局均经下层门到达同一出口（F130/F131/F132），但基线在tick132即拾得蓝钥匙、无折返且仅一次无效E，输入10000ms/弦长26.37；调整与重放反而多次左右试探至tick220/193才拾钥，输入11220ms、弦长28.23/28.49，无效E仍为1，操作代价未降低。"
+        },
+        {
+          "id": "continuous-session",
+          "name": "同会话运行",
+          "weight": 10,
+          "status": "measured",
+          "points": 10,
+          "lower": 10,
+          "upper": 10,
+          "reason": "One real page: 607771 ms through last checked route/heartbeat, 61 native restarts; host elapsed 607881 ms."
+        },
+        {
+          "id": "repeated-delivery",
+          "name": "标准交付重复",
+          "weight": 5,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "verified completed rounds (uncapped): 直接取钥开门 32, 下层漏取蓝钥匙后折返 15, 上层漏取琥珀钥匙后折返 15; target 10 each; verified"
+        },
+        {
+          "id": "repeated-recovery",
+          "name": "偏离后恢复",
+          "weight": 5,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "verified completed rounds (uncapped): 直接取钥开门 32, 下层漏取蓝钥匙后折返 15, 上层漏取琥珀钥匙后折返 15; target 10 each; verified"
+        },
+        {
+          "id": "optional-continuation",
+          "name": "主动续玩比例",
+          "weight": 5,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "independent starts 6/6; verified natural wins 6; offers 6; eligible denominator 6; chose continue 6, exit 0; continued with gameplay 6. Verified model-player proxy; not human retention."
+        },
+        {
+          "id": "optional-active-time",
+          "name": "续玩有效时长",
+          "weight": 5,
+          "status": "measured",
+          "points": 4.738,
+          "lower": 4.738,
+          "upper": 4.738,
+          "reason": "6 eligible samples; cap each at 10000 ms before averaging; exit = 0. Verified model-player proxy; not human retention."
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "artifactVersion": "4fba5e1309f04298eb0e206255662178e615cef48875163c43644a92ecc51eb1",
+      "packetDigest": "c4744217209e7db590fc0723d1f95c67605e9237042ab12e80d11f1c0febed48",
+      "gate": "PASS",
+      "starts": 6,
+      "won": 2,
+      "eligible": 0,
+      "measured": 7,
+      "coveredWeight": 80,
+      "earned": 41.5,
+      "bounds": [
+        41.75,
+        61.5
+      ],
+      "score": null,
+      "preflight": [
+        {
+          "id": "first-impression",
+          "ready": true,
+          "frames": [
+            "F001"
+          ]
+        },
+        {
+          "id": "art-coherence",
+          "ready": true,
+          "frames": [
+            "F005",
+            "F042",
+            "F045"
+          ]
+        },
+        {
+          "id": "motion-quality",
+          "ready": true,
+          "frames": [
+            "F011",
+            "F012",
+            "F013",
+            "F014",
+            "F017",
+            "F018"
+          ]
+        },
+        {
+          "id": "decisions-control",
+          "ready": true,
+          "frames": [
+            "F058",
+            "F059",
+            "F060",
+            "F061"
+          ]
+        },
+        {
+          "id": "pacing-challenge",
+          "ready": true,
+          "frames": [
+            "F062",
+            "F063",
+            "F064",
+            "F065"
+          ]
+        },
+        {
+          "id": "learning-variation",
+          "ready": true,
+          "frames": [
+            "F066",
+            "F067",
+            "F068"
+          ]
+        }
+      ],
+      "motionWitness": {
+        "protocol": "native-cutoff-window-1",
+        "samples": [
+          {
+            "frame": "F011",
+            "tick": 103,
+            "position": [
+              -1.8899999999999986,
+              0,
+              0
+            ],
+            "sha256": "a21c533e95b8d4de3f13cf5f73a511be5cb48d568b7d8ac7fdde5729702cf0e1"
+          },
+          {
+            "frame": "F012",
+            "tick": 106,
+            "position": [
+              -1.7249999999999988,
+              0,
+              0
+            ],
+            "sha256": "40a38128b5173889f4164a649b127b87b365c8fff28425d5e5678755f636f6ac"
+          },
+          {
+            "frame": "F013",
+            "tick": 109,
+            "position": [
+              -1.559999999999999,
+              0,
+              0
+            ],
+            "sha256": "399dfd71a8689beb6ecf9449ac54c23afc75ea948a1f201c9c427bf4f247dc6b"
+          },
+          {
+            "frame": "F014",
+            "tick": 112,
+            "position": [
+              -1.3949999999999991,
+              0,
+              0
+            ],
+            "sha256": "3fc20f59b92d0ecc2c576751de6e812aa2fce339a3e3e17615bb646c3a36666f"
+          },
+          {
+            "frame": "F017",
+            "tick": 115,
+            "position": [
+              -1.449999999999999,
+              0,
+              0
+            ],
+            "sha256": "52554bc3fbdf84e34aed6a296fe4e990fd8d7fa5fe2159b64d53690f13bdb75d"
+          },
+          {
+            "frame": "F018",
+            "tick": 119,
+            "position": [
+              -1.449999999999999,
+              0,
+              0
+            ],
+            "sha256": "7f206aa58e2e96f8c676cdfd62e9c9b84efba632019682782dab30f1f42a1b4b"
+          }
+        ],
+        "context": {
+          "说明": "下列事件和时刻来自同一尝试的原生日志；仅以连续附图判断可见动作，不把日志当作动画。",
+          "屏障挡脉冲刻": 90,
+          "关机刻": 114,
+          "关机后已核实无新脉冲至刻": 204
+        }
+      },
+      "items": [
+        {
+          "id": "first-impression",
+          "name": "第一眼吸引力",
+          "weight": 10,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "L2/4 · F001 · 首图呈现完整的平台场景，含橙色屏障、工人角色与蓝/绿色垫块，空间层次可辨；但物体细小、背景大面积暗色留白，缺乏强烈对比与突出主体，第一眼吸引点偏弱。"
+        },
+        {
+          "id": "art-coherence",
+          "name": "构图与风格",
+          "weight": 10,
+          "status": "measured",
+          "points": 7.5,
+          "lower": 7.5,
+          "upper": 7.5,
+          "reason": "L3/4 · F005, F042, F045 · F005、F042、F045三个阶段共用同一深蓝背景、灰色平台与橙色屏障的扁平低多边形风格，界面布局（标题、按键提示、底部三栏状态）完全一致；发射器橙→绿、工人黄→绿及红色脉冲线的有无形成可辨认的信号/救援主题。但场景几何简单、材质为纯色块，细节层次有限，未达精致一致的最高档。"
+        },
+        {
+          "id": "motion-quality",
+          "name": "动态质感",
+          "weight": 10,
+          "status": "measured",
+          "points": 5,
+          "lower": 5,
+          "upper": 5,
+          "reason": "L2/4 · F011, F012, F013, F014, F017, F018 · F011–F014（tick103→112，每步3刻）中白色角色逐帧小幅右移并踏上蓝色踏板，位移连续无跳变；F017–F018（tick115→119）关机后发射器顶由橙转绿、红色脉冲线消失，状态切换与画面一致。主要动作衔接成立但表现简洁，未见更丰富的启停或反馈过渡。"
+        },
+        {
+          "id": "decisions-control",
+          "name": "选择与掌控感",
+          "weight": 16,
+          "status": "measured",
+          "points": 8,
+          "lower": 8,
+          "upper": 8,
+          "reason": "L2/4 · F058, F059, F060, F061 · F059中角色走到屏障左侧开阔处被脉冲击中，Mission显示Failed；F061中留在屏障后，Last action显示Cover blocked the pulse且Mission仍In progress。两次发射器均Armed、工人未变，可验证掩护与暴露带来不同后果，但仅挡一次脉冲，未见关机、救人或出口胜利取证。"
+        },
+        {
+          "id": "pacing-challenge",
+          "name": "节奏与挑战",
+          "weight": 12,
+          "status": "measured",
+          "points": 6,
+          "lower": 6,
+          "upper": 6,
+          "reason": "L2/4 · F063, F065 · F063显示尝试0在625刻被脉冲击中、Mission Failed并提示press R，给出明确失败反馈；F065显示重试后a段91刻内屏障持续挡脉冲（Cover blocked the pulse）、任务仍In progress，可读出利用掩护等待的推进时机。但两段均未出现关机、救援或出口等下一段进展，未达锚点4。"
+        },
+        {
+          "id": "learning-variation",
+          "name": "策略调整与进步",
+          "weight": 12,
+          "status": "measured",
+          "points": 0,
+          "lower": 0,
+          "upper": 0,
+          "reason": "L0/4 · F066, F067, F068 · 基线F066已关机、救援并到达出口（victory，10270ms），而调整会话F067与重放F068虽同样关机救援却停在In progress、无胜利且耗时增至22260ms，轨迹在出口附近反复无效移动后折返；中弹均为0无可减少项，故调整与复验均未改善生存或有序进度。"
+        },
+        {
+          "id": "continuous-session",
+          "name": "同会话运行",
+          "weight": 10,
+          "status": "measured",
+          "points": 10,
+          "lower": 10,
+          "upper": 10,
+          "reason": "One real page: 600004.6 ms through last checked route/heartbeat, 10 native restarts; host elapsed 600178 ms."
+        },
+        {
+          "id": "repeated-delivery",
+          "name": "标准交付重复",
+          "weight": 5,
+          "status": "no-replay",
+          "points": null,
+          "lower": 0,
+          "upper": 5,
+          "reason": "verified completed rounds (uncapped): 直接救援撤离 0, 中弹重试后撤离 1, 独立非终态偏离后撤离 0; target 10 each; structural: no native repeat after victory; untested repetitions not zero"
+        },
+        {
+          "id": "repeated-recovery",
+          "name": "偏离后恢复",
+          "weight": 5,
+          "status": "no-replay",
+          "points": null,
+          "lower": 0.25,
+          "upper": 5,
+          "reason": "verified completed rounds (uncapped): 直接救援撤离 0, 中弹重试后撤离 1, 独立非终态偏离后撤离 0; target 10 each; structural: no native repeat after victory; untested repetitions not zero"
+        },
+        {
+          "id": "optional-continuation",
+          "name": "主动续玩比例",
+          "weight": 5,
+          "status": "no-replay",
+          "points": null,
+          "lower": 0,
+          "upper": 5,
+          "reason": "independent starts 6/6; verified natural wins 2; offers 0; eligible denominator 0; chose continue 0, exit 0; continued with gameplay 0. UNKNOWN — native post-win restart was tested and did not reopen play on this build."
+        },
+        {
+          "id": "optional-active-time",
+          "name": "续玩有效时长",
+          "weight": 5,
+          "status": "no-replay",
+          "points": null,
+          "lower": 0,
+          "upper": 5,
+          "reason": "0 eligible samples; cap each at 10000 ms before averaging; exit = 0. UNKNOWN — native post-win restart was tested and did not reopen play on this build."
+        }
+      ]
+    }
+  ],
+  "followup": {
+    "priorInputs": "../../runs/experience-formal-002",
+    "target": "P06:motion-quality"
+  }
+}

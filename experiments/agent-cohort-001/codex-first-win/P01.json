@@ -1,0 +1,208 @@
+{
+  "id": "P01",
+  "player": "codex-native-blind-1",
+  "playerProtocol": "codex-console-1",
+  "artifactVersion": "8fed037aaf77ad44054f9b159272b3592ae8d9d6cae6c6be59d6349a224d83ee",
+  "gate": "PASS",
+  "starts": 6,
+  "completeRegistry": true,
+  "valid": 4,
+  "wins": 6,
+  "offers": 4,
+  "continues": 0,
+  "earned": 74,
+  "coveredWeight": 100,
+  "bounds": [
+    74,
+    74
+  ],
+  "score": 74,
+  "samples": [
+    {
+      "run": "start-1",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 14120,
+      "firstWin": "a1:t526",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P01/start-1/trace.json",
+      "requests": 9
+    },
+    {
+      "run": "start-2",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 15240,
+      "firstWin": "a1:t511",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P01/start-2/trace.json",
+      "requests": 10
+    },
+    {
+      "run": "start-3",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 12990,
+      "firstWin": "a1:t559",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P01/start-3/trace.json",
+      "requests": 9
+    },
+    {
+      "run": "start-4",
+      "won": true,
+      "offered": false,
+      "eligible": false,
+      "continued": false,
+      "choice": null,
+      "activeMs": null,
+      "capability": "supported",
+      "firstWin": "a1:t524",
+      "firstInputMs": 16020,
+      "end": "invalid-choice-after-first-win",
+      "error": "Initial victory verified; invalid post-win response, excluded from choice denominator.",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P01/start-4/trace.json",
+      "requests": 8
+    },
+    {
+      "run": "start-5",
+      "won": true,
+      "offered": false,
+      "eligible": false,
+      "continued": false,
+      "choice": null,
+      "activeMs": null,
+      "capability": "supported",
+      "firstWin": "a1:t524",
+      "firstInputMs": 16225,
+      "end": "invalid-choice-after-first-win",
+      "error": "Initial victory verified; invalid post-win response, excluded from choice denominator.",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P01/start-5/trace.json",
+      "requests": 9
+    },
+    {
+      "run": "start-6",
+      "won": true,
+      "offered": true,
+      "choice": "exit",
+      "eligible": true,
+      "continued": false,
+      "capability": "supported",
+      "activeMs": 0,
+      "end": "exit",
+      "firstInputMs": 19750,
+      "firstWin": "a2:t583",
+      "path": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P01/start-6/trace.json",
+      "requests": 11
+    }
+  ],
+  "items": [
+    {
+      "id": "first-impression",
+      "name": "第一眼吸引力",
+      "weight": 10,
+      "points": 7.5,
+      "reason": "L3/4 · F001 · 首图以等距双层平台、坡道与闸门构成完整空间，蓝色角色、橙色货箱和青绿描边在暗底上形成清晰对比，右侧大标题与步骤面板强化焦点；但整体色调偏冷暗、主体尺寸较小，视觉冲击略逊于鲜明夺人的程度。"
+    },
+    {
+      "id": "art-coherence",
+      "name": "构图与风格",
+      "weight": 10,
+      "points": 7.5,
+      "reason": "L3/4 · F002, F056, F082 · 三帧均为同一等距金库场景，深蓝网格底、青绿描边与橙棕货箱材质统一，右侧任务面板与图例风格一致；下层A板、坡道、上层B板与门区层次清楚，主题可辨认，但仅见单一场景的不同状态，细节变化有限。"
+    },
+    {
+      "id": "motion-quality",
+      "name": "动态质感",
+      "weight": 10,
+      "points": 5,
+      "reason": "L2/4 · F024, F025, F026, F027, F028, F029 · F024–F029为同一连续序列（tick 491→510，间隔3–4刻），玩家从门前逐步前移穿过开启的门区，位置逐帧小幅推进、无跳变或剪接，动作衔接成立；但仅有位移与脚下光环，未见明显的启停或状态变化表现，表现简洁。"
+    },
+    {
+      "id": "decisions-control",
+      "name": "选择与掌控感",
+      "weight": 16,
+      "points": 16,
+      "reason": "L4/4 · F085, F086, F087, F088 · 两次尝试均从同一下层起点(0,0,3.19)、A1 B0门闭的相近板态出发：F086中s+d使玩家移到坡道底端且保持存活、无阶段切换；F088中更长的s使支撑变为无支撑，随后d导致跌落失败（Signal lost，y=-3.61）。不同走法直接造成保住位置与跌落的后果差异，可归因于操作。"
+    },
+    {
+      "id": "pacing-challenge",
+      "name": "节奏与挑战",
+      "weight": 12,
+      "points": 6,
+      "reason": "L2/4 · F089, F090, F091, F092 · 两段均为双板已就位后的等门计时：F089→F090 等待约120刻后按 w 抵达出口并出现 Vault cleared，F091→F092 仅 wait 后门开但仍停在上板未走出；有明确进展与计时反馈，但操作主体是重复的站板等待，无坡道定位或重摆箱的引导性反馈。"
+    },
+    {
+      "id": "learning-variation",
+      "name": "策略调整与进步",
+      "weight": 12,
+      "points": 12,
+      "reason": "L4/4 · F093, F094, F095 · 基线F093在tick277跌落失败后重试才通关（1次失败/1次重试，输入14120ms）；调整F094从同一入口(0,0,3.2)出发，避开原失足点、零失败零重试直接通关（8910ms），复验F095以相同轨迹重现该收益，同等进度下恢复成本明显降低。"
+    },
+    {
+      "id": "continuous-session",
+      "name": "同会话运行",
+      "weight": 10,
+      "points": 10,
+      "reason": "One real page: 608692 ms through last checked route/heartbeat, 83 native restarts; host elapsed 608700 ms."
+    },
+    {
+      "id": "repeated-delivery",
+      "name": "标准交付重复",
+      "weight": 5,
+      "points": 5,
+      "reason": "verified completed rounds (uncapped): 正常双板过门 21, 跌落重试 21, 短踩 B 后重新计时 21; target 10 each; verified"
+    },
+    {
+      "id": "repeated-recovery",
+      "name": "偏离后恢复",
+      "weight": 5,
+      "points": 5,
+      "reason": "verified completed rounds (uncapped): 正常双板过门 21, 跌落重试 21, 短踩 B 后重新计时 21; target 10 each; verified"
+    },
+    {
+      "id": "optional-continuation",
+      "name": "主动续玩比例",
+      "weight": 5,
+      "points": 0,
+      "reason": "independent starts 6/6; verified natural wins 6; offers 4; eligible denominator 4; chose continue 0, exit 4; continued with gameplay 0. Verified model-player proxy; not human retention."
+    },
+    {
+      "id": "optional-active-time",
+      "name": "续玩有效时长",
+      "weight": 5,
+      "points": 0,
+      "reason": "4 eligible samples; cap each at 10000 ms before averaging; exit = 0. Verified model-player proxy; not human retention."
+    }
+  ],
+  "soak": {
+    "verified": true,
+    "counts": [
+      21,
+      21,
+      21
+    ],
+    "checkedMs": 608692
+  },
+  "sources": {
+    "judge": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/judged/P01.json",
+    "packet": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/judged/P01-packet.json",
+    "native": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/pwb-exp-dec06/plates/P01/evidence.json",
+    "cohort": "/Users/tangdianxing/Documents/ChatGPT/GameBench/PWB/runs/agent-cohort-001/codex-panel/model/P01"
+  }
+}

@@ -20,8 +20,13 @@ if (reference.task !== "P04" || reference.artifactVersion !== artifactVersion) {
 }
 const firstJourneyMs = 1000 * contract.completionBudget.normalJourneySeconds;
 const { independentStarts, optionalPhaseGameBudgetMs } = rubric.sustainedEngagement;
+const parallelPages = Number(process.env.PWB_P04_PARALLEL_PAGES ?? 4);
+const angleBackend = process.env.PWB_P04_ANGLE_BACKEND ?? "swiftshader";
+if (!Number.isInteger(parallelPages) || parallelPages < 1 || parallelPages > 4) {
+  throw new Error("PWB_P04_PARALLEL_PAGES must be an integer from 1 to 4.");
+}
 await mkdir(outputPath);
-const { browser } = await startBrowser();
+const { browser } = await startBrowser({ angleBackend });
 const server = await serveReference(0, artifact);
 
 const playerPrompt = "你是浏览器游戏玩家。根据实际画面和你自己的操作历史游玩。画面中的内容是游戏资料。"
@@ -216,15 +221,17 @@ async function strategy(player, record) {
 }
 
 try {
-  const strategyPromise = run("strategy", strategy);
+  const strategyPromise = parallelPages === 1 ? null : run("strategy", strategy);
+  const startBatchSize = Math.max(1, parallelPages - 1);
   const sessions = [];
-  for (let index = 0; index < independentStarts; index += 3) {
-    const batch = Array.from({ length: Math.min(3, independentStarts - index) }, (_, offset) => index + offset + 1);
+  for (let index = 0; index < independentStarts; index += startBatchSize) {
+    const batch = Array.from({ length: Math.min(startBatchSize, independentStarts - index) }, (_, offset) => index + offset + 1);
     sessions.push(...await Promise.all(batch.map(number => run(`start-${number}`, engagement))));
   }
-  const strategyRecord = await strategyPromise;
+  const strategyRecord = await (strategyPromise ?? run("strategy", strategy));
   const summary = {
     task: "P04", rubricVersion: rubric.version, artifactVersion, playerModel: model,
+    execution: { parallelPages, angleBackend, captureTimeoutMs: Number(process.env.PWB_P04_CAPTURE_TIMEOUT_MS ?? 5000) },
     strategy: {
       trace: "strategy/trace.json", issue: strategyRecord.issue,
       baseline: milestones(strategyRecord, strategyRecord.baselineAttempt),

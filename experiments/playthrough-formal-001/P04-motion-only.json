@@ -1,0 +1,64 @@
+{
+  "id": "P04",
+  "artifactVersion": "3702ca20283a3e57f82ada134c846dd123b93d2e1ba0e0fb2557fe6ce54f183d",
+  "model": "qwen4-max",
+  "rubricVersion": "experience-cards-1",
+  "motionProtocol": "dense-4x1-6ticks-v1",
+  "judgeVersion": "experience-judge-3",
+  "scope": "motion-only",
+  "items": [
+    {
+      "id": "motion-quality",
+      "level": 2,
+      "reason": "F001–F006为同一连续序列（tick 14→33，间隔3–4刻），玩家与货箱保持接触并逐帧小幅右移推上桥板，位移连贯无跳变或穿模；但动作仅为简单平移，未见启停缓冲或推动反馈等表现力细节。",
+      "frames": [
+        "F001",
+        "F002",
+        "F003",
+        "F004",
+        "F005",
+        "F006"
+      ]
+    }
+  ],
+  "evidenceIndex": {
+    "F001": {
+      "packetIndex": 0,
+      "sha256": "a3b2a1aaa2e6fa7756461bf4c9637c20484c38ee737ead596647b200076fa4b0"
+    },
+    "F002": {
+      "packetIndex": 1,
+      "sha256": "c75f5e41ba1a03195b0ae1976a5ca52b93ab226f6283087e9944a9d02233a66b"
+    },
+    "F003": {
+      "packetIndex": 2,
+      "sha256": "9f7b432483f9226cf2eb851e003ad9606db9e02c0466fd70d9838759789db962"
+    },
+    "F004": {
+      "packetIndex": 3,
+      "sha256": "0e4f5984eca5530742cfe70603b83669688e6652e9555b702656d4cbbd252480"
+    },
+    "F005": {
+      "packetIndex": 4,
+      "sha256": "cf9ccc06e5b07d211925f7fddc2aea7225af68dc31f98f3b97cec197742472f1"
+    },
+    "F006": {
+      "packetIndex": 5,
+      "sha256": "a599e636a79140c752f61d5f11e2299ed76b9de0aea63adec190d1123633463b"
+    }
+  },
+  "requests": [
+    {
+      "item": "motion-quality",
+      "frames": [
+        "F001",
+        "F002",
+        "F003",
+        "F004",
+        "F005",
+        "F006"
+      ],
+      "requestId": "chatcmpl-ffb88cf0-c726-91a5-8db0-e2dcae60589c"
+    }
+  ]
+}
