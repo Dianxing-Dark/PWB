@@ -55,6 +55,8 @@ The [formal four-game experience results](experiments/playthrough-formal-002/REA
 
 The [independent agent cohorts](experiments/agent-cohort-001/README.md) add fresh screen-only plays and four complete natural-play scorecards, plus a separate standardized demonstration/takeover comparison. P06's replay-enabled derivative is versioned separately from the original reference.
 
+[五款游戏逐项评分说明（中文）](pilot/experience/five-game-scoring-guide.zh.md)：功能门槛、11 项各自的证据和计分方法，以及五款游戏实际使用的画面、操作对照、重复次数和续玩分母。
+
 ### Run P01
 
     npm run play:p01
