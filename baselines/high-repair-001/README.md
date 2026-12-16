@@ -1,5 +1,7 @@
 # Assisted repair of three high effort submissions
 
+Historical comparison. The A07 and C06 game builds are in the [frozen v0.1 checkout](https://github.com/Dianxing-Dark/PWB/tree/2fc1589dd5b76b826c5093b8223ac28d7924951c/baselines/high-repair-001); P01 remains active.
+
 The original high-effort runs reached their 600-second limit with a required JavaScript module missing. These playable copies contain the original HTML, CSS and gameplay code plus the repair files listed below. Their results are recorded as an assisted repair. The [original generation results](../../experiments/proposal-baselines-001/) retain their deadline scores.
 
 | Task | Repair | Passed checks | Required journeys |

@@ -7,6 +7,9 @@
     "node": ">=22"
   },
   "scripts": {
+    "play:campaign": "node scripts/play-campaign.mjs",
+    "check:campaign": "node scripts/check-campaign.mjs",
+    "check:campaign:browser": "node scripts/check-campaign.mjs --browser",
     "play:p01": "node scripts/play-p01.mjs",
     "evaluate:p01": "node scripts/evaluate-p01.mjs",
     "calibrate:p01": "node scripts/evaluate-p01.mjs --calibrate",
@@ -16,20 +19,10 @@
     "play:keys": "node scripts/play-keys.mjs",
     "evaluate:keys": "node scripts/evaluate-keys.mjs",
     "calibrate:keys": "node scripts/evaluate-keys.mjs --calibrate",
-    "play:checkpoints": "node scripts/play-checkpoints.mjs",
-    "evaluate:checkpoints": "node scripts/evaluate-checkpoints.mjs",
-    "calibrate:checkpoints": "node scripts/evaluate-checkpoints.mjs --calibrate",
-    "play:pickup": "node scripts/play-spatial-pickup.mjs",
-    "evaluate:pickup": "node scripts/evaluate-spatial-pickup.mjs",
-    "calibrate:pickup": "node scripts/evaluate-spatial-pickup.mjs --calibrate",
     "compare:profiles": "node scripts/compare-profiles.mjs",
-    "compare:pairs": "node scripts/compare-pairs.mjs",
     "play:line-of-fire": "node scripts/play-line-of-fire.mjs",
     "evaluate:line-of-fire": "node scripts/evaluate-line-of-fire.mjs",
-    "calibrate:line-of-fire": "node scripts/evaluate-line-of-fire.mjs --calibrate",
-    "play:workshop": "node scripts/play-workshop.mjs",
-    "evaluate:workshop": "node scripts/evaluate-workshop.mjs",
-    "calibrate:workshop": "node scripts/evaluate-workshop.mjs --calibrate"
+    "calibrate:line-of-fire": "node scripts/evaluate-line-of-fire.mjs --calibrate"
   },
   "dependencies": {
     "three": "0.180.0"

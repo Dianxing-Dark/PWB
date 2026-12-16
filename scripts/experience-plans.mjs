@@ -5,16 +5,17 @@ import {createHash} from 'node:crypto';
 import {createP04Model} from './p04-model.mjs';
 
 const read = async p => JSON.parse(await readFile(new URL('../' + p, import.meta.url), 'utf8'));
-const groups = ['plates','routes','recovery-workshop','spatial-rescue'];
+const groups = ['plates','routes','spatial-rescue'];
 const [cmd='--check',name,out,...extra] = process.argv.slice(2);
 assert.ok(!extra.length && ((cmd==='--check' && !name) || (cmd==='--task' && name && !out) ||
   (cmd==='--review' && groups.includes(name) && out)), 'Usage: --check | --task TASK | --review GROUP NEW-OUTPUT.json');
 const m = await read('pilot/manifest.json');
-const inventory = await read('pilot/candidate-inventory.json');
 const tested = (await read('experiments/guide-validation-002/results.json')).references;
 const ids = list => list.map(t => t.id).sort();
-assert.deepEqual(ids(m.tasks), ids(inventory.tasks.filter(t => t.status==='specified')));
-assert.deepEqual(ids(m.tasks), [...new Set(tested.layoutsByTask.map(t=>t.taskId))].sort());
+assert.deepEqual(ids(m.tasks), ['P01','P02','P04','P05','P06']);
+const active = new Set(ids(m.tasks));
+const testedLayouts = tested.layoutsByTask.filter(row => active.has(row.taskId));
+assert.deepEqual(ids(m.tasks), [...new Set(testedLayouts.map(t=>t.taskId))].sort());
 assert.equal(m.taskCount,m.tasks.length); assert.equal(m.implementationSummary.runnableTasks,m.taskCount);
 const contracts = new Map(await Promise.all(m.tasks.map(async t => [t.id,await read('pilot/'+t.evaluator)])));
 const caseCount = [...contracts.values()].reduce((s,c)=>s+c.cases.length,0);
@@ -27,6 +28,7 @@ const texts = (object,keys) => keys.forEach(k=>assert.ok(nonempty(object?.[k]),'
 for (const group of (cmd==='--review' ? [name] : groups)) {
   const pack = await read(`pilot/experience/${group}.json`);
   for(const card of pack.tasks){
+    if (!active.has(card.id)) continue; // v0.1 evidence cards remain in the historical packs.
     const task=m.tasks.find(t=>t.id===card.id);
     assert.ok(task && task.id!=='P04' && !cards.has(task.id), 'Unknown, duplicate, or frozen P04: '+card.id);
     const contract=contracts.get(task.id);
@@ -44,7 +46,7 @@ for (const group of (cmd==='--review' ? [name] : groups)) {
   }
 }
 if(cmd!=='--review') assert.deepEqual([...cards.keys()].sort(),ids(m.tasks.filter(t=>t.id!=='P04')));
-if(cmd==='--check') console.log(`OK: ${cards.size} adapted plans + frozen P04 = ${m.taskCount} tasks; ${tested.layouts} validated layouts; ${caseCount} contract cases; ${inventory.tasks.length-m.taskCount} candidates excluded.`);
+if(cmd==='--check') console.log(`OK: ${cards.size} adapted plans + frozen P04 = ${m.taskCount} full games; ${testedLayouts.reduce((sum, row) => sum + row.reports.length, 0)} archived reference layouts; ${caseCount} contract cases.`);
 if(cmd==='--task') {
   if(name==='P04') console.log(JSON.stringify(await read('pilot/evaluator/p04-experience-v0.2.json'),null,2));
   else {

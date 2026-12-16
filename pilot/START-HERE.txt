@@ -1,8 +1,8 @@
-﻿PlayableWorld-Bench 首批试点任务规格
+﻿PlayableWorld-Bench 完整游戏任务规格
 
 从 manifest.json 查看已实现任务。builder/ 是 Builder 可见合同，evaluator/ 是评测计划与校准材料。
 protocol.json 定义输入、证据字段、缺证处理和计分。evaluator/run-report.schema.json 描述单次评测记录，report-example.json 与示例证据可以用于测试报告读取。
 
-浏览器运行器、参考游戏及回放证据见仓库 README。2D 配对为 A02、C02、P02。每个任务的实现与基线次数在 manifest.json 登记。
+浏览器运行器、参考游戏及回放证据见仓库 README。现有功能评测保留 P01、P02、P04、P05、P06。G01–G20 的规则见 field-campaigns.zh.md；评分尚未建立。
 
-candidate-inventory.json 收录全部 30 个候选任务，并标出已有规格的任务。
+原有 A/C 局部任务已下架。复现旧结果请使用提交 2fc1589，而不是当前清单。

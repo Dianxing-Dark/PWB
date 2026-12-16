@@ -1,10 +1,12 @@
 # A/C local experience evidence — 6 December 2026
 
+Historical experiment: the A/C tasks are not part of the current full-game suite. Use the [frozen v0.1 checkout](https://github.com/Dianxing-Dark/PWB/tree/2fc1589dd5b76b826c5093b8223ac28d7924951c) to run the commands below.
+
 **20 tasks; 220 reference item decisions.** 79 measured with cited evidence; 81 partial evidence not scored; 20 unknown; 40 N/A. Three generated-build comparators are reported separately. This collector made no model calls. Externally obtained Qwen grades are individual levels (0–4) on the submitted evidence, not game totals.
 
 Archived guide: 25 A/C layouts, 187 passed checks, 13 passed scripted journeys. Fresh reference first pass: {"pass":135,"unverified":10}; inspect each full retest separately. Each frozen build also received 3 controlled local trials; the first trial was captured at six adjacent instants. These are separate observations. A01 and C01 current primary artifact digests differ from the guide; never import its verdicts onto those bytes.
 
-[Full item-by-task table](items.md) · [Machine results with per-case traces, source pointers and image SHA-256](results.json) · [Collector source](../../scripts/experience/local-profiles.mjs) · [20-task reference batch](../../runs/pwb-exp-dec06/local/llm-index.json) · [3 generated comparators](../../runs/pwb-exp-dec06/local/llm-index-generated.json)
+[Full item-by-task table](items.md) · [Machine results with per-case traces, source pointers and image SHA-256](results.json) · [Frozen collector source](https://github.com/Dianxing-Dark/PWB/blob/2fc1589dd5b76b826c5093b8223ac28d7924951c/scripts/experience/local-profiles.mjs) · [20-task reference batch](../../runs/pwb-exp-dec06/local/llm-index.json) · [3 generated comparators](../../runs/pwb-exp-dec06/local/llm-index-generated.json)
 
 ## Multimodal judgments (read-only receipt ingestion)
 

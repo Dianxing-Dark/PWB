@@ -4,7 +4,7 @@ import { artifactDigest, digest, readJson, runVariant, selectProfile, startBrows
 import { cases, checkSetup, primaryReplay } from "./line-of-fire-cases.mjs";
 import { serveReference } from "./server.mjs";
 
-const tasks = ["A08", "C08", "P06"];
+const tasks = ["P06"];
 const args = process.argv.slice(2);
 const selected = args.find(arg => arg.startsWith("--task="))?.slice(7);
 const calibrate = args.includes("--calibrate");
@@ -14,7 +14,7 @@ const replay = args.find(arg => arg.startsWith("--replay="))?.slice(9);
 if (args.some(arg => !/^--(calibrate$|(task|profile|submission|replay)=.+)/.test(arg)) ||
     (selected && !tasks.includes(selected)) || Boolean(submission) !== Boolean(replay) ||
     (submission && (!selected || calibrate)) || (profile && calibrate)) {
-  throw new Error("Use --task=A08|C08|P06 with optional --calibrate or --profile=A|B|C. For an external game supply --submission and --replay.");
+  throw new Error("Use --task=P06 with optional --calibrate or --profile=A|B|C. For an external game supply --submission and --replay.");
 }
 const { mutationsByTask } = (await readJson("pilot/evaluator/calibration.json"))["line-of-fire"];
 const folder = resolve(submission ?? "references/line-of-fire");

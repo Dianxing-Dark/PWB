@@ -5,6 +5,11 @@ import { resolve, extname, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const repo = fileURLToPath(new URL("../", import.meta.url));
+// Keep the historical bytes of shared layouts, but serve only full-game entries.
+const referenceTasks = new Map(Object.entries({
+  p01: "P01", "p01-offset": "P01", "plates-flat": "P02", platform: "P04", "platform-curve": "P04",
+  keys: "P05", "line-of-fire": "P06",
+}).map(([name, task]) => [resolve(repo, "references", name), task]));
 const contentTypes = {
   ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
   ".mjs": "text/javascript; charset=utf-8", ".js": "text/javascript; charset=utf-8",
@@ -18,12 +23,22 @@ const contentTypes = {
 export async function serveReference(port = 0, folder = "references/p01") {
   const artifact = await realpath(resolve(repo, folder));
   const reference = artifact.startsWith(resolve(repo, "references") + sep);
+  const referenceTask = referenceTasks.get(artifact);
+  if (reference && !referenceTask) throw new Error("Not an active full-game reference: " + folder);
   const vendor = reference && await realpath(resolve(repo, "node_modules/three/build"));
   const style = reference && resolve(repo, "references/p01/style.css");
   const server = createServer(async (req, res) => {
     try {
       const url = new URL(req.url, "http://localhost");
       const path = decodeURIComponent(url.pathname);
+      if (referenceTask && req.method === "GET" && ["/", "/index.html"].includes(path)) {
+        const task = url.searchParams.get("task");
+        if (task !== null && task !== referenceTask) return res.writeHead(404).end();
+        if (task === null) {
+          url.searchParams.set("task", referenceTask);
+          return res.writeHead(302, { Location: url.pathname + url.search, "Cache-Control": "no-store" }).end();
+        }
+      }
       const vendorPrefix = "/vendor/";
       const fromVendor = reference && path.startsWith(vendorPrefix);
       const root = fromVendor ? vendor : artifact;

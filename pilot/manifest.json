@@ -1,35 +1,9 @@
 {
-  "name": "PlayableWorld-Bench pilot task specifications",
-  "version": "0.1",
-  "taskCount": 25,
-  "evaluatorCaseCount": 202,
+  "name": "PlayableWorld-Bench original full-game task specifications",
+  "version": "0.2",
+  "taskCount": 5,
+  "evaluatorCaseCount": 57,
   "tasks": [
-    {
-      "id": "A01",
-      "family": "dual-plates",
-      "tier": "atom",
-      "dimension": "3D",
-      "builder": "builder/A01.json",
-      "evaluator": "evaluator/A01.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-p01.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C01",
-      "family": "dual-plates",
-      "tier": "combination",
-      "dimension": "3D",
-      "builder": "builder/C01.json",
-      "evaluator": "evaluator/C01.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-p01.mjs",
-        "codexRuns": 0
-      }
-    },
     {
       "id": "P01",
       "family": "dual-plates",
@@ -37,115 +11,7 @@
       "dimension": "3D",
       "builder": "builder/P01.json",
       "evaluator": "evaluator/P01.json",
-      "implementation": {
-        "referenceLayouts": 2,
-        "evaluator": "scripts/evaluate-p01.mjs",
-        "codexRuns": 1
-      }
-    },
-    {
-      "id": "A03",
-      "family": "moving-platform",
-      "tier": "atom",
-      "dimension": "3D",
-      "builder": "builder/A03.json",
-      "evaluator": "evaluator/A03.json",
-      "implementation": {
-        "referenceLayouts": 2,
-        "evaluator": "scripts/evaluate-platform.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C03",
-      "family": "moving-platform",
-      "tier": "combination",
-      "dimension": "3D",
-      "builder": "builder/C03.json",
-      "evaluator": "evaluator/C03.json",
-      "implementation": {
-        "referenceLayouts": 2,
-        "evaluator": "scripts/evaluate-platform.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "P04",
-      "family": "moving-platform",
-      "tier": "playthrough",
-      "dimension": "3D",
-      "builder": "builder/P04.json",
-      "evaluator": "evaluator/P04.json",
-      "implementation": {
-        "referenceLayouts": 2,
-        "evaluator": "scripts/evaluate-platform.mjs",
-        "codexRuns": 1
-      }
-    },
-    {
-      "id": "A06",
-      "family": "keys-and-resources",
-      "tier": "atom",
-      "dimension": "3D",
-      "builder": "builder/A06.json",
-      "evaluator": "evaluator/A06.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-keys.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C05",
-      "family": "keys-and-resources",
-      "tier": "combination",
-      "dimension": "3D",
-      "builder": "builder/C05.json",
-      "evaluator": "evaluator/C05.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-keys.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "P05",
-      "family": "keys-and-resources",
-      "tier": "playthrough",
-      "dimension": "3D",
-      "builder": "builder/P05.json",
-      "evaluator": "evaluator/P05.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-keys.mjs",
-        "codexRuns": 1
-      }
-    },
-    {
-      "id": "A02",
-      "family": "dual-plates",
-      "tier": "atom",
-      "dimension": "2D",
-      "builder": "builder/A02.json",
-      "evaluator": "evaluator/A02.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-p01.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C02",
-      "family": "dual-plates",
-      "tier": "combination",
-      "dimension": "2D",
-      "builder": "builder/C02.json",
-      "evaluator": "evaluator/C02.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-p01.mjs",
-        "codexRuns": 0
-      }
+      "implementation": { "referenceLayouts": 2, "evaluator": "scripts/evaluate-p01.mjs", "codexRuns": 1 }
     },
     {
       "id": "P02",
@@ -154,128 +20,25 @@
       "dimension": "2D",
       "builder": "builder/P02.json",
       "evaluator": "evaluator/P02.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-p01.mjs",
-        "codexRuns": 1
-      }
+      "implementation": { "referenceLayouts": 1, "evaluator": "scripts/evaluate-p01.mjs", "codexRuns": 1 }
     },
     {
-      "id": "A10",
-      "family": "checkpoints",
-      "tier": "atom",
+      "id": "P04",
+      "family": "moving-platform",
+      "tier": "playthrough",
       "dimension": "3D",
-      "builder": "builder/A10.json",
-      "evaluator": "evaluator/A10.json",
-      "implementation": {
-        "referenceLayouts": 2,
-        "evaluator": "scripts/evaluate-checkpoints.mjs",
-        "codexRuns": 0
-      }
+      "builder": "builder/P04.json",
+      "evaluator": "evaluator/P04.json",
+      "implementation": { "referenceLayouts": 2, "evaluator": "scripts/evaluate-platform.mjs", "codexRuns": 1 }
     },
     {
-      "id": "C07",
-      "family": "checkpoints",
-      "tier": "combination",
+      "id": "P05",
+      "family": "keys-and-resources",
+      "tier": "playthrough",
       "dimension": "3D",
-      "builder": "builder/C07.json",
-      "evaluator": "evaluator/C07.json",
-      "implementation": {
-        "referenceLayouts": 2,
-        "evaluator": "scripts/evaluate-checkpoints.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C12",
-      "family": "checkpoints",
-      "tier": "combination",
-      "dimension": "3D",
-      "builder": "builder/C12.json",
-      "evaluator": "evaluator/C12.json",
-      "implementation": {
-        "referenceLayouts": 2,
-        "evaluator": "scripts/evaluate-checkpoints.mjs",
-        "codexRuns": 1
-      }
-    },
-    {
-      "id": "A05",
-      "family": "spatial-pickup",
-      "tier": "atom",
-      "dimension": "3D",
-      "builder": "builder/A05.json",
-      "evaluator": "evaluator/A05.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-spatial-pickup.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C09",
-      "family": "spatial-pickup",
-      "tier": "combination",
-      "dimension": "3D",
-      "builder": "builder/C09.json",
-      "evaluator": "evaluator/C09.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-spatial-pickup.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "A04",
-      "family": "static-traversal",
-      "tier": "atom",
-      "dimension": "3D",
-      "builder": "builder/A04.json",
-      "evaluator": "evaluator/A04.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-static-traversal.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "A09",
-      "family": "static-traversal",
-      "tier": "atom",
-      "dimension": "3D",
-      "builder": "builder/A09.json",
-      "evaluator": "evaluator/A09.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-static-traversal.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "A08",
-      "family": "line-of-fire",
-      "tier": "atom",
-      "dimension": "3D",
-      "builder": "builder/A08.json",
-      "evaluator": "evaluator/A08.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-line-of-fire.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C08",
-      "family": "line-of-fire",
-      "tier": "combination",
-      "dimension": "3D",
-      "builder": "builder/C08.json",
-      "evaluator": "evaluator/C08.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-line-of-fire.mjs",
-        "codexRuns": 0
-      }
+      "builder": "builder/P05.json",
+      "evaluator": "evaluator/P05.json",
+      "implementation": { "referenceLayouts": 1, "evaluator": "scripts/evaluate-keys.mjs", "codexRuns": 1 }
     },
     {
       "id": "P06",
@@ -284,71 +47,16 @@
       "dimension": "3D",
       "builder": "builder/P06.json",
       "evaluator": "evaluator/P06.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-line-of-fire.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "A07",
-      "family": "workshop",
-      "tier": "atom",
-      "dimension": "3D",
-      "builder": "builder/A07.json",
-      "evaluator": "evaluator/A07.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-workshop.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C06",
-      "family": "workshop",
-      "tier": "combination",
-      "dimension": "3D",
-      "builder": "builder/C06.json",
-      "evaluator": "evaluator/C06.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-workshop.mjs",
-        "codexRuns": 0
-      }
-    },
-    {
-      "id": "C10",
-      "family": "workshop",
-      "tier": "combination",
-      "dimension": "3D",
-      "builder": "builder/C10.json",
-      "evaluator": "evaluator/C10.json",
-      "implementation": {
-        "referenceLayouts": 1,
-        "evaluator": "scripts/evaluate-workshop.mjs",
-        "codexRuns": 0
-      }
+      "implementation": { "referenceLayouts": 1, "evaluator": "scripts/evaluate-line-of-fire.mjs", "codexRuns": 0 }
     }
   ],
-  "readFirst": [
-    "START-HERE.txt",
-    "protocol.json",
-    "builder/shared-runtime-interface.json"
-  ],
-  "designReferences": [
-    "https://arxiv.org/html/2609.21293v1",
-    "https://arxiv.org/html/2610.26098v1",
-    "https://arxiv.org/html/2609.21562v1",
-    "https://arxiv.org/html/2606.17861v1"
-  ],
-  "candidateInventory": "candidate-inventory.json",
+  "campaigns": {
+    "registry": "../campaign/games.mjs",
+    "gameCount": 20,
+    "sectorCount": 60,
+    "status": "playable_references_scoring_pending"
+  },
+  "readFirst": ["START-HERE.txt", "protocol.json", "builder/shared-runtime-interface.json"],
   "runReportSchema": "evaluator/run-report.schema.json",
-  "implementationSummary": {
-    "runnableTasks": 25,
-    "implementedChecks": 202,
-    "candidateTasks": 30,
-    "plannedPilotTasks": 25,
-    "matched2dControls": 3,
-    "runnable2dControls": 3
-  }
+  "implementationSummary": { "runnableTasks": 5, "implementedChecks": 57 }
 }

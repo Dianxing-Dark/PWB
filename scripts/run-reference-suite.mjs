@@ -15,7 +15,7 @@ const tasks = manifest.tasks.filter(task => task.implementation.referenceLayouts
 function variants(task) {
   const base = ["--task=" + task.id];
   if (task.implementation.referenceLayouts === 1 || task.id === "P01") return [{ name: "primary", args: base }];
-  const secondary = { "moving-platform": "curve", checkpoints: "gallery" }[task.family];
+  const secondary = { "moving-platform": "curve" }[task.family];
   if (!secondary || task.implementation.referenceLayouts !== 2) throw new Error("Missing replay variant for " + task.id);
   return [{ name: "primary", args: base }, { name: secondary, args: [...base, "--layout=" + secondary] }];
 }

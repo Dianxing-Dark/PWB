@@ -1,6 +1,16 @@
 # PlayableWorld-Bench
 
-A benchmark for playability in coding-agent-generated interactive worlds. **P04 Highline Freight is the worked example.** Its evidence workflow has been adapted to [four further playthroughs](experiments/playthrough-experience-pilot-001/README.md) and [20 local mechanism tasks](experiments/local-experience-pilot-001/README.md). The reports distinguish free model play, scripted routes, reference implementations and generated submissions.
+A benchmark for playability in coding-agent-generated interactive worlds. The current suite has [five original full games](pilot/manifest.json) and [20 new Field Campaigns](pilot/field-campaigns.zh.md). **P04 Highline Freight is the worked evaluation example.** The 20 short A/C tasks have been retired. See the [frozen pre-retirement release](https://github.com/Dianxing-Dark/PWB/tree/2fc1589dd5b76b826c5093b8223ac28d7924951c) to reproduce historical experiments.
+
+## Field Campaigns: 20 new playable references
+
+The [G01–G20 expansion](pilot/field-campaigns.zh.md) adds 20 turn-based reference games with three sectors each, across spatial logistics, exploration, network routing, resource operations, and reactive navigation. It is separate from the five original full-game evaluation tasks and is not yet an evaluated leaderboard track.
+
+```sh
+npm run play:campaign              # open the printed localhost URL
+npm run check:campaign             # check playability and representative negative cases
+npm run check:campaign:browser     # re-run through normal entry and native keyboard input in Chrome
+```
 
 ## Play P04 Highline Freight
 
@@ -47,9 +57,9 @@ The scorer emits Markdown and JSON reports. In the optional phase, active time i
 
 When comparing several builds on one machine, `PWB_P04_PARALLEL_PAGES` limits pages per follow-up runner (default 4), and `PWB_P04_CAPTURE_TIMEOUT_MS` sets the screenshot timeout (default 5000). On compatible Macs, `PWB_P04_ANGLE_BACKEND=metal` enables hardware rendering; the default is SwiftShader. Use the same settings across compared model-play batches. The follow-up report records all three settings.
 
-## Other pilot tasks
+## The five original full games
 
-All **25 registered tasks** have playable reference layouts; only **5** are full playthrough tasks. See the [experience evaluation plans for the other 24 tasks](pilot/experience/README.md). These are task-specific protocols, not 24 new gameplay ratings. Run `node scripts/experience-plans.mjs --check` to cross-check coverage, or `node scripts/experience-plans.mjs --task P05` to read a card alongside its functional cases.
+P01, P02, P04, P05 and P06 retain their reference layouts and functional contracts. See the [experience evaluation plans](pilot/experience/README.md). Run `node scripts/experience-plans.mjs --check` to cross-check coverage, or `node scripts/experience-plans.mjs --task P05` to read a card alongside its functional cases.
 
 The [formal four-game experience results](experiments/playthrough-formal-002/README.md) and [gap review](experiments/playthrough-formal-002/review.md) distinguish scored items, insufficient voluntary choices and structurally unmeasurable repetitions. No historical or incomplete score is rescaled to 100.
 
@@ -71,22 +81,17 @@ The first command runs the same 12 checks on both reference layouts. The second 
 
 Reports and trace files go under `runs/`. Each case records trusted browser input, sampled positions, simulation events, and available screenshots. Both journeys start in a fresh page. Check definitions and grading are shared. A reviewed replay supplies waypoints, a gate plane and movement bounds. The two references use different movement axes, collision implementations, and gate timings. The second reports unlock and passability separately.
 
-## Run the paired 2D and 3D controls
+### Run P02
 
     npm run play:p01 -- P02
-    npm run evaluate:p01 -- --task=A02 --calibrate
-    npm run evaluate:p01 -- --task=C02
+    npm run evaluate:p01 -- --task=P02
     npm run evaluate:p01 -- --task=P02 --calibrate
 
-A01/A02 cover crate contact and release. C01/C02 add the simultaneous hold and gate. P01/P02 also require a failure, reset, and successful retry. Use the same evaluate command with the corresponding 3D task ID. All 2D positions remain in the XZ plane. The geometry-specific counterexamples test a crate above the plate in 3D and a close miss in 2D. Common timing, crossing, recovery, and visual checks are shared.
-
-    node scripts/compare-pairs.mjs <A01> <A02> <C01> <C02> <P01> <P02>
-
-Pass the six reference report paths in the shown order. The comparison uses the preregistered common checks and reports the geometry-specific checks separately.
+P02 is the planar full-game counterpart to P01. Both require timed two-plate activation, crossing the gate, and completing a failure-and-retry journey. Geometry-specific cases distinguish a crate above the plate in 3D from a close miss in 2D.
 
 See the [paired reference calibration](experiments/pressure-plate-pairs-001/) and the [P02 Codex run](baselines/p02/codex-001/).
 
-## Run the moving-platform family
+### Run P04 calibration layouts
 
     npm run play:platform -- P04
     npm run evaluate:platform
@@ -94,65 +99,33 @@ See the [paired reference calibration](experiments/pressure-plate-pairs-001/) an
     npm run play:platform -- P04 curve
     node scripts/evaluate-platform.mjs --task=P04 --layout=curve --calibrate
 
-A03 evaluates boarding and support across two cycles. C03 adds a gate that opens at phase step 285 and closes at 405. P04 adds cargo transport, delivery and a fall/retry journey. Select one task with `node scripts/evaluate-platform.mjs --task=C03`. The calibration command runs the four registered P04 single faults. The curved shuttle adds a control with moving scenery and an unboardable platform. Both layouts use the same behavior checks with reviewed replay parameters.
+P04 tests boarding, gate timing, cargo transport, delivery, and a fall-and-retry journey. The calibration command runs the four registered P04 single faults. The curved shuttle adds a control with moving scenery and an unboardable platform. Both layouts use the same behavior checks with reviewed replay parameters.
 
 The platform and P01 share a browser runner, evidence format, and grading code. The platform uses a controlled browser clock with native keyboard input. P01 accepts an explicit `--clock=virtual` for the same timing mode. The platform cases retain position and phase traces, maximum relative rider and cargo drift, actual keyboard input and screenshots tied to boarding, transit and arrival.
 
-## Run the 3D keys and inventory family
+### Run P05
 
     npm run play:keys -- P05
     npm run evaluate:keys
     npm run calibrate:keys
 
-A06 tests single-use keys, empty inventory, and locks aligned across floors. C05 adds pickup, a matching upper lock, and a complete route. P05 adds a lower route. Each route in P05 starts in a fresh browser page, passes its own lock, and reaches the same physical exit. Select a task with `npm run evaluate:keys -- --task=A06`.
+Each route in P05 starts in a fresh browser page, passes its own lock, and reaches the same physical exit.
 
 The calibration runs the reference, the registered single faults, and a decorative-key control. It tests pickup and unlock with native input, compares inventory changes to the corresponding world events, and saves screenshots for key removal, inventory feedback, and the open passage. See the [keys calibration](experiments/keys-001/).
 
-## Run the 3D checkpoint family
-
-    npm run play:checkpoints -- C12
-    node scripts/evaluate-checkpoints.mjs
-    node scripts/evaluate-checkpoints.mjs --layout=gallery
-    node scripts/evaluate-checkpoints.mjs --task=C12 --starter
-    node scripts/evaluate-checkpoints.mjs --calibrate
-
-A10 tests height-specific checkpoint registration and falling. C07 adds floor-specific traps and verifies that the latest checkpoint supersedes the earlier one in the same attempt. C12 requires the retry to preserve lower power while resetting the upper relay. Its direct and recovery journeys start from fresh pages. The [first checkpoint calibration](experiments/checkpoints-001/) records the single faults. The [second calibration](experiments/checkpoints-002/) adds the gallery layout and a bootable starter that fails the native movement probe.
-
-## Run the 3D pickup and occlusion tasks
-
-    npm run play:pickup -- C09
-    node scripts/evaluate-spatial-pickup.mjs --calibrate
-
-A05 validates same-floor reach and single pickup. C09 adds a solid partition, line-of-sight blocking, a viable detour, and an exit that requires the sample. The evaluator checks inventory, actual movement and visible disappearance separately. See the [spatial pickup calibration](experiments/spatial-pickup-001/).
-
-## Run the 3D static terrain tasks
-
-    node scripts/play-static-traversal.mjs A04
-    node scripts/evaluate-static-traversal.mjs --calibrate
-
-A04 records continuous ascent and a side fall from the slope. A09 checks a legal step down and the reverse walk beneath the ledge. See the [terrain calibration](experiments/static-traversal-001/).
-
-To run every implemented reference layout and preserve the evaluation logs, use `node scripts/run-reference-suite.mjs <new-output-directory>`. Set `CHROME_PATH` to a specific Chromium-based browser executable for a paired environment comparison.
-
-## Run the 3D line-of-fire family
+### Run P06
 
     npm run play:line-of-fire -- P06
     npm run evaluate:line-of-fire
     npm run calibrate:line-of-fire
 
-A08 compares lower cover, the exposed position directly above it, and an exposed side path. C08 checks low and elevated shots and requires the player to walk to the exit after disabling the target. P06 requires the player to observe a blocked pulse, disarm the emitter, rescue the worker, and reach the exit. Its second journey starts with a hit and retries from the restored starting position. Each fault is checked against every case in its task, including those expected to pass. See the [cross-browser calibration](experiments/line-of-fire-001/).
+P06 requires the player to observe a blocked pulse, disarm the emitter, rescue the worker, and reach the exit. Its second journey starts with a hit and retries from the restored starting position. See the [historical cross-browser calibration](experiments/line-of-fire-001/).
 
-## Run the workshop tasks
-
-    npm run play:workshop -- C10
-    npm run evaluate:workshop
-    npm run calibrate:workshop
-
-A07 verifies a 120-tick gate and its collision plane. C06 combines two-floor collection, ingredient consumption and delivery. C10 checks that retracting a 3D bridge removes its support and that the player can reach the upper exit by the lower detour. See the [Chrome and Edge calibration](experiments/workshop-001/).
+To evaluate all seven reference layouts of the original five games, run `node scripts/run-reference-suite.mjs <new-output-directory>`. Set `CHROME_PATH` to select a Chromium-based browser executable.
 
 ## Evaluate and report a task
 
-The eight family runners use the same five stages. A task's executable contract is split between
+The four original family runners use the same five stages. A task's executable contract is split between
 `pilot/builder/<task>.json` and the [shared runtime interface](pilot/builder/shared-runtime-interface.json).
 The [manifest](pilot/manifest.json) locates the reference layouts, evaluator and per-task plan.
 The plan registers local scenarios, replay checks, required journeys and visual criteria.
@@ -188,7 +161,7 @@ Supply either a run report path, relative to the manifest, or a delivery failure
       "configuration": "pinned-model / harness / budget",
       "attempts": [
         {"id": "attempt-01", "taskId": "P01", "report": "runs/p01/report.json"},
-        {"id": "attempt-02", "taskId": "A07", "failure": "No artifact at the generation deadline"}
+        {"id": "attempt-02", "taskId": "P05", "failure": "No artifact at the generation deadline"}
       ]
     }
 
@@ -228,19 +201,15 @@ The static preflight checks for a nonempty local entry and regular files, and re
 
 ## Register an external submission
 
-Every Pilot task uses its family runner with `--task=<id> --submission=<directory> --replay=<file>`.
+Each of the five original tasks uses its family runner with `--task=<id> --submission=<directory> --replay=<file>`. This is not yet defined for G01–G20.
 The package serves its own local dependencies and opens at its normal entry. Reviewers register the geometry, support surface IDs, legal starting poses and route waypoints as applicable. Task contracts, success criteria and replay budgets come from the evaluator. An external visual check without a verified anchor produces frames for review.
 
 | Task IDs | Runner | Replay fields and reference examples |
 | --- | --- | --- |
-| A01, A02, C01, C02, P01, P02 | `scripts/evaluate-p01.mjs` | [Pressure plates](scripts/p01-replays.mjs), including push axis, contact geometry and departure for A01/A02 |
-| A03, C03, P04 | `scripts/evaluate-platform.mjs` | [Moving platform](scripts/platform-replays.mjs) |
-| A06, C05, P05 | `scripts/evaluate-keys.mjs` | [Keys and locks](scripts/evaluate-keys.mjs) |
-| A10, C07, C12 | `scripts/evaluate-checkpoints.mjs` | [Checkpoints](scripts/checkpoint-replay.mjs) |
-| A05, C09 | `scripts/evaluate-spatial-pickup.mjs` | [Pickup and occlusion](scripts/spatial-pickup-cases.mjs) |
-| A04, A09 | `scripts/evaluate-static-traversal.mjs` | [Static terrain](scripts/static-traversal-cases.mjs) |
-| A08, C08, P06 | `scripts/evaluate-line-of-fire.mjs` | [Cover, shooting and rescue](scripts/line-of-fire-cases.mjs) |
-| A07, C06, C10 | `scripts/evaluate-workshop.mjs` | [Timed gate, assembly and bridge](scripts/workshop-cases.mjs) |
+| P01, P02 | `scripts/evaluate-p01.mjs` | [Pressure plates](scripts/p01-replays.mjs) |
+| P04 | `scripts/evaluate-platform.mjs` | [Moving platform](scripts/platform-replays.mjs) |
+| P05 | `scripts/evaluate-keys.mjs` | [Keys and locks](scripts/evaluate-keys.mjs) |
+| P06 | `scripts/evaluate-line-of-fire.mjs` | [Cover and rescue](scripts/line-of-fire-cases.mjs) |
 
 ## Codex baseline
 
@@ -283,7 +252,7 @@ The companion Capys replay checks the same frozen HTML from normal entry using t
 
 ## Pilot contracts and evaluation sources
 
-The [pilot manifest](pilot/manifest.json) indexes 25 runnable tasks and 202 implemented checks, including all three matched 2D controls. Give builders the selected contract and the [shared interface](pilot/builder/shared-runtime-interface.json). The [candidate inventory](pilot/candidate-inventory.json) tracks the remaining designs. The [evaluation protocol](pilot/protocol.json) and [run report schema](pilot/evaluator/run-report.schema.json) define the evidence and reporting.
+The [manifest](pilot/manifest.json) indexes the five original full games and their 57 implemented checks, and points to the separate Field Campaigns registry. Give builders the selected original contract and the [shared interface](pilot/builder/shared-runtime-interface.json). The [evaluation protocol](pilot/protocol.json) and [run report schema](pilot/evaluator/run-report.schema.json) define the evidence and reporting.
 
 - Fresh browser pages per case and legal local setup follow the published [GameASG L2 runner](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/scripts/l2/run.js).
 - Closed-loop journey actions and separate local checks follow [CEGame-Bench](https://arxiv.org/html/2610.26098v1). Family scores use scheduled checks and expose the remaining uncertainty.

@@ -5,7 +5,7 @@ import { artifactDigest, digest, readJson, requireCheck, runVariant, selectProfi
 import { cases, supportId } from "./platform-cases.mjs";
 import { layouts } from "./platform-replays.mjs";
 
-const tasks = ["A03", "C03", "P04"];
+const tasks = ["P04"];
 const args = process.argv.slice(2);
 const selected = args.find(arg => arg.startsWith("--task="))?.slice(7);
 const selectedFault = args.find(arg => arg.startsWith("--fault="))?.slice(8);
@@ -23,7 +23,7 @@ if (args.some(arg => !/^--(calibrate$|(task|fault|layout|submission|replay|profi
     Boolean(submission) !== Boolean(replayPath) ||
     (submission && (!selected || selectedLayout || selectedFault || calibrate)) ||
     (selectedFault && (calibrate || selected !== "P04" || !calibration.some(fault => fault.id === selectedFault)))) {
-  throw new Error("Use --task=A03|C03|P04, --layout=reference|curve, --calibrate, or --task=<id> --submission=<directory> --replay=<file>. Optional --profile=A|B|C.");
+  throw new Error("Use --task=P04, --layout=reference|curve, --calibrate, or --task=P04 --submission=<directory> --replay=<file>. Optional --profile=A|B|C.");
 }
 
 const { folder: gameFolder, ...referenceRoute } = layouts[layout];

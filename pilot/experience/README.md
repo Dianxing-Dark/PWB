@@ -8,7 +8,7 @@
 
 **实测入口（2026-12-06）**：[四个完整通关任务：真实模型试玩、策略对照、续玩与稳定性](../../experiments/playthrough-experience-pilot-001/README.md)；[二十个单机制/组合任务：录像帧、回放、逐项取证与评审](../../experiments/local-experience-pilot-001/README.md)。下面的卡片仍为取证方案，不是实测结果的替代品。
 
-**交付的是取证和判断规则，不是 24 款游戏的新实测分。** [Pilot 清单](../manifest.json) 与[参考实现验证](../../experiments/guide-validation-002/README.md)覆盖 25 个任务、32 个参考布局：10 个单机制（A）、10 个组合机制（C）、5 个完整通关（P）。P04 保留[原版 v0.2](../evaluator/p04-experience-v0.2.json)。[候选清单](../candidate-inventory.json)另有 5 个未纳入 Pilot 的设计，不算作已实现游戏。
+**现行协议只面向五款完整游戏。** [清单](../manifest.json)保留 P01、P02、P04、P05、P06；P04 使用[原版 v0.2](../evaluator/p04-experience-v0.2.json)。以下 JSON 包内的 A/C 卡片及[参考实现验证](../../experiments/guide-validation-002/README.md)是历史档案；下架任务的复现使用提交 `2fc1589`。新增 [G01–G20](../field-campaigns.zh.md) 暂不套用这些协议。
 
 | 协议包 | 覆盖任务 | 需要区分的现象 |
 |---|---|---|
@@ -26,7 +26,7 @@ node scripts/experience-plans.mjs --check
 node scripts/experience-plans.mjs --task P05
 ```
 
-第二条会把任务卡和真实用例的取证要求并列输出。所有卡片可离线使用。若要用百炼独立审校一组**方案文字**，从环境读取 `DASHSCOPE_API_KEY`，如 `node scripts/experience-plans.mjs --review routes runs/routes-protocol-review.json`。输出文件须为新文件。每个任务包一次请求；审校意见不是游戏行为证据，也不能生成体验分。
+第二条会把现行任务卡和真实用例的取证要求并列输出。若要用百炼独立审校一组**方案文字**，从环境读取 `DASHSCOPE_API_KEY`，如 `node scripts/experience-plans.mjs --review routes runs/routes-protocol-review.json`。输出文件须为新文件。每个现行任务包一次请求；审校意见不是游戏行为证据，也不能生成体验分。
 
 ## 相同原则，不强行共用一张百分表
 

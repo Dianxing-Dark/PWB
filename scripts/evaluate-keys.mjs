@@ -4,7 +4,7 @@ import { serveReference } from "./server.mjs";
 import { artifactDigest, digest, readJson, runVariant, selectProfile, startBrowser, version } from "./browser-evaluation.mjs";
 import { cases, checkSetup } from "./keys-cases.mjs";
 
-const tasks = ["A06", "C05", "P05"];
+const tasks = ["P05"];
 const args = process.argv.slice(2);
 const selected = args.find(arg => arg.startsWith("--task="))?.slice(7);
 const selectedFault = args.find(arg => arg.startsWith("--fault="))?.slice(8);
@@ -12,14 +12,14 @@ const submission = args.find(arg => arg.startsWith("--submission="))?.slice(13);
 const replayPath = args.find(arg => arg.startsWith("--replay="))?.slice(9);
 const calibrate = args.includes("--calibrate");
 const profile = args.find(arg => arg.startsWith("--profile="))?.slice(10);
-const { mutations, atomMutations, emptyControlChecks } = (await readJson("pilot/evaluator/calibration.json"))["keys-and-resources"];
-const controlsByTask = { A06: atomMutations, C05: [], P05: [...mutations, emptyControlChecks] };
+const { mutations, emptyControlChecks } = (await readJson("pilot/evaluator/calibration.json"))["keys-and-resources"];
+const controlsByTask = { P05: [...mutations, emptyControlChecks] };
 if (args.some(arg => !/^--(calibrate$|(task|fault|submission|replay|profile)=.+)/.test(arg)) ||
     (selected && !tasks.includes(selected)) || (profile && (selectedFault || calibrate)) ||
     Boolean(submission) !== Boolean(replayPath) ||
     (submission && (!selected || selectedFault || calibrate)) ||
     (selectedFault && (calibrate || !controlsByTask[selected]?.some(fault => fault.id === selectedFault)))) {
-  throw new Error("Use --task=A06|C05|P05, --calibrate, --task=<id> --fault=<registered fault>, or --task=<id> --submission=<directory> --replay=<file>. Optional --profile=A|B|C.");
+  throw new Error("Use --task=P05, --calibrate, --task=P05 --fault=<registered fault>, or --task=P05 --submission=<directory> --replay=<file>. Optional --profile=A|B|C.");
 }
 
 const gate = { axis: 0, plane: 1, direction: 1, before: [0.3, 0], after: [1.65, 0] };

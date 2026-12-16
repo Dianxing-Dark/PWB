@@ -16,7 +16,7 @@ import { createP04Model } from '../p04-model.mjs';
 
 const MODEL = 'qwen4-max';
 const BUDGET = 6, MOTION_MIN = 4, MAX_TICK_STEP = 6;
-const groups = ['plates', 'routes', 'recovery-workshop', 'spatial-rescue'];
+const groups = ['plates', 'routes', 'spatial-rescue'];
 const kinds = new Set(['entry', 'scene', 'motion', 'contrast']);
 const object = x => x !== null && typeof x === 'object' && !Array.isArray(x);
 const text = x => typeof x === 'string' && !!x.trim();
@@ -31,11 +31,12 @@ export const motionProtocol='dense-4x1-6ticks-v1';
 
 let cards;
 async function taskCard(id) {
+  if (!Object.hasOwn(core.anchors, id)) throw new Error('Expected one of P01, P02, P05 or P06 (P04 is frozen separately).');
   cards ??= Promise.all(groups.map(async group => JSON.parse(await readFile(
     new URL(`../../pilot/experience/${group}.json`, import.meta.url), 'utf8')).tasks))
     .then(packs => new Map(packs.flat().map(c => [c.id,c])));
   const card = (await cards).get(id);
-  if (!card) throw new Error('Expected one of the 24 adapted pilot task IDs (P04 is frozen separately).');
+  if (!card) throw new Error('Missing full-game evidence card for ' + id);
   return card;
 }
 

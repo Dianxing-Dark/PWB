@@ -1,5 +1,7 @@
 # Pilot evaluation validation
 
+This report uses the [frozen v0.1 Pilot](https://github.com/Dianxing-Dark/PWB/tree/2fc1589dd5b76b826c5093b8223ac28d7924951c), before the A/C tasks were retired. Its task and layout totals do not describe the current suite.
+
 The 25 Pilot tasks ran across 32 reference layouts. All 270 scheduled checks and 27 required journeys passed. The 15 newly supported external submission entries were also exercised using standalone packages of the reference implementations. These produced 91 passes and 16 visual items awaiting manual review. [Per-task results](results.json)
 
 ## Paired evaluation

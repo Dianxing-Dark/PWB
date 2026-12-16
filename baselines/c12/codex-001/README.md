@@ -1,5 +1,7 @@
 # C12 Codex CLI baseline
 
+Historical result. Use the [frozen v0.1 checkout](https://github.com/Dianxing-Dark/PWB/tree/2fc1589dd5b76b826c5093b8223ac28d7924951c/baselines/c12/codex-001) for the retired C12 game and replay tools.
+
 One fresh Codex CLI session generated Relay / 12 from the public contract and shared runtime interface. It completed in 409.01 seconds on a 600-second budget. The account default model was used and the resolved identifier was unavailable.
 
 | Measure | Result |
