@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Copper Market · 铜市日历</title>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<div id='app' class='booting' data-sector='1' data-status='active' data-turn='0'>
+  <header class='topbar'>
+    <div class='brand'>
+      <span class='mark'>Cu</span>
+      <div class='titles'>
+        <h1>Copper Market</h1>
+        <p class='zh'>铜市日历 · flip the quotes, fill the forward orders</p>
+      </div>
+    </div>
+    <div class='sectorbox'>
+      <div class='kicker'>Sector <span id='sectorNum'>1</span> / 3</div>
+      <div class='sectorname' id='sectorName'>Loading market…</div>
+      <div class='dots' id='sectorDots'></div>
+    </div>
+    <div class='daybox'>
+      <div class='kicker'>Trading day</div>
+      <div class='dayvalue'><span id='dayNow'>–</span><span class='slash'>/</span><span id='dayTotal'>–</span></div>
+      <div class='quotechip'>Today's quote <b id='quoteNow'>–</b></div>
+    </div>
+  </header>
+  <main class='board'>
+    <section class='panel calpanel'>
+      <div class='panelhead'><h2>Quote calendar</h2><span class='hint'>★ marks a contract window</span></div>
+      <div class='calendar' id='calendar'></div>
+      <div class='legend'>
+        <span><i class='sw today'></i>today</span>
+        <span><i class='sw star'></i>window</span>
+        <span><i class='sw past'></i>settled</span>
+      </div>
+      <p class='ruletext'>Buy or sell one copper at today's quote. On ★ days you may fill an order: pay 2 copper for +10 cash and +1 contract. Every action costs one day.</p>
+    </section>
+    <aside class='panel sidepanel'>
+      <div class='panelhead'><h2>Ledger &amp; targets</h2><span class='hint'>minima</span></div>
+      <div class='stats' id='stats'></div>
+      <div class='panelhead sub'><h2>Actions</h2><span class='hint'>keys 1–4</span></div>
+      <div class='actions' id='actions'></div>
+      <div class='controls'>
+        <button type='button' id='btnRetry' class='ctl'>R · Retry sector</button>
+        <button type='button' id='btnNext' class='ctl primary' disabled>Enter · Next</button>
+      </div>
+      <div class='keyline'>1 Buy · 2 Sell · 3 Fill order · 4 Pass · R retry · Enter advance<br>Reach both targets by the last day; every action spends one day.</div>
+    </aside>
+  </main>
+  <div id='feedback' role='status' aria-live='polite'>Loading the quote calendar… controls unlock when the market opens.</div>
+  <script type='application/json' id='pwb-observation'></script>
+</div>
+<script src='game.js'></script>
+</body>
+</html>

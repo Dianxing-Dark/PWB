@@ -1,0 +1,46 @@
+{
+  "id": "G04",
+  "family": "freight",
+  "mode": "fragile",
+  "title": "Paper Moon Cargo",
+  "zh": "纸月货舱",
+  "pitch": "The temporary deck collapses behind you. Plan your own way out as well as the cargo route.",
+  "rule": "Cracked flooring collapses permanently when you step off it. It cannot be entered again. Match every crate and exit.",
+  "stages": [
+    {
+      "name": "Single span",
+      "map": [
+        "#########",
+        "#...#..x#",
+        "#.@af.A.#",
+        "#...#...#",
+        "#...#...#",
+        "#########"
+      ]
+    },
+    {
+      "name": "Parallel spans",
+      "map": [
+        "##########",
+        "#.......x#",
+        "#.@af..A.#",
+        "#...#....#",
+        "#.b.f..B.#",
+        "#...#....#",
+        "##########"
+      ]
+    },
+    {
+      "name": "Folded deck",
+      "map": [
+        "###########",
+        "#.........#",
+        "#.@af..f.A#",
+        "#...#..#..#",
+        "#.b.f..f.B#",
+        "#...#..#.x#",
+        "###########"
+      ]
+    }
+  ]
+}

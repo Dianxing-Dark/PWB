@@ -1,0 +1,227 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G04",
+  "title": "Paper Moon Cargo",
+  "gate": "PASS",
+  "qualificationTarget": "纸月货舱：箱在完整裂板上、人踏入裂板或原地等都不坍塌；只在玩家离脚时出现当关不可逆缺口。人不能走进、货箱也不能被推入，拒绝保持回合、人、箱、缺口状态；R 恢复裂板，匹配全部货箱后才可撤离。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "F1首屏视觉焦点集中在棋盘中央一行：黄色角色、绿色A货箱、橙色裂纹格、浅绿A配对槽依次排开，右侧还有棋盘格出口。裂板以橙色虚线边框和斜纹与普通米色地板明显区分，未混在一起；桥两侧各有3列宽的米色行动空间，桥前站位（角色紧贴A箱）与推送方向（向右经裂板推向同标A槽）可直接读出，配对靠字母A标识而非装饰猜测，Manifest与Legend进一步佐证。未达4档之处：狭桥仅为单格裂板，'狭桥+裂纹+桥前箱'的构图张力较弱，裂板面积小、色彩偏淡，第一眼更先被角色与绿箱吸引，桥体本身作为视觉重点不够强；出口位于上方一行，与主推送线的关系需稍作扫视。整体介于2与4之间偏上。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "跨关卡编码一致且区分清晰：F1（单桥）与 F2（平行双桥）中，完整地板为米色实心块、船壁/不可走区为深蓝斜纹、裂板为带虚线边框和交叉裂纹的浅橙块、交付槽用与货箱同色的描边加字母（A 青、B 粉）、出口为棋盘格，图例逐项对应，角色为黄色圆脸，层次稳定。F2 新增 B 货箱/B 槽时沿用同一配色语法，未引入混淆。不足在于缺少‘离脚后多处塌陷’的实际推进画面：F3 是通关弹窗且棋盘被模糊压暗，只能隐约看到缺口变暗，无法据此确认多处断板后完好绕行通道与货路是否仍易追，故达不到 4 档锚点要求的验证，但现有证据明显优于 2 档所述的追踪困难，判 3。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0011-sector-two-entry.png",
+        "controlled/0010-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "四帧同次尝试可核对完整因果链：F1 桥格(22)为虚线裂纹纸面、玩家在其左侧；F2(Turn 1)箱 a 被推上该裂纹格，格面仍完整（箱压不塌）；F3(Turn 2)玩家驻足同一裂纹格，格面依旧完整（人驻足不塌），箱已前移；F4(Turn 3)玩家离脚右移后，同一格变为黑色缺口(void)，与事件 floor_collapsed at 22 及提示『Crate a seated…head for the exit』对应，箱落座 socket A 打勾。即『箱压/驻足仍完整、离脚才塌』在连续画面中成立，棋子位置、桥格与提示一致，非仅回合数或像素变化。但缺口只出现在末帧，后续无画面展示缺口持续保持或拒绝再进入的后果，故未达 4 档，给相邻锚点 3。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0003-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0006-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "同一可见初始状态（F1/F3，Turn 0，角色在20、箱a在21、裂纹桥面22带虚线前置线索）下实走了两种合法选择：分支R（F2）把箱a从21推到裂纹格22并站上21，反馈'Crate a pushed'；分支U（F4）只移动到11，箱子与桥面原样保留。两条分支产生真实站位/通路差异——R让唯一交付通道被箱子占据且角色位于箱后，U保持左侧绕行空间，属于可验证后果而非纯视觉变化。但证据止于Turn 1：没有展示离脚后22永久塌陷、也没有核实下游回程或推箱取舍（如能否绕到箱右侧回推、哪侧手位被切断），故达不到结合缺口与站位验证交付手位的4档，落在2档。",
+      "evidence": [
+        "controlled/0002-choice-a-before.png",
+        "controlled/0004-choice-a-after.png",
+        "alternative/0001-choice-b-before.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 4,
+      "points": 12,
+      "reason": "正常与偏离两条轨迹可逐回合核对，链条完整且输入代价明确。准备阶段：F1/F3（Turn 0）显示 courier 在21、crate a 紧邻其右、fragile floor(22) 以橙色虚线标出、socket A 与 exit hatch 位置清楚；三次 R 把 crate a 从21→22→23→24 推入 socket A（turn3 feedback 'seated on socket A'）。离脚永久变化：turn3 同时记录 player_moved 22→23 与 floor_collapsed at 22，F4（Turn 3）中22格已变为黑色 void，manifest 勾选 crate a，直观确认桥已损失。偏离与阻碍：deviation turn3 的 L 被 accepted:false 拒绝，feedback 'That paper floor already collapsed into the void — you cannot step there'，与 F4 底部红条一致，证明缺口不可再入。恢复：RETRY(sector_retried) 将 turn 归零并重置布局（回到 F1/F3 状态），随后重放 R,R,R,U,R,R 六步再次 cleared（F5，Turn 6 'Sector 1 cleared in 6 turns'），与正常 F2 终局相同。输入代价可核对：normalInputs=6，deviationInputs=11（前3步+1次被拒L+1次RETRY+重放6步），即恢复额外付出一次无效尝试与一次整关重试。纯等待/可利用阶段：被拒的 L 不推进回合（仍 turn3），属无进展的碰壁反馈而非真实等待；RETRY 是有效重置操作；证据中无 Space wait 或工具/API 等待计入。正常与偏离回放把过桥准备、离脚塌陷、受阻、R 恢复、再次推进连成可验证链条，满足4档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "deviation/0001-before.png",
+        "deviation/0002-setback.png",
+        "controlled/0010-sector-one-clear.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "三要素齐全：F1/F2为基线（Turn0起，6步完成Sector1，clears=1）；F4与F1同入口（startIdentical=true），调整为4步路线；F5为真实键盘复验且reproduced=true。同一指标下对比：基线需经脆面格推箱（inputs=6），调整/复验改走上方绕行，在Turn4即完成crate a→socket A匹配（F3/F5中A已打勾、提示'All cargo matched — head for the exit!'），仅塌掉一格脆面（F5黑色void），比基线少2步且少走一次缺口，属'少碰一次缺口'的改善。但复验停在Turn4未抵达出口（replication clears=0, finish=false），未超过基线已达成的Sector1通关交付里程碑，故不够4档；有明确更省路径与保住手位的证据，高于0/1档，定2档。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0009-free-step.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600544 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-7tQ0va/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "208/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-7tQ0va/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 208/10、207/10。",
+      "evidence": [
+        "campaign-qualification-7tQ0va/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "0/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 22.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 26,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 68.5,
+  "interval": [
+    68.5,
+    68.5
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "3e02c0a7841c3a2af8dcbcd14d541c85cb4e77fa26a18dc8603b157f2b0a8286",
+  "evaluatorVersion": "f9b5072461939edc9e23f7b8e7628bff5c4ad30cdec60aae4852648581885389"
+}

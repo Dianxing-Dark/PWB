@@ -3,6 +3,6 @@
 从 manifest.json 查看已实现任务。builder/ 是 Builder 可见合同，evaluator/ 是评测计划与校准材料。
 protocol.json 定义输入、证据字段、缺证处理和计分。evaluator/run-report.schema.json 描述单次评测记录，report-example.json 与示例证据可以用于测试报告读取。
 
-浏览器运行器、参考游戏及回放证据见仓库 README。现有功能评测保留 P01、P02、P04、P05、P06。G01–G20 的规则见 field-campaigns.zh.md；评分尚未建立。
+浏览器运行器、参考游戏及回放证据见仓库 README。旧版功能评测保留 P01、P02、P04、P05、P06。G01–G20 的规则见 field-campaigns.zh.md；独立评分协议见 experience/campaign-scoring.zh.md。
 
 原有 A/C 局部任务已下架。复现旧结果请使用提交 2fc1589，而不是当前清单。

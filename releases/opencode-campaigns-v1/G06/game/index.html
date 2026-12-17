@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Survey</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="topbar">
+    <div class="brand"><span class="flame"></span><h1>Ember Survey <small>余烬测绘</small></h1></div>
+    <div class="sector-info"><span id="sector-label">Sector 1 / 3 · Borrowed light</span></div>
+  </header>
+  <main class="layout">
+    <section class="board-wrap">
+      <div id="board" aria-label="survey grid"></div>
+      <div id="overlay" hidden><div id="overlay-card"><h2 id="overlay-title"></h2><p id="overlay-text"></p><button id="overlay-btn" type="button"></button></div></div>
+    </section>
+    <aside class="panel">
+      <div class="lamp-block">
+        <div class="lamp-head"><span>Lamp charge</span><span id="charge-num">10 / 10</span></div>
+        <div id="charge-bar"><div id="charge-fill"></div></div>
+        <div id="charge-state">Lamp steady</div>
+        <div class="stat-row"><span>Turn <b id="turn-num">0</b></span><span>Markers <b id="marker-num">0 / 1</b></span></div>
+      </div>
+      <div id="feedback" role="status">The lamp is lit. Survey every ◇ marker, then reach the exit before the light dies.</div>
+      <div class="goal">
+        <h3>Goal</h3>
+        <p>Collect all <span class="lg lg-marker">◇</span> markers and stand on the <span class="lg lg-exit">exit</span> while charge remains. Each accepted move or wait burns 1 charge; a fresh <span class="lg lg-plus">+</span> station refills the lamp once, then shows as <span class="lg lg-spent">×</span> (used, no refill). At 0 light you go dark — even on the exit.</p>
+      </div>
+      <div class="controls">
+        <h3>Controls</h3>
+        <ul>
+          <li><kbd>↑↓←→</kbd> / <kbd>WASD</kbd> move</li>
+          <li><kbd>Space</kbd> wait in place (burns 1)</li>
+          <li><kbd>R</kbd> retry sector</li>
+          <li><kbd>Enter</kbd> next sector / rematch</li>
+        </ul>
+        <div class="pad">
+          <button type="button" data-dir="up">▲</button>
+          <div class="pad-mid"><button type="button" data-dir="left">◀</button><button type="button" data-act="wait">●</button><button type="button" data-dir="right">▶</button></div>
+          <button type="button" data-dir="down">▼</button>
+        </div>
+        <div class="btn-row"><button type="button" id="btn-retry">Retry (R)</button><button type="button" id="btn-advance" disabled>Advance (Enter)</button></div>
+      </div>
+    </aside>
+  </main>
+  <script type="application/json" id="pwb-observation">{}</script>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

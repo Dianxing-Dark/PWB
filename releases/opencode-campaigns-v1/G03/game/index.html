@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Railyard Pulse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="topbar">
+    <div class="brand">
+      <h1>Railyard Pulse</h1>
+      <p class="zh">脉冲编组场 · dispatch gate puzzle</p>
+    </div>
+    <div class="sectorbox">
+      <span id="sector-label">Sector 1 / 3 — First window</span>
+      <div id="sector-dots"><i></i><i></i><i></i></div>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="boardwrap">
+      <div id="board" aria-label="railyard board"></div>
+      <div id="overlay" hidden>
+        <div class="panel">
+          <h2 id="ov-title"></h2>
+          <p id="ov-text"></p>
+          <div class="btnrow">
+            <button id="ov-retry" type="button">Retry sector (R)</button>
+            <button id="ov-next" type="button">Next sector (Enter)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <aside class="side">
+      <div class="card gate-card">
+        <div id="gate-lamp" class="lamp open"><span id="gate-word">GATE OPEN</span></div>
+        <div class="turnline">Turn <b id="turn-num">0</b><span id="gate-next">closes next turn</span></div>
+      </div>
+      <div class="card">
+        <h3>Cargo manifest</h3>
+        <ul id="manifest"></ul>
+        <p id="goal-line" class="goal"></p>
+      </div>
+      <div class="card">
+        <h3>Controls</h3>
+        <ul class="keys">
+          <li><kbd>←↑↓→</kbd>/<kbd>WASD</kbd> move &amp; push</li>
+          <li><kbd>Space</kbd> wait one turn</li>
+          <li><kbd>R</kbd> retry sector</li>
+          <li><kbd>Enter</kbd> advance / rematch</li>
+        </ul>
+        <div class="pad">
+          <button data-dir="up" type="button">▲</button>
+          <div class="padmid">
+            <button data-dir="left" type="button">◀</button>
+            <button id="wait-btn" type="button">WAIT</button>
+            <button data-dir="right" type="button">▶</button>
+          </div>
+          <button data-dir="down" type="button">▼</button>
+        </div>
+      </div>
+      <div id="feedback" role="status">Shift the parcel onto socket A, then reach the exit.</div>
+    </aside>
+  </main>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

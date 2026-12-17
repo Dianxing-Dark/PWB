@@ -8,7 +8,7 @@
 
 **实测入口（2026-12-06）**：[四个完整通关任务：真实模型试玩、策略对照、续玩与稳定性](../../experiments/playthrough-experience-pilot-001/README.md)；[二十个单机制/组合任务：录像帧、回放、逐项取证与评审](../../experiments/local-experience-pilot-001/README.md)。下面的卡片仍为取证方案，不是实测结果的替代品。
 
-**现行协议只面向五款完整游戏。** [清单](../manifest.json)保留 P01、P02、P04、P05、P06；P04 使用[原版 v0.2](../evaluator/p04-experience-v0.2.json)。以下 JSON 包内的 A/C 卡片及[参考实现验证](../../experiments/guide-validation-002/README.md)是历史档案；下架任务的复现使用提交 `2fc1589`。新增 [G01–G20](../field-campaigns.zh.md) 暂不套用这些协议。
+**本页面向五款原完整游戏。** [清单](../manifest.json)保留 P01、P02、P04、P05、P06；P04 使用[原版 v0.2](../evaluator/p04-experience-v0.2.json)。以下 JSON 包内的 A/C 卡片及[参考实现验证](../../experiments/guide-validation-002/README.md)是历史档案；下架任务的复现使用提交 `2fc1589`。新增 [G01–G20 的评分协议](campaign-scoring.zh.md)沿用相同维度与权重，改用回合制证据。
 
 | 协议包 | 覆盖任务 | 需要区分的现象 |
 |---|---|---|

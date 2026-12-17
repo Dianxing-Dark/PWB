@@ -1,0 +1,44 @@
+{
+  "id": "G18",
+  "family": "pursuit",
+  "mode": "chase",
+  "title": "Maze of Echoes",
+  "zh": "回声追迹",
+  "pitch": "Collect the markers while a persistent echo follows. Refuge tiles give you breathing room.",
+  "rule": "The echo pursues every other accepted turn and cannot enter refuge +. Grab every ◇ and reach the exit; contact ends the attempt.",
+  "stages": [
+    {
+      "name": "First echo",
+      "map": [
+        "###########",
+        "#@....+..x#",
+        "#.##.##...#",
+        "#s...#...e#",
+        "#.+....s..#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Twin refuges",
+      "map": [
+        "###########",
+        "#@..s#...x#",
+        "#.#.+#.#..#",
+        "#.#...e#..#",
+        "#...#..+s.#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Chamber of echoes",
+      "map": [
+        "#############",
+        "#@...#s....x#",
+        "#..+.#.##.#.#",
+        "#.#....e..+.#",
+        "#.s..#....s.#",
+        "#############"
+      ]
+    }
+  ]
+}

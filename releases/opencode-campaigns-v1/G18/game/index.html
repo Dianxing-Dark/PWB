@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maze of Echoes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="top">
+    <div class="brand"><span class="sigil">◈</span><h1>Maze of Echoes</h1></div>
+    <div class="sectorbox"><span id="sector-label">Sector 1 / 3 — First echo</span><span id="status-pill">ACTIVE</span></div>
+  </header>
+  <section class="hud">
+    <div class="stat"><label>Turn</label><strong id="turn-val">0</strong></div>
+    <div class="stat"><label>Markers ◇</label><strong id="markers-val">0 / 2</strong></div>
+    <div class="stat"><label>Echo</label><strong id="echo-val">moves on even turns</strong></div>
+    <div class="stat"><label>Refuge +</label><strong id="refuge-val">safe ground</strong></div>
+  </section>
+  <div class="stage-wrap">
+    <div id="board" aria-label="maze board"></div>
+    <aside class="side">
+      <p id="goal">Collect every ◇ marker, then reach the exit ✕. The echo hunts you every other turn — it cannot enter refuge +.</p>
+      <div id="feedback" role="status">Ready. Use arrows or WASD to move; Space waits a turn.</div>
+      <div class="controls">
+        <button id="btn-up" class="ctl" title="Move up">▲</button>
+        <div class="row">
+          <button id="btn-left" class="ctl" title="Move left">◀</button>
+          <button id="btn-wait" class="ctl wide" title="Wait (Space)">WAIT</button>
+          <button id="btn-right" class="ctl" title="Move right">▶</button>
+        </div>
+        <button id="btn-down" class="ctl" title="Move down">▼</button>
+      </div>
+      <div class="meta">
+        <button id="btn-retry" class="ghost">Retry sector (R)</button>
+        <button id="btn-next" class="ghost hidden">Next sector (Enter)</button>
+      </div>
+      <ul class="legend">
+        <li><span class="chip you">@</span> you</li>
+        <li><span class="chip echo">e</span> echo</li>
+        <li><span class="chip mark">◇</span> marker</li>
+        <li><span class="chip refuge">+</span> refuge</li>
+        <li><span class="chip exit">✕</span> exit</li>
+      </ul>
+      <p class="keys">Arrows / WASD move · Space waits · R retries · Enter advances after a clear</p>
+    </aside>
+  </div>
+</main>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

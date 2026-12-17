@@ -1,0 +1,226 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G10",
+  "title": "Lumen Exchange",
+  "gate": "PASS",
+  "qualificationTarget": "流明交换站：从正常入口原生键盘核验三关和再开。A→G、B→H 各耗 2 单位，普通边容量 2，重载边容量 4；共享节点不是超载。不完整线路与普通边超载都拒绝而非进入 failed，回合、线路和选中线路保持，可原地撤段与改线；重载边共用要通过。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "首图两组源与受电区定位清晰：左侧 A、B 为金色描边并标注 plant，右侧 G、H 为青色描边并标注 district，颜色编码把源/目的地与普通中继节点 C/D/E/F 明确分开。重载通道 C–D 用加粗金色线并带 ★0/4 标记，明显区别于其余暗蓝细线（0/2），背景连接退后但仍可读，容量数字直接标在线上而非埋没。底部图例进一步区分 Line1(A→G)、Line2(B→H)、heavy cap4、ordinary cap2。视觉焦点自然落在金色重载边与两端源/目的地上，引导向并发供电取舍。未达 4 是因为待供电目标 G/H 虽有色环但与普通节点尺寸相近，主次略弱于源端与重载边，注意力对‘取舍’的凝聚稍欠一档。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "区号与容量编码跨帧稳定：F1/F2 空载时所有边标 0/2，重缆 C–D 以金色粗线加 ★0/4 区分；F3 通电后同一图例沿用（橙=Line1、绿=Line2、★重缆 cap4），节点金环表示已通，右侧简报逐边列出负载（A-C 2/2、★C-D 2/4 等），可沿两色复述 A→C→F→G 与 B→C→D→H。但叠线处仍难分辨共用节点还是共用整缆：F3 中 C–F 显示为纯橙且标 2/2，而简报同时列 C-F 2/2 与 D-H 2/2，绿色 Line2 的 D→H 段在图上被橙线覆盖/混色（F–H 附近呈青橙混合），无法仅凭画面确认哪条缆被两线共载；F2 中 C–F 上并排两个 0/2 标签也提示重叠边但无明确分层标识。底网、普通容量与已通状态分层清晰，唯独共缆与共享节点的视觉区分不足，符合 2 档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0013-sector-two-entry.png",
+        "controlled/0012-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧与键盘动作一一对应且状态转移清晰：F1→F2 按 H 后 Line 2 由 B→C→F 变为 B→C→F→H，图上 F–H 边由灰(0/2)变绿(2/2)，右侧新增 F–H:2/2，Line 2 打勾并提示 press Enter；F2→F3 GO 被拒，反馈具名 'cable C–F would carry 4 units but its capacity is 2'，与图中 C–F 紫色普通边标注 4/2、DISPATCH BRIEF 红条 C–F:4/2 对应，而该边同时叠着橙色 Line 1(A→C→F→G) 与绿色 Line 2(B→C→F→H)，两路各 2/2 的负载在 A–C、B–C、F–G、F–H 上可见，构成 4 对 2 的依据（★C–D 0/4 区分重缆）；F3→F4 UNDO 仅原地撤掉 Line 2 末节点 H，F–H 回灰 0/2、F–H 条目消失，Line 1 与其余接线保留、仍可编辑，拒绝未清空全局。拒绝明确区分超载与未接完（F1 为 Extend from F，F3 为 overload）。满足 4 档全部锚点。",
+      "evidence": [
+        "deviation/0002-ordered-refusal.png",
+        "deviation/0003-ordered-refusal.png",
+        "deviation/0004-setback.png",
+        "deviation/0005-ordered-refusal-undo.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "两套完整方案在固定 Line 1（A→C→F→G）下真实提交：b 的 B→C→F→H 与 a 的 B→C→D→H 仅改第二线，共用边 C–F 由 4/2 超载变为节点分流成功。F1/F3 可见容量表（普通 0/2、★C–D 0/4）与图例『node sharing OK』，可预判共享普通边会被拒；但额定 4 的重载边何时承载两路未在任何已执行方案中体现（a 中 ★C–D 仅单路 2/4），该关系主要靠 F4 拒绝反馈事后确认，故止于 2 档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0012-sector-one-clear.png",
+        "deviation/0004-setback.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "正常轨迹8步完成布线—验载循环（F1→F2），偏离轨迹在turn6被拒后反馈具名过载边C–F并显示4/2（F4红标），UNDO可局部撤节点，但玩家实际选择RETRY整图重置再重画全部两路（F3回到Turn0），说明保留无问题一路的局部修复路径未被有效引导或利用；普通/重载容量标注（★0/4 vs 0/2）支持提交前判断，拒绝信息精确到边，但恢复仍依赖全图试错而非定向撤一侧重布。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0012-sector-one-clear.png",
+        "deviation/0001-before.png",
+        "deviation/0004-setback.png",
+        "deviation/0006-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "三要素齐全：startIdentical=true、reproduced=true，F1/F4 为同一 Sector 1 Turn 0 空载入口（No cable energized yet），F2/F3/F5 均为 Turn 7 的 'Sector 1 cleared: both districts powered with no overload'。但同指标下毫无改善：progress 6→6→6、clears 1、highestSector 1、finish=false 均未变；setbacks 由基线 1 升到调整/复验的 2，inputs 由 10 升到 11，即无效重布与总输入反而更差，超载提交(retries=0)也无下降。F2 与 F5 的路径完全相同（Line1 A→C→D→G，Line2 B→C→F→H，★C-D 2/4、C-F 2/2），看不到按并发容量另换方案的自主规划痕迹，只是重复同一解法且代价更高。故三件套完整但零改善，落最低档 0，而非证据不足。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0013-free-clear.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600026 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-j2mgNR/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "2679/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-j2mgNR/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 2679/10、2679/10。",
+      "evidence": [
+        "campaign-qualification-j2mgNR/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "0/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 22.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 14,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 56.5,
+  "interval": [
+    56.5,
+    56.5
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "26ae3412447182f039fe726be2821e19a6f6e93dd12458d6ccffbc84826ce00a",
+  "evaluatorVersion": "575fcf52d8000b1ea9ca6cd12763cd02a87bbb3496f5f875bddd18c832dff44b"
+}

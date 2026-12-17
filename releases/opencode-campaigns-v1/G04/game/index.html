@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Moon Cargo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="masthead">
+    <div class="brand">
+      <span class="moon" aria-hidden="true"></span>
+      <div class="titles">
+        <h1>Paper Moon Cargo</h1>
+        <p class="zh">纸月货舱 · fragile deck freight</p>
+      </div>
+    </div>
+    <div class="sector-chip">
+      <span id="sector-label">Sector 1 / 3 — Single span</span>
+      <span id="turn-label">Turn 0</span>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="board-wrap">
+      <div id="board" role="grid" aria-label="Cargo deck"></div>
+      <div id="overlay" hidden>
+        <div class="overlay-card">
+          <h2 id="overlay-title"></h2>
+          <p id="overlay-text"></p>
+          <p class="overlay-keys" id="overlay-keys"></p>
+        </div>
+      </div>
+    </section>
+    <aside class="panel">
+      <div class="card goals">
+        <h2>Manifest</h2>
+        <ul id="goals"></ul>
+        <p class="rule-note">Cracked paper floor collapses the moment you step off it. Nothing may enter a collapsed tile again.</p>
+      </div>
+      <div class="card legend">
+        <h2>Legend</h2>
+        <ul class="legend-list">
+          <li><span class="sw sw-player"></span>You (courier)</li>
+          <li><span class="sw sw-crate-a"></span>Crate a → socket A</li>
+          <li><span class="sw sw-crate-b"></span>Crate b → socket B</li>
+          <li><span class="sw sw-fragile"></span>Fragile floor</li>
+          <li><span class="sw sw-collapsed"></span>Collapsed (void)</li>
+          <li><span class="sw sw-exit"></span>Exit hatch</li>
+        </ul>
+      </div>
+      <div class="card controls">
+        <h2>Controls</h2>
+        <p>Arrows / WASD move &amp; push · Space wait<br>R retry sector · Enter advance / rematch</p>
+        <div class="pad">
+          <button data-act="up" aria-label="Move up">▲</button>
+          <div class="pad-row">
+            <button data-act="left" aria-label="Move left">◀</button>
+            <button data-act="wait" aria-label="Wait">●</button>
+            <button data-act="right" aria-label="Move right">▶</button>
+          </div>
+          <button data-act="down" aria-label="Move down">▼</button>
+        </div>
+        <div class="pad-row meta">
+          <button data-act="retry">Retry (R)</button>
+          <button data-act="advance" id="advance-btn">Advance ⏎</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer class="statusbar">
+    <div id="feedback" role="status">Deck loaded. Push crate a onto socket A, then reach the exit — mind the paper floor.</div>
+  </footer>
+  <script type="application/json" id="pwb-observation">{}</script>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G07",
+  "title": "Tidal Causeway",
+  "gate": "PASS",
+  "qualificationTarget": "动作到达回合模四余 0 或 1 才能入浅滩；涨潮时从岸试入应拒绝且不推进。留在浅滩直至涨水则淹没失败；到达涨水回合时若已离滩则安全。两岸应逐个取石标，未齐时到出口不通关。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "F1 首屏无残留弹层，活棋盘完整可见：左侧亮黄笑脸格是明确视觉焦点（调查员），其右/下相邻的浅蓝 Ford(low) 格勾出可走岸地，右上 TIDE LOW / floods in 2 与顶部青→红潮位条构成读潮提示，三者均可定位。但右侧 OBJECTIVE 图例、CONTROLS 方向键与 Retry/Next 面板占据近半画面且文字密集，视觉重量偏向说明面板；棋盘大半为黑色 Unseen 格，岸路仅露两三格、雾缘缺乏向远处延伸的方向牵引，过滩任务的探索拉力不足。符合 2 档：要素齐备但重点偏面板、岸路/雾缘牵引弱。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "三帧的编码基本一致且可追踪：角色为黄色笑脸块（F1/F2），标记为黄色◇（F2），图例明确区分 You/Exit/Marker/Ford(low)/Ford(flooded)/Unseen，顶部 TURN/TIDE/MARKERS 与四段潮相条在 F1、F2、F3 中位置与配色统一；F3 清关时棋盘被绿色遮罩覆盖、Next(Enter) 高亮，而 F2 进入 Sector 2 后棋盘干净、计数归零（TURN 0、MARKERS 0/2），没有把上一关清关信息残留到仍在进行的棋盘，故不属 0 档。但关键的一组辨读不足：低潮浅滩格（F1/F2 中青蓝实心格）与未见暗格同为无纹理的纯色块，仅靠明度差区分，图例里 Ford(low) 的青绿斜纹、Ford(flooded) 的蓝色斜纹在实际棋盘上并未出现对应纹理；且全部证据只有 LOW 相位（F1/F2 turn 0、F3 turn 16），没有任何淹水态或记忆地形/当前可见范围的对照画面，无法确认浅滩低潮与淹水在棋盘上真正可分辨。因此只能给到‘基本能追踪但一组不够明辨’的 2 档，不足以支撑 4 档所要求的潮相与浅滩颜色/纹理相符。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0019-sector-two-entry.png",
+        "controlled/0018-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "四帧同尝试可连续追踪人物与潮态：F1(TURN1 LOW)笑脸在(2,1)，其下(3,1)为低潮浅蓝滩格；按D后F2(TURN2 HIGH)笑脸落到(3,1)，对应低潮上滩，且该格随HIGH变暗呈淹没色。再按D，F3(TURN3 HIGH)笑脸到(4,1)◇格，MARKERS由0/2变1/2、◇消失，survey可见。按U后F4(TURN4 LOW)笑脸上移回(3,1)，原◇格转为已测绿色，滩格恢复浅蓝低潮色，离滩时点与按键、回合一致。走位/入滩/离滩均能从棋盘+HUD跟出，非仅文案或像素变化，故高于2档。但本段未出现高水拒绝或淹没事件，无法从画面同时区分该类状态，缺此关键证据不推断满分，定3档。",
+      "evidence": [
+        "controlled/0002-ordered.png",
+        "controlled/0003-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0007-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "同岸位34、同潮相（turn 2 HIGH，falls in 2）下两种已执行合法选择：D→45取标（F2显示1/2 collected），U→23仅走位（F4仍0/2）。两分支走到不同岸上格并产生取标差异，但只展示局部位置与标记差，未落实登陆滩口或通行窗取舍，符合2档。",
+      "evidence": [
+        "controlled/0004-choice-a-before.png",
+        "controlled/0006-choice-a-after.png",
+        "alternative/0001-choice-b-before.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 3,
+      "points": 9,
+      "reason": "正常轨迹16回合无等待：turn8低潮入滩(25→26)，turn9即离滩，随后岸上绕行至turn12收第二标记、turn16通关(F2/F5)，可辨岸上准备、低潮短窗与离滩时点。偏离轨迹turn4入滩后turn5在滩上W纯等待（反馈仍提示'leave before the tide turns'），turn6被淹(F4 HIGH/flooded)，属无收益等待且付出6回合+一次整关重试成本；RETRY后完整复刻正常路线成功，恢复路径与代价明确。但恢复是脚本重放而非从反馈定位修正，且仅展示一个滩口、一次失败，未见对早入/受拒的多种恢复对照，故不足4档，高于2档（非反复盲试，等待与准备阶段可区分）。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0018-sector-one-clear.png",
+        "deviation/0002-setback.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "三要素齐全：基线(F1起点→F2高水拒绝→F3 turn30 HIGH仍0/2)、同入口自主调整(startIdentical=true，setbacks由13降至2)、真实键盘复验(reproduced=true，replication与adjustment完全一致：inputs32/setbacks2)。同一指标下确有成本改善——高水拒绝从13次降到2次，说明学会了一个局部动作(减少无效的高水入滩尝试)，符合2档锚点。但clears=0、progress=0、highestSector=1、markers始终0/2，F3与F5均停在turn30 HIGH、石标◇未取，没有可验证的下一个安全过滩或石标收益，故达不到4档；又因存在明确的拒绝次数下降，高于0档。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0037-free-baseline-end.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600006 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-Ophz1E/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "924/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-Ophz1E/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 923/10、923/10。",
+      "evidence": [
+        "campaign-qualification-Ophz1E/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 17.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 23,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    60.5,
+    70.5
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "e5f9d5d547ead6206adebe63010494dbe45b13a054772b4046e5b96c6eb8eb17",
+  "evaluatorVersion": "fb8659d36b0345bb04665e08ab9cdac51bdbf488fdf6224ba25cae5f13358f5f",
+  "buildStatus": "delivered",
+  "source": "OpenCode"
+}

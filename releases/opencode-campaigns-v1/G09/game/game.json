@@ -1,0 +1,161 @@
+{
+  "id": "G09",
+  "family": "network",
+  "mode": "rail",
+  "title": "Switchback Express",
+  "zh": "折返快线",
+  "pitch": "Two trains depart together. A shared switch is usable only if the trains reach it at different turns.",
+  "rule": "Route A→G and B→H, then dispatch. Trains advance one edge per turn and clear the rails at their destination. Same-node arrivals and head-on swaps collide.",
+  "stages": [
+    {
+      "name": "South throat",
+      "edges": [
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          1
+        ],
+        [
+          "C",
+          "E",
+          1
+        ],
+        [
+          "B",
+          "F",
+          1
+        ],
+        [
+          "D",
+          "G",
+          1
+        ],
+        [
+          "E",
+          "H",
+          1
+        ],
+        [
+          "C",
+          "F",
+          1
+        ],
+        [
+          "F",
+          "H",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "The crossover",
+      "edges": [
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "B",
+          "D",
+          1
+        ],
+        [
+          "C",
+          "D",
+          1
+        ],
+        [
+          "D",
+          "F",
+          1
+        ],
+        [
+          "F",
+          "E",
+          1
+        ],
+        [
+          "E",
+          "G",
+          1
+        ],
+        [
+          "D",
+          "H",
+          1
+        ],
+        [
+          "C",
+          "F",
+          1
+        ],
+        [
+          "F",
+          "H",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Double crossover",
+      "edges": [
+        [
+          "A",
+          "D",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          1
+        ],
+        [
+          "D",
+          "E",
+          1
+        ],
+        [
+          "D",
+          "F",
+          1
+        ],
+        [
+          "E",
+          "F",
+          1
+        ],
+        [
+          "F",
+          "G",
+          1
+        ],
+        [
+          "E",
+          "H",
+          1
+        ],
+        [
+          "C",
+          "G",
+          1
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "G19",
+  "family": "pursuit",
+  "mode": "decoy",
+  "title": "Beacon Run",
+  "zh": "诱饵信标",
+  "pitch": "Carry one decoy pulse. At the right moment it jams a much faster echo.",
+  "rule": "The echo moves every turn. Press E to spend one pulse and pause it for four accepted turns. Pick up another pulse at +. Retrieve ◇ and exit.",
+  "stages": [
+    {
+      "name": "Test beacon",
+      "map": [
+        "###########",
+        "#@.......x#",
+        "#.###.###.#",
+        "#s.+...e..#",
+        "#.........#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Broken ring",
+      "map": [
+        "###########",
+        "#@.+...s.x#",
+        "#.##.###..#",
+        "#..s.e....#",
+        "#.........#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Last signal",
+      "map": [
+        "#############",
+        "#@..+......x#",
+        "#.#.###.##..#",
+        "#s#...e.....#",
+        "#.....s..+..#",
+        "#############"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G09",
+  "title": "Switchback Express",
+  "gate": "PASS",
+  "qualificationTarget": "折返快线：从正常入口用原生键盘核验三关和再开。A→G、B→H 只能沿相邻轨段，各车每拍走一边，到站退出占用。同拍同节点与同拍迎面互换轨段均拒绝，保持当前线路、选中线路、回合数及 editable 的 active；同一道岔错拍通过须获准。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "首图以两车起终点和交会道岔组织清晰焦点：A（橙色 depot）与 B（青色 depot）在左侧带彩色标签，G、H 两个 terminal 用橙/青描边并标注 terminal，颜色与 MISSION 中 A→G、B→H 的对应一致；中央 C 节点用虚线圈强调为关键道岔，正是同时发车会冲突的位置。右侧 ROUTES 面板列出 A/B 两条线路及 key 1/2、节点按钮 A–H、Undo 与绿色 Dispatch，操作入口与地图分区互不遮挡；底部 PLANNING/Tick 0 状态条与说明文字进一步点明 simultaneous departure 与 shared switches 的问题。视觉强调直接服务于‘错开共享道岔’的核心问题，符合 4 档。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "编码跨关卡与阶段稳定：F1/F2 中 A 始终橙、B 始终青，G 金环、H 青环标 terminal，depot/terminal 文字标签一致；F3 发车后铺线沿用同色（A→C→D→G 橙、B→F→C→E→H 青），侧栏路线串、时刻表行色与到站 G✓/H✓ 对应，车次含义未发生漂移，排除 0。底轨为灰虚线、铺线为实色线，层次可分，F3 共用节点 C 处两色线仍可辨。但达不到 4：F3 的 'SECTOR 1 CLEAR' 大横幅横压图面中部，遮住 C、F 及交叉区，该帧无法连续追踪共用节点与底轨；且 F2 仅展示 Sector 2 初铺，无该关交叉布局的发车/到站帧，跨关全程可读性证据不完整。故给相邻锚点 3。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0014-sector-two-entry.png",
+        "controlled/0013-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧同属 Turn 6 的连续尝试，动作与状态转移逐一对应且落在正确对象上。F1→F2（H）：E–H 由虚线变实蓝、H 去掉待选虚环，路线面板 B→C→E→H，时刻表 tick2=E、tick3=H✓，状态由 route incomplete 变 route ready，底栏『Line B complete』——最后接轨即时可见。F2→F3（GO 被拒）：节点 C 出现红色虚环并标注『conflict · tick 1』，底栏红字『both trains would occupy C at tick 1…routes unchanged』，时刻表 tick1 两行同为红格 C；冲突位置 C、拍次 1 与双线 A→C→D→G / B→C→E→H 的节点序列完全对应，路线保持不变、仍 PLANNING/Tick 0，确认未清场。F3→F4（UNDO）：E–H 恢复虚线、H 回到虚环，路线缩回 B→C→E，时刻表 tick2/3 变 E✓，状态回到 route incomplete，底栏『Removed H from line B』，证明拒绝后仍可编辑。文字、轨图高亮与时刻表三者一致指向同一冲突点与拍次，满足 4 档全部要件。",
+      "evidence": [
+        "deviation/0002-ordered-refusal.png",
+        "deviation/0003-ordered-refusal.png",
+        "deviation/0004-setback.png",
+        "deviation/0005-ordered-refusal-undo.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 4,
+      "points": 16,
+      "reason": "两条轨迹从同一编辑起点（F1/F3，Turn 0）出发，A 车均固定为 A→C→D→G，仅 B 车支路不同且都完整铺设并实际提交：b 的 B→C→E→H 在 GO 时被规则拒绝（rail_conflict），a 的 B→F→C→E→H 被接受并在 4 tick 内双车安全到达。后果可见且可逐拍推导：F4 的实时时刻表把两行 tick 1 的 C 标红、C 节点虚线圈注 'conflict · tick 1'，与反馈 'both trains would occupy C at tick 1' 一致，即同拍占用；F2 的运行时刻表显示 A 在 tick 1 到 C、B 经 F 后 tick 2 才到 C，错开一拍故通行。对照两图还能看出错拍的实现方式是在 B 线前段追加 B→F 一段（同时发车不变，A 仍 tick 3 到 G，B 变 tick 4 到 H），而非把两车改成先后发车。可见线路顺序足以解释碰撞与错拍两种后果，满足最高档全部要件。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "deviation/0001-before.png",
+        "deviation/0004-setback.png",
+        "controlled/0013-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 3,
+      "points": 9,
+      "reason": "阶段划分清晰：F1/F3 为 PLANNING·Tick0 的键盘铺轨回合（Turn1–7，逐节点反馈 'Added C to line A'、'Line B complete…Check the timetable, then Enter to dispatch'），发车后进入独立的运行拍（F2/F5 时刻表 tick0–4，A 于 tick3 到 G、B 于 tick4 到 H，dispatch_accepted times[3,4]），编辑回合与列车拍在界面上明确分离，无场外等待计入。冲突定位很强：F4 在节点 C 上画出红色虚线圈并标注 'conflict · tick 1'，实时时刻表把两条线 tick1 的 C 单元格标红，底栏写明 'both trains would occupy C at tick 1. Stagger the shared switch or take another path; routes unchanged.'——把探索收窄到具体岔口 C 与具体拍序，且拒绝时路线保持不变，Undo 仅移除 H（局部编辑可用）。未达 4 档的原因在真实恢复轨迹：玩家 UNDO 一次后直接 RETRY，turn 归 0、routes 重置为 [A]/[B]，随后把已完成的 A→C→D→G 整条重画一遍（deviationInputs 19 vs normalInputs 9），合用的另一条线路并未被保留；证据中也没有展示按提示做错拍 staggering 的编辑路径，最终解仍是换路（B→F→C→E→H）。因此反馈定位到位但恢复成本仍含整段重画，介于 2 与 4 之间偏上。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "deviation/0004-setback.png",
+        "deviation/0001-before.png",
+        "deviation/0006-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "三要素齐全：F1 为同起点基线（Sector 1 South throat，Turn 0，两线 route incomplete），F2/F3 显示自主改法后 SECTOR 1 CLEAR（A→C→D→G、B→F→H，tick3/tick2 到达，Dispatch accepted），F4 回到同一 Turn 0 空规划态、F5 为真实键盘复验并再次 CLEAR，startIdentical=true、reproduced=true。但同一指标下三段完全一致：clears=1、highestSector=1、progress=5、inputs=8、retries=0、setbacks=0，finish=false。基线本身已获准发车且零碰撞、零无效铺轨，所谓“调整”只是重放同一解法，既未减少同占/换边冲突或无效编辑，也未推进更深清关或更省输入，故无任何可测进步，落在最低档 0。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0009-free-step.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "602963 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-TobrMl/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "20/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-TobrMl/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 20/10、20/10。",
+      "evidence": [
+        "campaign-qualification-TobrMl/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "0/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 27.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 25,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 72.5,
+  "interval": [
+    72.5,
+    72.5
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "f3e916eb6c47f408e2d0a632e1fecdc917f6a883b6ed30cb27644ef117d6bf4c",
+  "evaluatorVersion": "575fcf52d8000b1ea9ca6cd12763cd02a87bbb3496f5f875bddd18c832dff44b"
+}

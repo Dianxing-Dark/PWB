@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltglass Reservoir · 盐镜水库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="masthead">
+    <div class="brand">
+      <h1>Saltglass Reservoir <span class="zh">盐镜水库</span></h1>
+      <p class="tagline">Fresh and brackish flows need different filters and must never touch.</p>
+    </div>
+    <div class="statusbar">
+      <div class="chip"><span class="label">Sector</span><strong id="sector-label">1 / 3</strong></div>
+      <div class="chip"><span class="label">Basin</span><strong id="stage-name">Twin basins</strong></div>
+      <div class="chip"><span class="label">Turns</span><strong id="turn-label">0</strong></div>
+      <div class="chip state"><span class="label">State</span><strong id="state-label">Routing</strong></div>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="board-panel">
+      <svg id="board" viewBox="0 0 760 520" role="img" aria-label="Reservoir pipe network"></svg>
+      <div id="feedback" role="status" aria-live="polite">Route both flows to their outlets without sharing a node.</div>
+    </section>
+    <aside class="side-panel">
+      <div class="panel goals">
+        <h2>Flow orders</h2>
+        <div class="line-card fresh" id="card-0">
+          <button class="line-select" id="select-0" type="button">1 · Fresh line A → G</button>
+          <div class="filters" id="filters-0"></div>
+          <div class="route-readout" id="route-0"></div>
+        </div>
+        <div class="line-card brackish" id="card-1">
+          <button class="line-select" id="select-1" type="button">2 · Brackish line B → H</button>
+          <div class="filters" id="filters-1"></div>
+          <div class="route-readout" id="route-1"></div>
+        </div>
+        <p class="rule-note">Blue filters belong to the fresh line, pink to the brackish line. The two lines may not share any node.</p>
+      </div>
+      <div class="panel controls">
+        <h2>Valve controls</h2>
+        <div class="node-buttons" id="node-buttons"></div>
+        <div class="action-buttons">
+          <button id="btn-undo" type="button">Backspace · Undo</button>
+          <button id="btn-dispatch" type="button">Enter · Dispatch</button>
+          <button id="btn-retry" type="button">R · Retry sector</button>
+        </div>
+        <ul class="keys">
+          <li><b>1 / 2</b> select line · <b>A–H</b> add node</li>
+          <li><b>Backspace</b> undo · <b>Enter</b> dispatch / advance</li>
+          <li><b>R</b> retry current sector</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+  <div id="overlay" hidden>
+    <div class="overlay-card">
+      <h2 id="overlay-title"></h2>
+      <p id="overlay-text"></p>
+      <button id="overlay-btn" type="button"></button>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="pwb-observation">{"routes":[["A"],["B"]],"selected":0}</script>
+<script src="game.js"></script>
+</body>
+</html>

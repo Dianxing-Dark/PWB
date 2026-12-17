@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Exchange</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header id="topbar">
+    <div class="brand"><span class="lamp"></span><h1>Lumen Exchange</h1><span class="zh">流明交换站</span></div>
+    <div id="sector-badge">Sector 1 / 3 · Old district</div>
+    <div id="turn-badge">Turn 0</div>
+  </header>
+  <main id="layout">
+    <section id="board-panel">
+      <svg id="board" viewBox="0 0 760 520" role="img" aria-label="Power network map"></svg>
+      <div id="legend">
+        <span class="lg lg-line1">Line 1 (A→G)</span>
+        <span class="lg lg-line2">Line 2 (B→H)</span>
+        <span class="lg lg-heavy">★ heavy cable · cap 4</span>
+        <span class="lg lg-cable">ordinary cable · cap 2</span>
+        <span class="lg lg-node">node sharing OK</span>
+      </div>
+    </section>
+    <aside id="side">
+      <div id="goal-card">
+        <h2>Dispatch brief</h2>
+        <p id="rule-text">Wire A→G and B→H. Each line draws 2 units. Ordinary cable carries 2; starred heavy cable carries 4. Dispatch checks concurrent load.</p>
+        <ul id="load-list"></ul>
+      </div>
+      <div id="route-card">
+        <div class="route-row" id="route-row-0"><button class="sel-btn" data-line="0">1</button><span class="route-name">Line 1</span><span class="route-path" id="path-0">A</span></div>
+        <div class="route-row" id="route-row-1"><button class="sel-btn" data-line="1">2</button><span class="route-name">Line 2</span><span class="route-path" id="path-1">B</span></div>
+        <div id="node-buttons"></div>
+        <div id="action-buttons">
+          <button id="btn-undo">Undo ⌫</button>
+          <button id="btn-dispatch">Dispatch ⏎</button>
+          <button id="btn-retry">Retry R</button>
+          <button id="btn-next" hidden>Next ⏎</button>
+        </div>
+      </div>
+      <div id="controls-card">
+        <h2>Controls</h2>
+        <p><b>1 / 2</b> select line · <b>A–H</b> add node · <b>Backspace</b> undo · <b>Enter</b> dispatch / advance · <b>R</b> retry sector</p>
+      </div>
+    </aside>
+  </main>
+  <footer id="feedback-wrap"><div id="feedback" role="status">Route both districts, then dispatch. Watch shared cables.</div></footer>
+</div>
+<script type="application/json" id="pwb-observation">{"routes":[["A"],["B"]],"selected":0}</script>
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Foundry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="masthead">
+    <div class="brand">
+      <span class="lantern-mark" aria-hidden="true"></span>
+      <div>
+        <h1>Lantern Foundry</h1>
+        <p class="tagline">Two lantern types, two docks. Cross the workshop without blocking your own access.</p>
+      </div>
+    </div>
+    <div class="sector-box">
+      <span class="sector-label">Sector <b id="sector-num">1</b> / 3</span>
+      <span id="sector-name" class="sector-name">The foundry floor</span>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="board-wrap">
+      <div id="board" role="img" aria-label="Foundry floor grid"></div>
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h2 id="overlay-title"></h2>
+          <p id="overlay-text"></p>
+          <button id="overlay-btn" type="button"></button>
+        </div>
+      </div>
+    </section>
+    <aside class="panel">
+      <div class="stat-row">
+        <div class="stat"><span class="stat-label">Turns</span><span id="turn-count" class="stat-value">0</span></div>
+        <div class="stat"><span class="stat-label">Docked</span><span id="docked-count" class="stat-value">0 / 2</span></div>
+      </div>
+      <div id="goal-list" class="goal-list"></div>
+      <div id="feedback" class="feedback">Push each lettered crate onto its matching socket, then walk to the exit.</div>
+      <div class="controls">
+        <h3>Controls</h3>
+        <ul>
+          <li><kbd>&larr;&uarr;&darr;&rarr;</kbd> / <kbd>WASD</kbd> move &amp; push</li>
+          <li><kbd>Space</kbd> wait a turn</li>
+          <li><kbd>R</kbd> retry this sector</li>
+          <li><kbd>Enter</kbd> next sector / play again</li>
+        </ul>
+        <div class="pad">
+          <button type="button" data-dir="up" aria-label="Move up">&uarr;</button>
+          <div class="pad-mid">
+            <button type="button" data-dir="left" aria-label="Move left">&larr;</button>
+            <button type="button" data-dir="wait" aria-label="Wait">&#9679;</button>
+            <button type="button" data-dir="right" aria-label="Move right">&rarr;</button>
+          </div>
+          <button type="button" data-dir="down" aria-label="Move down">&darr;</button>
+        </div>
+        <div class="btn-row">
+          <button id="retry-btn" type="button">Retry (R)</button>
+          <button id="advance-btn" type="button" disabled>Next (Enter)</button>
+        </div>
+      </div>
+      <p class="rule-note">Crates cannot be pulled. A crate only slides when pushed into a free tile.</p>
+    </aside>
+  </main>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

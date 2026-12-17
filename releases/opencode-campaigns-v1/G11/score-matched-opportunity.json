@@ -1,0 +1,226 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G11",
+  "title": "Saltglass Reservoir",
+  "gate": "PASS",
+  "qualificationTarget": "盐镜水库：淡路 A→G、咸路 B→H，各须走过其全部必经滤点，任何共点都不允许。首关比较两路滤点均齐但共点的拒绝和同页重试后的清除；第二关以两路完整、无交点却漏 E 的方案另验漏滤，再原地补 E。确认三关清除与终局重开。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "首图视觉焦点明确：左侧 A（蓝环 intake）与 B（粉环 intake）为双源，右侧 G/H 为对应色 outlet，C 用蓝色虚线圈并标注 blue filter、F 用粉色虚线圈标注 pink filter，滤点身份一眼可辨；普通接点 E、D 为暗色实心小圈并标 junction，明显退后。右侧 FLOW ORDERS 两张路线卡以同色文字写明 Fresh line A→G（C required）与 Brackish line B→H（F required），并附『blue filters belong to the fresh line…may not share any node』说明，与图面颜色互相呼应，底部状态条再次复述任务。视线可沿上路 A-C-E-G 与下路 B-D-F-H 分别理解各自责任。未达 4 档之处：图中连线全为同一灰蓝色，两路归属仍靠节点颜色与卡片文字对照；A-C-E-G 与 B-D-F-H 之外还存在 A-D、B-C、D-E 等交叉边，交叉处无层次区分，第一眼仍需少量来回匹配才能确认哪条边属于哪一路。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "跨关与跨局面编码基本一致：F1中C为蓝色虚线滤点、F为粉色虚线滤点，侧栏Fresh卡用蓝字标'C required'、Brackish卡用粉字标'F required'；F2换关后C变粉滤、D/E变蓝滤，侧栏需求同步改为'D required E required'与'C required'，主色—滤点—路线卡三者始终对得上同一路。普通节点（E/D junction）为实线灰环，与虚线滤点环区分明确，未见混淆。F3已接线用蓝/粉高亮粗线加流动圆点，未用边保持暗灰，滤点已过在卡片上以'C ✓''F ✓'及完整路径串'A→C→E→G'标出，与routing态的省略号形成状态层次。不足在于：多滤点关卡（F2）仅有初始routing画面，缺少双路重叠或已接线的复杂局面证据，无法确认此时是否仍需反读路径串才能辨明节点归属，也未展示共享节点冲突的定位表现，故不足以给4，判为3。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0013-sector-two-entry.png",
+        "controlled/0012-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧与三次输入逐一对齐：F1→F2按C后A–C段变为亮蓝虚线、C出现黄色当前端点环，订单卡由“C required”变为“C ✓”，底部提示“Fresh line extended to C.”；F2→F3按E后新增C–E蓝段、黄环移到E，卡片路径读作“A → C → E · routing…”且C勾记保留；F3→F4按G后E–G蓝段接通、G带黄环，卡片显示“A → C → E → G · at outlet”，提示改为到达出口并提醒检查滤点。路色（蓝=淡水线）、被改节点（黄环端点）与滤点勾记（C ✓）在同一路上可逐步读出，无需额外回查；B→H侧始终保持灰线与“F required”，未混淆两路。本段无拒绝/纠正动作，故不据此加分或扣分，仅就已展示的连续状态转移给档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0003-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0006-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 4,
+      "points": 16,
+      "reason": "两条分支从同一初始状态出发（F1、F3 均为 Sector 1 / Turns 0 / Routing，蓝线同为 A→C→E→G），仅改变咸水线节点：a 走 B→D→F→H，b 走 B→C→E→F→H，且两者都真实执行了 Enter·Dispatch。结果差异明确：F2 显示 Cleared、'Sector 1 cleared in 7 turns! Both flows arrived filtered and apart'，订单栏 C✓/F✓；F4 仍为 Routing，红条 'Both flows meet at C, E. Fresh and brackish water may not share a node.'，事件 action_blocked/mixed_flows。关键在于 b 分支把另一约束固定住了：F4 中咸水线仍经过粉滤 F 并显示 F✓、到达出口 H，蓝线 C✓ 也齐备，因此拒绝原因可唯一归到具体共点节点 C、E（画面上 C、E 被两色同时描边），即『滤点齐仍可因共点失败』这一 4 档锚点成立；相对地 a 用 D 替换 C/E 后无交点即通过，说明所选节点对隔离与输送结果的因果差别。可见线索也被利用：F1/F3 的 'C required'/'F required'、blue filter/pink filter 标注与 'may not share any node' 提示。不足在于未展示『无交点但漏滤』的反向对照，且证据为脚本化动作序列而非玩家自发偏好，故按已展示的受控对照给 4，不额外推断未展示动作。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "deviation/0001-before.png",
+        "controlled/0012-sector-one-clear.png",
+        "deviation/0002-setback.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "正常轨迹(F1→F2)干净：A→C→E→G 与 B→D→F→H，7回合一次派发即过，能分辨铺路、选线(2)、派发(GO)。偏离轨迹在 F4 出现明确拒绝反馈『Both flows meet at C, E』，玩家确实读出了交点并据此改线——恢复段把 brackish 从 C,E,F,H 换成 D,F,H，避开共享节点后 cleared(F5)，说明反馈可导向有效改线，故高于0/1。但纠正手段是 RETRY 整盘重置(turn归0)后重铺两条线，而非保必经点的局部补滤/分离；且偏离段本身是把 fresh 的 C,E 原样复制到 brackish 的全盘试线，未先读出滤点归属。符合2档『能分辨铺路、拒绝和纠正，但主要全盘试线或只靠重试』。证据中无纯等待阶段：所有回合均为 route_edited/dispatch 等有效操作，RETRY 为游戏内重置非真实API等待，恢复成本=一次整盘重铺(约7有效回合)，不计工具等待。未达4档因缺少『先保必经点再局部分离/补滤』的可执行步骤展示。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0012-sector-one-clear.png",
+        "deviation/0002-setback.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "三段证据齐全（baseline/adjustment/replication，startIdentical=true、reproduced=true），但同一指标下没有任何改善：clears 均为1、highestSector 均为1、progress 均为6、finish 均为 false；setbacks 由基线1升到调整与复验的2，inputs 由10增到11，即返工更多而非更省。画面也印证停滞：F1/F4 仍是 Sector 1/3、TURNS 0、STATE Routing，两条订单都停在 'A · routing…'/'B · routing…'，C required、F required 未打勾；F2/F3/F5 只是同一关的 Cleared 回放（TURNS 7，A→C→E→G 与 B→D→F→H，C✓/F✓，提示 'Press Enter for the next basin'），并未进入 Sector 2。既没有减少漏滤或共点错误，也没有取得更深的合格里程碑，符合最低档。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0013-free-clear.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600071 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-FQKsV8/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "1245/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-FQKsV8/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 1245/10、1244/10。",
+      "evidence": [
+        "campaign-qualification-FQKsV8/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "0/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 25,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 22,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 67,
+  "interval": [
+    67,
+    67
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "170a5768786829c3005758b067d8e0c701a8767b1255b97cebc12cdeb4a4937e",
+  "evaluatorVersion": "83fb30face5752b6dfad8fd013b14e2829100a9f8b911f9dfcbcd13845d71f26"
+}

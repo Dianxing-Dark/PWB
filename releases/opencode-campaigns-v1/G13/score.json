@@ -1,0 +1,184 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G13",
+  "title": "Four Winds Orchard",
+  "gate": "PASS",
+  "qualificationTarget": "四风果园：一次合法操作推进一天。采摘加两生果；晴日才可耗两果晾晒成两存货；装罐耗一果一罐得一存货。雨损发生在合法操作后，只减剩余生果一枚；拒绝不推进。三关期末只算保藏品，分别须有 4/5/7 份。第二关另验有两果的雨日仍拒绝晾晒，并验先装罐再雨损。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "首屏视觉焦点是左侧 TODAY 区那条蓝色高亮的『Rainy day』横幅，配雨云图标与说明『Drying is impossible today. After any action, rain spoils 1 fresh fruit.』，直接把当日天气与加工限制、腐坏风险绑在一起；顶部 FORECAST & SCHEDULE 用红框标出第1天 Rain，后续 Sun/Rain 交替，暗示要抢晴天。右侧 PANTRY 三格 Fresh fruit(0)/Empty jars(1)/Stores(0) 分别标注 spoils in rain、one use each、safe & counted，库存语义清楚；ACTIONS 中 Sun-dry 灰显并注 sun only，Jar preserve 可用，把可用加工与天气对应起来。左下 GOAL『0 / 4 stores by the end of day 6』给出期末保藏目标，顶栏副标题也点明 use scarce sunshine to preserve your harvest。因此果园主题、今日晴雨、库存与保藏目标均可辨且相互关联，明显高于2档。未给4档的原因：信息被切成 Forecast/Today/Goal/Pantry/Actions 多个等权重卡片，字号与色块对比接近，缺少单一强焦点把视线从当日天气自然牵引到生果→罐子→存货→期末目标的链条；底部还重复了一条状态文字与快捷键条，进一步分散第一眼注意力，需要读者自行拼接而非被引导。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "三帧覆盖了起步(F1)、下一关起步(F2)与期末结算(F3)，编码整体稳定且无生果/存货混淆：日历中晴日用暖黄底+太阳、雨日用蓝底+雨云，当前日始终有红框高亮并与TODAY横幅文字一致（F1/F2均为Day1 Rainy day）；三本库存固定为Fresh fruit(苹果,'spoils in rain')、Empty jars(罐,'one use each')、Stores(纸箱,'safe & counted'绿底)，图标与语义各自独立，F3结算时4 stores与GOAL进度条4/4满格互相印证。目标递进可读：Sector1为0/4 by day6，Sector2为0/5 by day7，天数与目标同步增长。未达4档的原因：日历没有明确的过去天样式——F3中'Season finished'时六天格子仍与开局同样呈现，仅靠模糊背景与横幅区分，过去/今天/未来的层级在期末画面里退化；且缺少加工中（晒果后、装罐后）的中间态画面，无法确认动作后各库存与当日状态的视觉过渡是否同样清晰。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0011-sector-two-entry.png",
+        "controlled/0010-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧有序画面与输入可逐项核查状态转移：F1→F2 雨日按1采摘，鲜果0→1（+2再雨损1的净增），反馈明确写出'Rain spoiled 1 unprocessed fruit'，天气由Rainy转Sunny且日程高亮移到Day2；F2→F3 晴日再采，鲜果1→3净增2、无雨损，Sun-dry按钮由灰变可用；F3→F4 晴日按2加工，鲜果3→1扣两果、存货0→2添两存货，目标条同步变为2/4并出现进度填充，反馈'dried 2 fruit into 2 stores'与账本一致。天气面板、今日提示、库存账本、目标进度和反馈均随动作一致变化，而非仅跳日序或换通用提示。装罐保藏未在本轨迹展示，但采摘雨损与晴窗加工两条核心因果链均可由相邻画面直接核对，符合最高档对动态质感的要求。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0003-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0006-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "同日同库存对照成立：F1/F3 均为 Day1 Rain、Fresh0/Jars1/Stores0，两条已执行合法动作 a=pick(accepted, events: pick+fruit_spoiled) 与 b=wait(accepted, operation wait)。后果差异可核查：F2 显示 pick 后 Fresh=1（反馈'picked 2…Rain spoiled 1 unprocessed fruit'），F4 显示 pass 后 Fresh=0（'You let the day pass'），即雨天备料留 1 生果 vs 放弃行动无损耗。日历可见 Day2 Sun，但两分支在 Day2 均只有 1 或 0 生果，Sun-dry 需 2 仍灰置，未展示把库存差异接入下一加工窗的实际加工/耗罐结果；未来晒干机会与资源代价只能推断，未达 4 档的备料—加工窗闭环，故给 2。",
+      "evidence": [
+        "controlled/0002-choice-a-before.png",
+        "controlled/0004-choice-a-after.png",
+        "alternative/0001-choice-b-before.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 3,
+      "points": 9,
+      "reason": "证据足以对齐两条轨迹并定位失手原因，但反馈本身只给结果、不给机会诊断，未达4档。F1/F3的预报条明确标出第2、3、5天为晴窗，第1、4、6天为雨；正常轨迹在第3、5天各执行一次Sun-dry（'dried 2 fruit into 2 stores'），共4份存货达标（F2）。偏离轨迹六回合全部按1收果，第3、5天的可兑现晴窗被收果占用，雨日1/4/6各烂1果，终局9鲜果0存货（F4：'You stored 0 but needed 4'），差整整4份；重试代价为整季6回合重打（13对6次输入），且F3显示重试后日程与初始 pantry 完全复位，重试轨迹逐回合复刻正常序列并在第3、5天兑现备料→晒干交替（F5再次4/4达标），恢复路径真实成立。节奏上雨日收果并非纯等待——仍有+2净+1的备料价值，晴日是唯一加工窗口，形成可利用的交替；真正的纯耗损是偏离轨迹中第3、5天把晴窗当雨日用。不足在于：失败弹窗与日志仅报'0 vs 4'，不指出漏掉的是哪两次晴窗、也不提示罐藏替代，定位全靠玩家自行对照预报条与两条实录，故给3而非4。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0010-sector-one-clear.png",
+        "deviation/0001-before.png",
+        "deviation/0002-setback.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "三要素齐全：F1/F4 为同一入口（Day1 Rain，0果/1罐/0藏），startIdentical=true；调整为同关自主改排（progress 1→2）；replication reproduced=true 且 F5 与 F3 完全一致（Day6 Rain，2果/1罐/2藏，lastInput=2）。基线终点 F2 为 3生果/0罐/1藏（1/4），调整后 F3/F5 为 2生果/1罐/2藏（2/4）：把一次原本错过的保藏在复验中兑现，多得一格安全存货并少留一枚易腐生果，属真实过程改善而非单纯囤生果。但三段 status 均为 active、clears=0、finish=false，目标 4 stores 未达成，也未证明更高期末结算或更省罐/更少雨损（setbacks 仍为2，雨天按2被拒的失手在三段重复出现），故只到过程改善档，不给4。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0012-free-step.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "603322 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-9jTwXF/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "39/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-9jTwXF/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 38/10、38/10。",
+      "evidence": [
+        "campaign-qualification-9jTwXF/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 25,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 23,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    68,
+    78
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "2caafd248d534284ca8e12cf2a810af17cb2ea24a4d22d2e1189085d076dfd4d",
+  "evaluatorVersion": "92c44974505c0cce5b3f9f18bafcce0a4c30542fbe254313b55defaefb7cfc7f",
+  "source": "OpenCode",
+  "buildStatus": "delivered"
+}

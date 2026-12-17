@@ -1,0 +1,228 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G12",
+  "title": "Prism Deadline",
+  "gate": "PASS",
+  "qualificationTarget": "棱镜授时：A→G 与 B→H 各按边标累加时间；两总时须相等且≤共同截止值。首关两路均未超过截止却异拍，拒绝理由须指向拍差；第二关边数不等但均为六拍、恰到截止仍通过；第三关两路同为九拍却过六拍截止，拒绝理由须指向迟到。正常入口、三关清除和同页重开均取证。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "F1 首图能看出双束去向与截止：左侧 A（橙）/B（青）标 source，右侧 G/H 标 target A/B，底部图例写明 Pulse A→G、Pulse B→H；右上 MISSION 卡有 Deadline 4 ticks 与 Turn 0，视线次序基本成立。多数边权带独立小方框可辨（A-C 的 1、C-E 的 2、E-H 的 3、B-D 的 2、D-F 的 1 等）。但存在明显遮挡与交叉处需找的问题：F 节点下方 relay 文字与边权 1 重叠成『relay1』难以分辨；C-G 长边与 E-H、D-G 等多条线在中部交叉，交叉点附近的 1、2、3 标签归属需要辨认；A 上方还有一个虚线空圆无说明，略分散焦点。整体达到 2 档『可辨多数边权但部分标记被节点遮住或交叉处要找』，未达 4 档的交叉处不牺牲可读性。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "两束、路程累计与截止的编码跨关卡稳定：F1(Sector 1)与F2(Sector 2)中 Pulse A→G 恒为橙、Pulse B→H 恒为青，源/目标节点描边同色，边标签统一为灰底圆角框=transit time，右侧 Σ 累计与 Mission 内 Deadline(4/6)读数位置一致；F3 通关态橙线 A→C→G、青线 B→D→H 仍对应各自身份，Σ3/Σ3 与'tick 3'吻合，未出现同色光束或读数错认。但归边仍有明显摩擦：F1 中 C/E 发出的多条斜线在 E–G、F–H 一带交会，标签'1''2''3'悬于交叉区需沿线来回比对；两图中 D–H 边标签'1'直接压在'relay'字样上(F 节点近旁)，F2 的 F–H'2'亦贴近 H 节点，重叠处单边时长不易一眼归属。编码稳定但斜线交会/节点近旁需反复核对，符合2档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0011-sector-two-entry.png",
+        "controlled/0010-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "四帧可把新增边权逐步归到正确光束的总时：F1→F2 中 A–C 边（标签1）高亮、虚线焦点环移到 C，Pulse A 面板由 'A Σ0' 变 'A → C Σ1'，反馈 'Added C to pulse A (Σ 1)'；F2→F3 中 C–G 边（标签2）点亮、A–C 保持橙色，路径串变 'A → C → G'、Σ1→Σ3 并标 'at target G'，反馈 'Pulse A reached G (Σ 3)'，即 1+2=3 可直接从画面读出，无需自行比对。F4 同回合按 2 后焦点环移到 B、反馈 'Pulse B selected. Extend it with a linked node.'，选择动作与改边动作有区分。未达 4 档：本段没有提交/Dispatch 读数，无法把结果归到 '两和相等且不超 Deadline 4' 的具体验收约束（Mission 仅静态写着 Deadline 4），也没有撤销或异拍/同拍迟到的差异化错误呈现可供核对。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0003-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0006-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "两条轨迹在相同状态下（A 束已走 A→C→G，Σ3；B 束待选）实际执行了不同合法边：a 选 B→D→H（边权 2+1=3），b 选 B→C→H（边权 1+3=4）。F2 显示 a 发车后『Synchronized arrival at 3 ticks (deadline 4). Sector cleared!』，F4 显示 b 发车被拒『Arrival mismatch: pulse A takes 3 ticks, pulse B takes 4』，证明不同合法路线确实改变总时与是否配准，且拒绝是发车后的可验证后果而非未执行输入。但证据仅停留在 Σ 汇总与系统提示层面：没有把 F1/F3 中可见的具体边权（B–D=2、D–H=1 对 B–C=1、C–H=3）逐段对应到两束总时来解释验收差异，也未体现『同拍仍需截止检查』的区分——b 分支两束均未超截止 4，失败纯因失配，而 a 的成功反馈虽提到 deadline 4，却无从看出玩家对截止约束的独立考量。达到 2 档『能证明不同合法路线改变总时或是否配准，但未从边权到验收解释原因』，未达 4 档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0010-sector-one-clear.png",
+        "deviation/0001-before.png",
+        "deviation/0002-setback.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "读图—改线—提交—恢复循环完整：F1 显示带权边（A-C=1、C-G=2、B-D=2、D-H=3、B-C=1、C-H=3）与截止4；正常轨迹 C→G(Σ3)、切2、D→H(Σ3)、GO 于 turn5 验收 [3,3]（F2）。偏离轨迹 B 走 C→H 得 Σ4，GO 被拒（F4），反馈给出两束具体数值『pulse A takes 3 ticks, pulse B takes 4』并提示编辑使和相等，因此不是0档的纯盲目重试。但恢复只靠 RETRY 整关重置（turn 归0，F3），再原样重放正常序列 C,G,2,D,H,GO（F5），没有展示用 Undo/Backspace 做局部换边、也没有异拍调整（如把 A 束拉长到4或另选边组）的证据，故达不到4档。拒绝信息虽报差值来源，却未指明应校哪一束或哪条边，且恢复路径为整段重布，介于2与3之间偏2。可利用阶段：turn1–4 的逐节点 Σ 累加反馈与 F4 的 3 vs 4 差值读数，可据此定位 B 束超1；纯等待/无挑战阶段：RETRY 后的重置回合与重复输入（deviation 13 次中后6次与 normal 完全相同），以及 cleared 弹窗停留，均不构成节奏挑战，不计 API/推理耗时。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "deviation/0002-setback.png",
+        "deviation/0001-before.png",
+        "deviation/0003-recovered.png",
+        "controlled/0010-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "基线、同入口自主调整与真实键盘复验三者齐全（startIdentical=true，reproduced=true，seat-01），但三段指标完全一致：clears=1、highestSector=1、progress=4、inputs=7、retries=0、setbacks=0、finish=false。F1/F4 均为 Sector 1 起始态（Turn 0，Σ0 building…），F2/F3/F5 均停在同一张『Sector 1 cleared — Both pulses arrived together at tick 3』弹窗，路线仍是 A→C→G(1+2=3) 与 B→D→H(2+1=3)，deadline 4 内同拍到达。也就是说基线本身已在第 1 关按期同步成功，不存在此前的拍差或可证超时；调整后与原键复验既未缩小任何拍差/超时，也未减少无效输入（同为 7 次）或推进到更深的合格里程碑（仍停在 Sector 1，未进入下一关）。符合 0 档定义：同入口自主调整及原键复验均未改善此前指标，也未达成更深里程碑。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0008-free-step.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600025 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-cMJkds/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "8512/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-cMJkds/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 8512/10、8512/10。",
+      "evidence": [
+        "campaign-qualification-cMJkds/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "0/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 17.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 14,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 51.5,
+  "interval": [
+    51.5,
+    51.5
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "f5e55891fc8f9a94c46a8b32e52cc19260a8104119b91943981b89840681f022",
+  "evaluatorVersion": "83fb30face5752b6dfad8fd013b14e2829100a9f8b911f9dfcbcd13845d71f26"
+}

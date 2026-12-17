@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folded Observatory · G08</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="masthead">
+    <div class="brand">
+      <span class="sigil">◇</span>
+      <div class="titles">
+        <h1>Folded Observatory</h1>
+        <p class="zh">折叠观测站 · relay survey expedition</p>
+      </div>
+    </div>
+    <div class="sector-strip" id="sector-strip"></div>
+  </header>
+  <main class="deck">
+    <section class="board-pane">
+      <div class="board-frame">
+        <canvas id="board" width="720" height="432"></canvas>
+        <div id="banner" class="banner hidden"></div>
+      </div>
+      <div id="feedback" role="status">Systems online. Survey every ◇ wing marker, then reach the exit.</div>
+    </section>
+    <aside class="side-pane">
+      <div class="panel">
+        <h2 id="stage-name">Twin wings</h2>
+        <div class="stat-row"><span>Sector</span><b id="hud-sector">1 / 3</b></div>
+        <div class="stat-row"><span>Turns</span><b id="hud-turn">0</b></div>
+        <div class="stat-row"><span>Markers</span><b id="hud-markers">0 / 2</b></div>
+        <div class="stat-row"><span>Status</span><b id="hud-status">Surveying</b></div>
+        <ul class="legend">
+          <li><i class="sw sw-you"></i>You — the surveyor</li>
+          <li><i class="sw sw-mark"></i>◇ Wing marker (collect)</li>
+          <li><i class="sw sw-pad"></i>Numbered relay pad pair</li>
+          <li><i class="sw sw-exit"></i>Exit hatch</li>
+          <li><i class="sw sw-wall"></i>Observatory wall</li>
+          <li><i class="sw sw-fog"></i>Unrevealed space</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Controls</h2>
+        <p class="keys"><kbd>↑↓←→</kbd>/<kbd>WASD</kbd> move · <kbd>Space</kbd> wait<br>
+        <kbd>R</kbd> retry sector · <kbd>Enter</kbd> advance / replay</p>
+        <p class="rule-note">Stepping onto a numbered pad folds you to its partner. Step off and back on to reuse it. Sight reaches 2 tiles; walls block it.</p>
+        <div class="pad-ui">
+          <button id="btn-up" class="dir">▲</button>
+          <div class="mid-row">
+            <button id="btn-left" class="dir">◀</button>
+            <button id="btn-wait" class="dir wait">●</button>
+            <button id="btn-right" class="dir">▶</button>
+          </div>
+          <button id="btn-down" class="dir">▼</button>
+        </div>
+        <div class="action-row">
+          <button id="btn-retry">Retry sector (R)</button>
+          <button id="btn-advance" disabled>Advance (Enter)</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

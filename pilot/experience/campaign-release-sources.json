@@ -1,0 +1,22 @@
+{
+  "G01": "campaign-e2e-G01-G02-acceptance-001",
+  "G02": "campaign-e2e-G01-G02-acceptance-001",
+  "G03": "campaign-e2e-G03-G04-assembly-G03-004",
+  "G04": "campaign-e2e-G03-G04-eval-G04-001",
+  "G05": "campaign-e2e-G05-G06-eval-G05-003",
+  "G06": "campaign-e2e-G05-G06-eval-G06-001",
+  "G07": "campaign-e2e-G07-G08-eval-G07-003",
+  "G08": "campaign-e2e-G07-G08-eval-G08-003",
+  "G09": "campaign-e2e-G09-G10-eval-G09-002",
+  "G10": "campaign-e2e-G09-G10-eval-G10-002",
+  "G11": "campaign-e2e-G11-G12-formal-G11-002",
+  "G12": "campaign-e2e-G11-G12-formal-G12-003",
+  "G13": "campaign-e2e-G13-G14-endpoint-g13-001",
+  "G14": "campaign-e2e-G13-G14-endpoint-g14-001",
+  "G15": "campaign-e2e-G15-G16-eval-g15-002",
+  "G16": "campaign-e2e-G15-G16-eval-g16-002",
+  "G17": "campaign-e2e-G17-G18-formal-G17-001",
+  "G18": "campaign-e2e-G17-G18-audited-G18-002",
+  "G19": "campaign-e2e-G19-G20-formal-G19-002",
+  "G20": "campaign-e2e-G19-G20-formal-G20-002"
+}

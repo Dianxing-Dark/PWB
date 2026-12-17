@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glass Garden Escort</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">&#10047;</span>
+      <div class="titles">
+        <h1>Glass Garden Escort</h1>
+        <p class="zh">&#29627;&#29827;&#33457;&#22253;&#25252;&#36865;</p>
+      </div>
+    </div>
+    <div class="sectorbox">
+      <span id="sector-label">Sector 1 / 3 &mdash; Quiet greenhouse</span>
+      <span id="status-label">Active</span>
+      <span id="turn-label">Turn 0</span>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="boardwrap">
+      <div id="board" aria-label="Greenhouse board"></div>
+      <div id="banner" hidden></div>
+    </section>
+    <aside class="side">
+      <div class="panel goals">
+        <h2>Mission</h2>
+        <p id="pitch">Guide the gardener through patrol paths. Reaching the exit alone does not count.</p>
+        <ul id="checklist">
+          <li id="goal-recruit">Recruit the gardener (step onto &#10047;)</li>
+          <li id="goal-exit">Reach the exit together</li>
+        </ul>
+      </div>
+      <div class="panel legend">
+        <h2>Legend</h2>
+        <ul>
+          <li><span class="chip chip-player">@</span> You (lead escort)</li>
+          <li><span class="chip chip-gardener">&#10047;</span> Gardener to escort</li>
+          <li><span class="chip chip-sentinel">&#9670;</span> Sentinel on numbered patrol</li>
+          <li><span class="chip chip-exit">&#10148;</span> Exit gate</li>
+          <li><span class="chip chip-track">1</span> Patrol track tile</li>
+        </ul>
+      </div>
+      <div class="panel controls">
+        <h2>Controls</h2>
+        <ul>
+          <li><b>Arrows / WASD</b> move one tile</li>
+          <li><b>Space</b> wait a turn</li>
+          <li><b>R</b> retry this sector</li>
+          <li><b>Enter</b> next sector / play again</li>
+        </ul>
+        <div class="pad">
+          <button data-act="up" aria-label="Move up">&#9650;</button>
+          <div class="padrow">
+            <button data-act="left" aria-label="Move left">&#9664;</button>
+            <button data-act="wait" aria-label="Wait">WAIT</button>
+            <button data-act="right" aria-label="Move right">&#9654;</button>
+          </div>
+          <button data-act="down" aria-label="Move down">&#9660;</button>
+        </div>
+        <div class="btnrow">
+          <button id="btn-retry">Retry (R)</button>
+          <button id="btn-next" disabled>Next (Enter)</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer id="feedback" role="status">Welcome to the glass garden. Recruit the gardener, dodge the sentinel, and leave together.</footer>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

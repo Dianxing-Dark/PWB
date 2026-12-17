@@ -1,2 +1,3 @@
 baselines/**/game/** -text
 baselines/**/evidence/** -text
+releases/**/game/** -text

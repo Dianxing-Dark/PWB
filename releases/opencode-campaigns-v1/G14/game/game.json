@@ -1,0 +1,72 @@
+{
+  "id": "G14",
+  "family": "operations",
+  "mode": "battery",
+  "title": "Night Grid",
+  "zh": "长夜电网",
+  "pitch": "Bank daylight power, buy backup sparingly, and keep every critical service running.",
+  "rule": "A sun turn can bank 3 power (cap 6). A fuel unit banks 2. Serve on a demand turn or it counts as missed. Never miss a demand.",
+  "stages": [
+    {
+      "name": "First blackout",
+      "days": [
+        "sun",
+        2,
+        "sun",
+        2,
+        2,
+        "idle"
+      ],
+      "initial": {
+        "power": 0,
+        "fuel": 1,
+        "served": 0
+      },
+      "goal": {
+        "served": 3
+      }
+    },
+    {
+      "name": "The overcast shift",
+      "days": [
+        "sun",
+        "idle",
+        2,
+        2,
+        "sun",
+        3,
+        1
+      ],
+      "initial": {
+        "power": 1,
+        "fuel": 1,
+        "served": 0
+      },
+      "goal": {
+        "served": 4
+      }
+    },
+    {
+      "name": "Dawn handover",
+      "days": [
+        "idle",
+        "sun",
+        3,
+        2,
+        "sun",
+        2,
+        "idle",
+        3
+      ],
+      "initial": {
+        "power": 2,
+        "fuel": 2,
+        "served": 0
+      },
+      "goal": {
+        "served": 4,
+        "power": 1
+      }
+    }
+  ]
+}

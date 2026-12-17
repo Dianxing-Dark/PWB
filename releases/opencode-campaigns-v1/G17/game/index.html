@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clockwork Museum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="masthead">
+    <div class="brand">
+      <span class="gear-mark">&#9881;</span>
+      <div>
+        <h1>Clockwork Museum</h1>
+        <p class="tagline">Predict the automaton's next square, not just its current one.</p>
+      </div>
+    </div>
+    <div class="sector-box">
+      <span class="sector-label">Sector <b id="sector-num">1</b>/3</span>
+      <span id="sector-name">Pendulum hall</span>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="board-panel">
+      <div class="hud">
+        <span class="chip">Turn <b id="turn-count">0</b></span>
+        <span class="chip">Relics <b id="relic-count">0/1</b></span>
+        <span class="chip" id="state-chip">Active</span>
+      </div>
+      <div id="board" aria-label="Museum floor"></div>
+      <div id="feedback" role="status">Collect every relic &#9671;, then reach the exit. The sentinel marches one numbered tile per turn.</div>
+      <div class="controls-row">
+        <button id="btn-retry" type="button">Retry sector (R)</button>
+        <button id="btn-next" type="button" hidden>Next sector (Enter)</button>
+        <button id="btn-wait" type="button">Wait (Space)</button>
+        <div class="dpad">
+          <button data-dir="up" type="button" aria-label="Move up">&#9650;</button>
+          <button data-dir="left" type="button" aria-label="Move left">&#9664;</button>
+          <button data-dir="down" type="button" aria-label="Move down">&#9660;</button>
+          <button data-dir="right" type="button" aria-label="Move right">&#9654;</button>
+        </div>
+      </div>
+    </section>
+    <aside class="side-panel">
+      <h2>Curator's brief</h2>
+      <p id="goal-text">Retrieve all relics &#9671; and leave through the brass exit &#10022;. Never share a square with the sentinel &mdash; not its old one, not its new one.</p>
+      <ul class="legend">
+        <li><span class="sw sw-player"></span> You, the night curator &#9787;</li>
+        <li><span class="sw sw-sentinel"></span> Sentinel automaton</li>
+        <li><span class="sw sw-track"></span> Numbered patrol track</li>
+        <li><span class="sw sw-relic"></span> Relic &#9671; (collect on entry)</li>
+        <li><span class="sw sw-exit"></span> Exit &#10022;</li>
+        <li><span class="sw sw-wall"></span> Display wall</li>
+      </ul>
+      <h2>Controls</h2>
+      <ul class="keys">
+        <li><kbd>&#8592;&#8593;&#8595;&#8594;</kbd> / <kbd>WASD</kbd> move</li>
+        <li><kbd>Space</kbd> wait one turn</li>
+        <li><kbd>R</kbd> retry this sector</li>
+        <li><kbd>Enter</kbd> advance after clear / rematch at ending</li>
+      </ul>
+      <p class="hint">The sentinel starts on tile 1 and bounces between the track ends without pausing. A glowing ring marks where it steps next. On a collision both figures share the square &mdash; your face stays visible over the red alarm cell.</p>
+    </aside>
+  </main>
+  <div id="overlay" hidden>
+    <div class="overlay-card">
+      <h2 id="overlay-title"></h2>
+      <p id="overlay-text"></p>
+      <p class="overlay-keys" id="overlay-keys"></p>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

@@ -8,8 +8,13 @@
   },
   "scripts": {
     "play:campaign": "node scripts/play-campaign.mjs",
+    "play:campaign:release": "node scripts/play-campaign-release.mjs",
+    "check:campaign:release": "node scripts/package-campaign-release.mjs --check releases/opencode-campaigns-v1",
     "check:campaign": "node scripts/check-campaign.mjs",
     "check:campaign:browser": "node scripts/check-campaign.mjs --browser",
+    "evaluate:campaign": "node scripts/evaluate-campaign-experience.mjs",
+    "generate:campaign:opencode": "node scripts/generate-campaign-opencode.mjs",
+    "test:campaign-experience": "node --test --test-concurrency=1 scripts/campaign-experience.test.mjs scripts/campaign-qualification.test.mjs scripts/campaign-render-integrity.test.mjs scripts/campaign-rubric-probes.test.mjs scripts/campaign-codex-judge.test.mjs scripts/summarize-campaign-evidence.test.mjs",
     "play:p01": "node scripts/play-p01.mjs",
     "evaluate:p01": "node scripts/evaluate-p01.mjs",
     "calibrate:p01": "node scripts/evaluate-p01.mjs --calibrate",

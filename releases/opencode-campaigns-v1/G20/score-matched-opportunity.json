@@ -1,0 +1,234 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G20",
+  "title": "Glass Garden Escort",
+  "gate": "PASS",
+  "qualificationTarget": "从正常入口三关接触园丁并护送撤离，核验战役结局和原页重开。相邻不等于招募；接触才加入，移动跟到玩家旧格而等待时园丁不移，哨兵按编号往返。区分独至出口却不清关、玩家安全但园丁受截判失败，以及玩家和园丁当回合都安全且相邻或同格到出口的交付；正式交付把园丁带到出口。重试须复原园丁未招募状态、双方格位和巡逻相位。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "首图可清楚找出四个关键元素：左下粉色花形格为园丁（图例 Gardener to escort），中央红色菱形格为哨兵，其右侧黄色编号 2-3-4-5 构成巡逻轨道，右上绿色箭头格为出口；MISSION/LEGEND 文字也直接点名各角色，故远高于 0 档。视觉焦点落在高亮的 @ 玩家格与红色哨兵格上，编号轨道把危险路径读得较清楚。但园丁只是一枚低对比的暗粉小图标，周围没有接应区高亮或指向引导；轨道与出口之间也没有隔墙分区或构图线索把目光从接应区引向两人必须共同横穿的险口，布局是开阔均质网格，主次与动线引导不足，未达 4 档的清晰主次与自然视线引导，符合 2 档锚点。",
+      "evidence": [
+        "pair-controls/safe/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "跨三关主符号与编码一致：F1/F2/F3 中玩家始终为亮绿 @、园丁为粉花 ✿（未招募时暗底）、哨兵为红底白菱、出口为绿框箭头，巡逻格用黄字编号且图例固定说明“Sentinel on numbered patrol / Patrol track tile”，不同起点（F1 园丁在左下、F2 在上方、F3 在左侧）和不同轨道形状（L 形 2-5、加 6、长条 2-8）都能区分角色、编号与哨兵。F4 完成态给出可核对的格位标记：出口格变为绿→粉渐变并同格并列显示 @✿，任务两项打勾变绿，状态徽章由 Active 改为 Cleared，底部文案明确“reached the exit together”，属于同格不互相替代且有补偿提示。扣分点在于证据只覆盖 Turn 0 与 Cleared 两端：跟随分离/落后一格的中间态、以及招募瞬间的同格表现没有画面展示；另外 F4 中哨兵与编号 2、3 及出口原箭头在画面上消失，仅靠文字与徽章说明，缺少可见的格位残留标记，故未达 4 档的全状态可核对。",
+      "evidence": [
+        "pair-controls/safe/0001-entry.png",
+        "pair-controls/safe/0011-sector-2-entry.png",
+        "pair-controls/safe/0013-sector-3-entry.png",
+        "pair-controls/safe/0010-shared-objective-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "四帧连续回合的状态转移清晰可辨：F1(Turn3)玩家在园丁上方一格、哨兵在巡逻格5；F2(Turn4)玩家下移接触，园丁图标并入玩家格（同格招募），反馈条明确说明加入与旧格跟进规则，任务项'Recruit'点亮，哨兵移到下一巡逻位；F3(Turn5)玩家上移回原格，园丁落在玩家刚离开的格子（落后一格），哨兵同步换位；F4(Turn6)玩家右移，园丁跟到玩家上一格，哨兵继续推进。等待差异也有画面证据：F5–F7(Turn7–9)玩家与园丁位置完全不动，而红色哨兵逐格逼近再折返，反馈文案区分'holds their square while the sentinel advances'。交付在F8可辨：出口格呈绿粉渐变并同时显示@与❀双图标，状态Cleared、两项任务均点亮。未达4档的原因：全部证据为一次安全通关，没有任何受截失败帧或同相位选择对照来检验被截的是谁及后果，故关键对照缺失，定为3。",
+      "evidence": [
+        "pair-controls/safe/0002-mechanic-turn-3.png",
+        "pair-controls/safe/0003-mechanic-turn-4.png",
+        "pair-controls/safe/0004-mechanic-turn-5.png",
+        "pair-controls/safe/0006-mechanic-turn-6.png",
+        "pair-controls/safe/0007-mechanic-turn-7.png",
+        "pair-controls/safe/0008-mechanic-turn-8.png",
+        "pair-controls/safe/0009-mechanic-turn-9.png",
+        "pair-controls/safe/0010-shared-objective-clear.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 4,
+      "points": 16,
+      "reason": "F1/F3 显示同一分叉状态（Turn 6，玩家@在36、园丁✿在35、哨兵◆在巡逻格39，轨道1/2/4/5可见），两支均为真实执行的合法输入。b支立即过轨：R后玩家37、园丁跟到旧格36，哨兵39→38；再U玩家离轨到26，但园丁按跟随规则踏入玩家旧格37，恰被哨兵38→37撞上——F4红条明确写'The sentinel advanced onto the gardener's square and caught them'，即玩家已离轨却因旧格连累园丁而护送失败。a支同相位先W等待三拍（哨兵39→38→37→38，园丁原地不动），待哨兵折返后再R过轨，此时园丁进入的旧格与哨兵位置错开一拍，随后沿轨道上行绕至出口，F2显示@与✿同格于出口、'Sector cleared! You and the gardener reached the exit together'，完成双人共同交付。可见的编号巡逻格与哨兵逐拍位移足以解释两分支差异，满足4档全部要件。",
+      "evidence": [
+        "pair-controls/safe/0005-fork.png",
+        "pair-controls/unsafe-same-start/0001-fork.png",
+        "pair-controls/unsafe-same-start/0002-failure.png",
+        "pair-controls/safe/0010-shared-objective-clear.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 3,
+      "points": 9,
+      "reason": "四段在两条轨迹中均可分清：接人（normal turn4 到46触发 escort_recruited，F1 显示❀与@同格）、让出双人窗口（turn5 U 回35，园丁留在46）、连走过轨（turn10–12 RRR 穿37/38/39，园丁落后一格）、交付（turn17 到20，escort_delivered+sector_cleared，F2）。偏离轨迹的失败恢复是可落地的时机调整而非空等：turn7 直接 R 进37、turn8 U 离开后哨兵推进到37截住园丁（F3 'gardener was caught'），RETRY 回到原局（F4 turn0），重跑时在 turn6 插入 W/W/W 三拍，把哨兵从39→38→37→38 摆过险格后再 RRR 过轨并通关——等待有明确对象（哨兵巡逻相位），属有效节奏利用。但第二段独立尝试暴露明显纯耗回合：turn17 孤身到出口被拒（F5 'Exit denied…Recruit them first'）后，turn18–24 在20↔31 反复 D/U 三次再吃拒绝，turn4–8 与 turn31–35 又在15↔26 来回踱步加一次无对象 W，直到 turn39 才绕到46接人；这些阶段反馈始终只重复同一句提示，未产生新的时机信息，属可利用却未被利用的空转。最终 turn40–49 不等待直接连走过轨并交付（F6 turn49），说明恢复路线成立但过程夹杂大量试错性往返。故高于2档锚点（不止一次停步有效、且有失败后重新过轨证据），但未达4档所要求的干净四段与无冗余等待，定3。",
+      "evidence": [
+        "pair-controls/safe/0005-fork.png",
+        "pair-controls/safe/0010-shared-objective-clear.png",
+        "pair-controls/primary-recovery/0001-setback.png",
+        "pair-controls/primary-recovery/0002-restored.png",
+        "pair-controls/secondary-recovery/0001-refusal.png",
+        "pair-controls/secondary-recovery/0002-recovered-clear.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "三要素齐全：F1/F4 为同一入口（Sector 1，Turn 0，@ 在 (1,1)、园丁 (2,4)、哨兵在巡逻格起点），startIdentical=true；基线 F2（Turn 23）显示已招募（任务首项打勾、园丁紧跟 @ 左侧），但 setbacks=14、progress=1、未交付；同入口自主调整 F3 与真实键盘复验 F5 完全一致（Turn 7，@ 停在 (4,1)，园丁仍在 (2,4) 未招募，提示 'A glass wall blocks that way'），reproduced=true。然而同一指标下并未更深或更省：highestSector 仍为 1，progress 由 1 降为 0，clears=0、finish=false，园丁既未被招募也谈不上更安全或通过险口；inputs 12/setbacks 5 的减少只是更早撞墙停手，属过早放弃而非改善。故仅达 0 档。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0037-free-baseline-end.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600032 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-9LDhtJ/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "770/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-9LDhtJ/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 769/10、769/10。",
+      "evidence": [
+        "campaign-qualification-9LDhtJ/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "0/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 25,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 65,
+  "interval": [
+    65,
+    65
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "a415afc188d1bc2189739af2c30ff8ae65fd5bee225cb58ff4bf9457b2f214ec",
+  "evaluatorVersion": "9c5c215fde768f1252c1ae439c3ca0c50a5f67e8c1c47920e02a000f6d2b4e32"
+}

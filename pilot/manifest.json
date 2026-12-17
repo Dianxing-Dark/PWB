@@ -54,7 +54,8 @@
     "registry": "../campaign/games.mjs",
     "gameCount": 20,
     "sectorCount": 60,
-    "status": "playable_references_scoring_pending"
+    "status": "playable_references_evaluation_ready",
+    "experienceProtocol": "experience/campaign-scoring.zh.md"
   },
   "readFirst": ["START-HERE.txt", "protocol.json", "builder/shared-runtime-interface.json"],
   "runReportSchema": "evaluator/run-report.schema.json",

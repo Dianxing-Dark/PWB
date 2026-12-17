@@ -1,0 +1,82 @@
+{
+  "id": "G15",
+  "family": "operations",
+  "mode": "workshop",
+  "title": "Brass & Linen",
+  "zh": "黄铜与亚麻工坊",
+  "pitch": "Time your one-turn productions around shipments and choose which stock to hold in reserve.",
+  "rule": "Cut cloth (2 panels) or machine brass (1 gear), spending one stock. Assemble 2 panels + 1 gear into a kit. Keep the required reserve by the end.",
+  "stages": [
+    {
+      "name": "Opening order",
+      "days": [
+        "none",
+        "brass",
+        "none",
+        "cloth",
+        "none",
+        "none"
+      ],
+      "initial": {
+        "cloth": 1,
+        "brass": 1,
+        "panels": 0,
+        "gears": 0,
+        "kits": 0
+      },
+      "goal": {
+        "kits": 2
+      },
+      "shipments": true
+    },
+    {
+      "name": "Deadline split",
+      "days": [
+        "none",
+        "cloth",
+        "none",
+        "brass",
+        "none",
+        "cloth",
+        "none"
+      ],
+      "initial": {
+        "cloth": 0,
+        "brass": 1,
+        "panels": 2,
+        "gears": 0,
+        "kits": 0
+      },
+      "goal": {
+        "kits": 2,
+        "panels": 2
+      },
+      "shipments": true
+    },
+    {
+      "name": "Museum order",
+      "days": [
+        "brass",
+        "cloth",
+        "none",
+        "brass",
+        "cloth",
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "initial": {
+        "cloth": 1,
+        "brass": 0,
+        "panels": 0,
+        "gears": 1,
+        "kits": 0
+      },
+      "goal": {
+        "kits": 3
+      },
+      "shipments": true
+    }
+  ]
+}

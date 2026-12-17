@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prism Deadline · 棱镜授时</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header id="topbar">
+    <div class="brand">
+      <span class="prism-mark"></span>
+      <div class="titles">
+        <h1>Prism Deadline <span class="zh">棱镜授时</span></h1>
+        <p class="tagline">Two light pulses must arrive on the same beat — a short route is not always the right route.</p>
+      </div>
+    </div>
+    <div id="sector-info">
+      <div id="sector-name">Sector 1 · First alignment</div>
+      <div id="sector-dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+    </div>
+  </header>
+
+  <main id="layout">
+    <section id="board-wrap">
+      <svg id="graph" viewBox="0 0 760 470" role="img" aria-label="Prism network graph"></svg>
+      <div id="legend">
+        <span><i class="sw sw-a"></i>Pulse A → G</span>
+        <span><i class="sw sw-b"></i>Pulse B → H</span>
+        <span><i class="sw sw-edge"></i>edge label = transit time</span>
+        <span><i class="sw sw-node"></i>C–F relay nodes</span>
+      </div>
+    </section>
+
+    <aside id="panel">
+      <div class="card" id="goal-card">
+        <h2>Mission</h2>
+        <p id="rule-text">Route A→G and B→H through relays C–F. Both route sums must match and stay within the deadline.</p>
+        <div id="deadline-row">Deadline <strong id="deadline-val">4</strong> ticks</div>
+        <div id="turn-row">Turn <strong id="turn-val">0</strong></div>
+      </div>
+
+      <div class="card route-card" id="route-card-0">
+        <button class="route-head" id="select-0" type="button"><span class="pulse-dot dot-a"></span>Pulse A <kbd>1</kbd></button>
+        <div class="route-path" id="path-0">A</div>
+        <div class="route-meta"><span id="sum-0">Σ 0</span><span class="route-state" id="state-0">building…</span></div>
+      </div>
+
+      <div class="card route-card" id="route-card-1">
+        <button class="route-head" id="select-1" type="button"><span class="pulse-dot dot-b"></span>Pulse B <kbd>2</kbd></button>
+        <div class="route-path" id="path-1">B</div>
+        <div class="route-meta"><span id="sum-1">Σ 0</span><span class="route-state" id="state-1">building…</span></div>
+      </div>
+
+      <div class="card" id="controls-card">
+        <h2>Controls</h2>
+        <div id="node-buttons"></div>
+        <div id="action-buttons">
+          <button id="btn-undo" type="button">Undo <kbd>⌫</kbd></button>
+          <button id="btn-dispatch" type="button">Dispatch <kbd>Enter</kbd></button>
+          <button id="btn-retry" type="button">Retry sector <kbd>R</kbd></button>
+        </div>
+        <p class="hint">Keys: <kbd>1</kbd>/<kbd>2</kbd> select pulse · <kbd>A</kbd>–<kbd>H</kbd> add node · <kbd>Backspace</kbd> undo · <kbd>Enter</kbd> dispatch / advance</p>
+      </div>
+
+      <div id="feedback" role="status">Align both pulses, then dispatch before the deadline.</div>
+    </aside>
+  </main>
+
+  <div id="banner" hidden>
+    <div id="banner-box">
+      <h2 id="banner-title"></h2>
+      <p id="banner-text"></p>
+      <p id="banner-keys"></p>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="pwb-observation">{"routes":[["A"],["B"]],"selected":0}</script>
+<script src="game.js"></script>
+</body>
+</html>

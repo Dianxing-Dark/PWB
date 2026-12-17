@@ -1,0 +1,45 @@
+{
+  "id": "G17",
+  "family": "pursuit",
+  "mode": "patrol",
+  "title": "Clockwork Museum",
+  "zh": "钟摆博物馆",
+  "pitch": "Predict a museum automaton’s next square, not just the square it occupies now.",
+  "rule": "Retrieve ◇ and exit. The sentinel bounces along the numbered track in order, advancing once each accepted turn. Do not collide.",
+  "stages": [
+    {
+      "name": "Pendulum hall",
+      "map": [
+        "###########",
+        "#@...#...x#",
+        "#....#....#",
+        "#...123...#",
+        "#..s.#4...#",
+        "#....#5...#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Crossing gallery",
+      "map": [
+        "###########",
+        "#@...#...x#",
+        "#..1234...#",
+        "#....#5...#",
+        "#.s..#6...#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Last tour",
+      "map": [
+        "#############",
+        "#@...#.....x#",
+        "#..1234##...#",
+        "#....#5...s.#",
+        "#.s..#678...#",
+        "#############"
+      ]
+    }
+  ]
+}

@@ -12,6 +12,19 @@ npm run check:campaign             # check playability and representative negati
 npm run check:campaign:browser     # re-run through normal entry and native keyboard input in Chrome
 ```
 
+The [campaign evaluation protocol](pilot/experience/campaign-scoring.zh.md) ports all 11 original experience items with unchanged 30/40/30 weights, campaign-specific evidence, and independent `qwen4-max` play and judging. It does not publish a score where evidence is missing.
+
+To evaluate games **authored by OpenCode**, use the [public builder and frozen-artifact workflow](pilot/experience/campaign-opencode.zh.md). Reference and generated submissions are reported separately.
+
+### Released OpenCode implementations
+
+[20 frozen games and their scorecards](releases/opencode-campaigns-v1/README.md). All 20 have a verified 11-item standardized-opportunity total; natural-play totals or evidence intervals are reported separately.
+
+```sh
+npm run play:campaign:release -- G01
+npm run check:campaign:release
+```
+
 ## Play P04 Highline Freight
 
 Install Node.js 22 or newer and Chrome, Chromium, or Edge. Set `CHROME_PATH` if the evaluation browser is installed outside the usual paths.

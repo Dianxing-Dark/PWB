@@ -1,0 +1,181 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G08",
+  "title": "Folded Observatory",
+  "gate": "PASS",
+  "qualificationTarget": "踏进编号板同一回合只传一次，并在唯一同号配对板落地；原地等待不返送，离开后重踩才触发。落点只显示局部；先前见过的地形可记忆但不能借传送揭开未探区域。各翼石标必须逐一踩取，漏标到出口不能清关。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "首屏左侧网格中，带青色光晕的白环调查员是最强视觉焦点，其周围一圈较亮的蓝灰格构成可走廊道，与大片近黑的未揭示区形成明确亮度差，雾缘因此标出了当前探索范围，调查员和首段走廊都能一眼找到。但画面里只有抽象方格与光环，看不到任何观测站意象（穹顶、仪器、星象等），也没有 ◇ 标记或出口等具体探索目标出现在可见区；'观测站''relay survey expedition''Survey all 2 ◇ markers' 的主题与目标全部由标题、图例和底部说明文字承担。符合 2 档：角色与走廊易辨、雾缘划界，但主题和探索焦点主要靠文字。未见远端石标或隐藏连接被提前展示，也未达到 4 档所需的纯视觉强焦点。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "跨翼视觉语法基本一致：F1（Twin wings）与 F2（Three domes）使用同一套深蓝底、方格网格、青色发光圆环代表玩家，右侧图例（You/◇ marker/Numbered relay pad pair/Exit hatch/Observatory wall/Unrevealed space）在两翼完全相同，标题、Sector/Turns/Markers/Status 信息层级和底部提示条位置也保持一致，人物可追。但存在至少一组不易分清的问题：(1) 落点与普通地面——两帧画面中均看不到任何带编号的中继板或 ◇ 标记，图例承诺的『Numbered relay pad pair』在实机上无可见编码，无法验证同号板在不同翼的编号层级；(2) 当前视野与已见记忆——F1/F2 中玩家周围仅有一团柔和光晕，亮格与暗格之间是连续渐变而非明确的状态区分，F3 通关遮罩下残影里出现的淡色圆环（疑似中继板）与墙体灰块亮度接近，淡显记忆和当前可走空间难以一眼分辨。整体达到『各翼大体同一套视觉语法、人和板能追，但落点/普通地面或记忆/视野至少一组不易分清』的 2 档锚点；因缺少编号板实际渲染与记忆态对照，不足以支撑 4 档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0013-sector-two-entry.png",
+        "controlled/0012-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 1,
+      "points": 2.5,
+      "reason": "四帧为同一次尝试（Turns 1→4，Markers 0/2→1/2），回合动作与状态转移本身可读：F1 玩家位于 (row2,col3)，编号踏板「1」在其右下 (row3,col4)，◇ 在 (row4,col3)；F2 执行 D 后玩家下移到 (row3,col3)，视野随之向下扩展、露出下方墙体，反馈仍为「Step taken. Sight radius 2」；F3 再 D 落到 ◇ 格，◇ 消失、Markers 变 1/2、反馈「Wing marker surveyed (1/2)」，并新露出更下一排墙体；F4 执行 U 回到 (row3,col3)，原 ◇ 位置留下空心菱形轮廓，视野回缩，采集状态保留。位移方向、局部显露/回缩与标记状态三者对得上，故不属 0 档。但本项要求的核心——踏板事件链——在连续帧中缺席：四帧里玩家始终停在「1」号踏板的左邻格，从未踏入，画面只出现一个编号踏板，没有配对同号落点，也没有任何跨翼传送帧或跨翼后的落地走位可核对；轨迹日志三条事件均为 player_moved/marker_collected，无 teleport。按「缺传送帧不推断」，不能据静态美术或回合数变化补出折叠质感，只能给 2 档之下的相邻锚点。",
+      "evidence": [
+        "controlled/0002-ordered.png",
+        "controlled/0003-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0007-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 3,
+      "points": 12,
+      "reason": "同入口(格24,turn2)两条合法走法均真实执行且后果可辨：F1/F3显示起点旁可见◇石标与编号1折返板；分支a按D下移(F2)实收本翼石标，计数0/2→1/2、反馈'Wing marker surveyed (1/2)'；分支b按U上移(F4)仅揭雾('Sight radius 2 — walls hide what lies beyond')，仍0/2且把◇留在下方需再折返。这构成'先搜本翼 vs 先探路'的可辨取舍，并有实得石标与额外一步返差的实证，超过2档。但证据只涉及单一编号1板、未展示踩板跨翼传送或两条不同编号连线的对照，也未量化多一次返传代价，故未达4档，定为相邻的3档。",
+      "evidence": [
+        "controlled/0004-choice-a-before.png",
+        "controlled/0006-choice-a-after.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "正常轨迹8回合有清晰分段：R/D进翼、D取标(1/2)、U退回、R踩Relay 1穿梭到对侧、U/U取标(2/2)并收到'All markers found — head to the exit!'、R到出口cleared（F2/F5显示Turns 8、Markers 2/2、Cleared）。偏离轨迹先走右翼取标后在turn6被拒，F4明确给出'Exit sealed: 1 wing marker still unsurveyed. Keep exploring.'并显示1/2与已见区，玩家能知道还缺一个标，故不属0档。但恢复并非短而有目的的补标：证据中唯一恢复手段是RETRY整关重置（turn归0、回到起点F3），随后逐字重放正常8步路线，共15输入；没有展示从出口就地折返、经Relay回旧翼补标的过程。落点编号(两个'1')、已见区与出口反馈只告知缺口数量，未共同指向下一个有效动作，补查主要靠重复走路与记忆重放，符合2档。纯等待阶段：无——所有输入均accepted且推进回合，未见空转或工具等待计入。",
+      "evidence": [
+        "controlled/0012-sector-one-clear.png",
+        "deviation/0002-setback.png",
+        "deviation/0001-before.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "三要素齐全：基线(F1→F2，47输入、clears=1、progress=2)、同入口自主调整(startIdentical=true，36输入)与真实键盘复验(reproduced=true，36输入)。但按同一指标比较并无实质进步：基线在F2已显示Sector 1 Cleared、Markers 2/2(46 turns)，而调整与复验的终态F3/F5仅停在Turns 35、Markers 2/2、Status Surveying，玩家站在出口旁却未进入出口，clears=0、finish=false，即同等取标进度下反而少完成一翼通关。setbacks三次均为1，误返/无效往返未减少；highestSector始终为1，下一翼实测取标无改善。inputs由47降到36只是提前停步(未踩出口、未推进)造成的截断，属过早放弃而非同进度节省，且复验F5与调整F3逐像素一致，说明只是原样重放同一未改进路线，仍重复同样的漏出口问题。故实际覆盖/取标与同进度无效往返均无改善，判0档。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0037-free-clear.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600209 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-p4ty3y/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "816/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-p4ty3y/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 816/10、815/10。",
+      "evidence": [
+        "campaign-qualification-p4ty3y/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 12.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 18,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    50.5,
+    60.5
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "4a490ee6ef73d833e75941d516c5052b94dc76ff0dfa458ed3a3186df51bda40",
+  "evaluatorVersion": "fb8659d36b0345bb04665e08ab9cdac51bdbf488fdf6224ba25cae5f13358f5f",
+  "buildStatus": "delivered",
+  "source": "OpenCode"
+}

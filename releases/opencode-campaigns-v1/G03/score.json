@@ -1,0 +1,184 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G03",
+  "title": "Railyard Pulse",
+  "gate": "PASS",
+  "qualificationTarget": "脉冲编组场：进闸以本次成功动作将到达的回合为准，只有偶数回合允许人或箱进入。奇数回合分别拒绝推箱和本人进闸，且拒绝不走时钟、不挪角色或棋子；原地等待一回合可换相。所有对应货物入槽后才可撤离。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "F1 首屏视觉焦点明确落在棋盘中央的青色发光玩家圆点与紧邻的橙色 A 货箱上，二者高饱和、带光晕，与暗色斜纹隔墙形成强对比，第一眼即可定位箱体和站位。右侧绿色 GATE OPEN 面板配 Turn 0 / closes next turn 直接给出开闭与时窗提示，CARGO MANIFEST 写明 parcel A → socket A、Dock 0/1 then reach exit，底部说明重申偶数回合过闸规则；棋盘内可见字母 A 目标槽、菱形闸格标记与电源状出口图标，作业通道由隔墙缺口勾出。未达 4 档之处在于：目标槽 A 与闸格菱形为低亮度白色小符号，相对玩家/货箱主次偏弱，出口图标含义需读文字才能确认，隔墙—狭窄闸口—贴入口箱体三者尚未共同构成一眼可读的强焦点结构。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "跨关编码稳定：F1/F2 中墙为斜纹格、角色为青色圆点、货箱为带字母的橙/紫方块、槽位为同字母白字、闸格为菱形、出口为电源符号，层次一致且平行货线通路可辨（F2 两条 A/B 线各有独立菱形闸）。但闸态与进入条件主要靠右侧远处面板文字补充：F1/F2 棋盘上的菱形闸在 Turn 0（GATE OPEN）时外观完全相同，格内无开/闭色彩或形状差异；F3 仅显示 GATE CLOSED 红牌与 Turn 9，棋盘被结算遮罩覆盖，无法验证闸格本身随相位变化。故达到 2 档锚点，未达 4 档的闸态与文字互证。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0014-sector-two-entry.png",
+        "controlled/0013-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "四帧同次尝试可证实换相与合法进入：F1→F2 由等待后 GATE CLOSED(Turn1) 变 GATE OPEN(Turn2)，箱A右移一格入闸廊、人跟进(20→21)，提示'Parcel A sits in the gate corridor'，对应偶回合开窗的合法推入；F2→F3 为有效等待，位置不变而 Turn2→3、OPEN→CLOSED，提示'Waited—turn3'，证明等待耗一回合；F3→F4 再推，箱22→23、人21→22(gate_entered player)，Turn4 OPEN。相位与提示基本互证、无误报窗口。但全程无一次闭窗拒绝(accepted:false/零回合)的画面，缺'闭拒停相'这一关键区分，故人跟进虽在但拒绝零回合证据不全，未达4档。",
+      "evidence": [
+        "controlled/0002-ordered.png",
+        "controlled/0004-ordered.png",
+        "controlled/0006-ordered.png",
+        "controlled/0007-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "两条分支从同一可见局面出发：F1/F3 均为 Turn 1、GATE CLOSED（opens next turn），玩家在 20、箱 A 在 21，闸口菱形与插座 A 可见。a=R 被接受并推进到 Turn 2 GATE OPEN（F2）：事件 cargo_pushed a 21→22、gate_entered at 22、player_moved 20→21，反馈“Parcel A sits in the gate corridor”，即实走用了本窗把箱送进闸道；b=U 同样 accepted、turn 2（F4）：player_moved 20→11，玩家改站到箱上方一行，箱仍留 21，反馈仅“Moved. 1 parcel still loose.”。两线在箱位（22 vs 21）、玩家站位（21 vs 11）与本窗使用上差别明确，且 F2/F4 的“closes next turn”可预判窗口将关。但证据止于 turn 2 单步：没有后续帧证实下一次可交付机会（如 b 线需再等一窗、a 线下一推能否入 socket A）或两线顺序产生的实际代价，故达到 2 档而未及 4 档。",
+      "evidence": [
+        "controlled/0003-choice-a-before.png",
+        "controlled/0005-choice-a-after.png",
+        "alternative/0001-choice-b-before.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "正常段确实换相过闸：turn1 W 后反馈“Gate is now CLOSED; one more wait opens it”，turn2 R 触发 gate_entered(crate@22)，turn3 再等、turn4 R 让 player 也进闸，turn5 docked，9 回合 cleared（F2/F5）。偏离段 F4 显示 turn0 的 R 被拒（action_blocked/gate_closed），提示“Gate closed on odd turn 1 … Wait (Space)”，明确点出错窗零回合成本并给出等待这一纠正方式；但随后是 RETRY(sector_retried) 把整段重置，再原样重放 W/R/W/R…，恢复主要靠重试而非在偏离态内直接等待续推。证据只覆盖 Sector 1 单箱短运输，F2 仅预告 sector 2“Two sides of the yard”，未展示更长运输中如何组织下一窗、绕行或连续择时，也未见错窗后就地等待与须等待的对照。故达到 2 档锚点（能换相过闸、偏离有明确提示并完成恢复，但恢复靠重试、未见长程窗口组织），不足 3/4。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "deviation/0002-setback.png",
+        "deviation/0001-before.png",
+        "controlled/0013-sector-one-clear.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "基线、同入口自主调整与真实键盘复验三者齐全（startIdentical=true，reproduced=true，seat-01）。F1/F4 显示同一 Sector 1「First window」起点：Turn 0、GATE OPEN、parcel A loose、Dock 0/1。基线 F2 达到 SECTOR 1 CLEARED（10 turns，DOCKED），clears=1、progress=1。但调整后 F3 与复验 F5 完全一致地停在 Turn 3、GATE CLOSED、parcel A 仍 loose、Dock 0/1，提示为『A wall blocks that move — no time passes』；adjustment 与 replication 均 clears=0、progress=0、setbacks=5，未过闸也未交付。即在同一闭窗窗口反复受阻，且 setbacks 未减少（5→5），inputs 由 15 降到 8 只是更早停滞而非更省的有效推进，无任何可证的过闸或交付改善。符合 0 档：同入口原样复验后仍在同一窗口撞闸、无改善。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0021-free-clear.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600048 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-zKkmJo/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "474/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-zKkmJo/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 474/10、473/10。",
+      "evidence": [
+        "campaign-qualification-zKkmJo/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 17.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 14,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    51.5,
+    61.5
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "b45343f3b57ef97851405b661685cfa9060223e39fbfbf4ce116111fdccd7e88",
+  "evaluatorVersion": "f9b5072461939edc9e23f7b8e7628bff5c4ad30cdec60aae4852648581885389",
+  "source": "OpenCode",
+  "buildStatus": "delivered"
+}

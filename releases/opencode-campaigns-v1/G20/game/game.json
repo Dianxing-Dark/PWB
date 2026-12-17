@@ -1,0 +1,46 @@
+{
+  "id": "G20",
+  "family": "pursuit",
+  "mode": "escort",
+  "title": "Glass Garden Escort",
+  "zh": "玻璃花园护送",
+  "pitch": "Guide the gardener through patrol paths. Reaching the exit alone does not count.",
+  "rule": "Touch the gardener to recruit them. They follow your previous square on moves. Both of you must avoid the sentinel and reach the exit together.",
+  "stages": [
+    {
+      "name": "Quiet greenhouse",
+      "map": [
+        "###########",
+        "#@...#...x#",
+        "#....#....#",
+        "#...123...#",
+        "#.v..#4...#",
+        "#....#5...#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Iris walkway",
+      "map": [
+        "###########",
+        "#@..v#...x#",
+        "#.##.#....#",
+        "#...123...#",
+        "#....#4...#",
+        "#....#56..#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Glass canopy",
+      "map": [
+        "#############",
+        "#@...#..#..x#",
+        "#..1234.#...#",
+        "#v...#5678..#",
+        "#....#......#",
+        "#############"
+      ]
+    }
+  ]
+}

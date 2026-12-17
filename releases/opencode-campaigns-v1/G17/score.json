@@ -1,0 +1,185 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G17",
+  "title": "Clockwork Museum",
+  "gate": "PASS",
+  "qualificationTarget": "正常入口收齐各关菱形遗物并逐关撤离，第三关结局后原页重开第一关。验证一号起步、每个有效移动或等待转移一格、端点无停顿原路折返、撞墙不走时钟。测两种独立接触：走进哨兵当前格时消耗回合并记录落点，但哨兵未移动；踏入当时为空的下一格时哨兵已移动到该格，再判拦截。未收齐遗物时出口拒绝，不结束本次尝试。重试复位玩家、遗物和相位。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "F1 首图中编号轨线清晰可辨：米色格上依次标注 2、3、4、5，形成一条从中央向右下折返的折线；红色哨兵位于『2』格，与左侧青色玩家（白脸圆点）和右上金色出口✦形成明确的敌我/目标对比。画面中部偏左有一枚发光的淡红环格（紧邻哨兵），配合右侧简报『glowing ring marks where it steps next』，把险口焦点直接标出，第一眼即能读出『下一步危险在哪』。青色◇遗物位于左下侧厅、被封的金色出口在右上，两侧空间与中央轨线共同构成可探索方向。未达 4 档之处在于：险口环格颜色偏淡、与米色地面权重接近，需稍加留意才注意到，且出口与侧厅的视觉强调仍较均衡，故给相邻锚点 3。",
+      "evidence": [
+        "pair-safe/0001-first-hall.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "三关可比画面中编码一致：普通地面均为米色格，展墙为深棕格，遗物◇始终为青色菱形（F1/F2各1个、F3两个），出口✦始终为金色格（F1/F2右上、F3同位置），编号轨格统一用浅金底+棕色数字，哨兵所在格红框高亮、下一格发光环标记，跨关无混淆，目标与危险可辨。轨线长度从5（F1）到6（F2）再到8含转角（F3），编号连续可读，转角处4→5→6→7→8仍能顺读。不足在于：所有画面均为Turn 0初始态，角色未覆盖任何编号，无法验证'角色盖住局部编号时可接续路线'这一4档要求；且F1中轨格2旁紧邻的普通地面与轨格底色差异较细微，层次略弱。故给相邻锚点3。",
+      "evidence": [
+        "pair-safe/0001-first-hall.png",
+        "pair-safe/0005-sector-two-goal.png",
+        "pair-safe/0006-sector-three-goal.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "四帧同属 attempt 0、回合 4→7，可逐回合读出哨兵沿编号轨道的推进与端点折返：F1（Turn 4）哨兵在 tile 5、tile 4 带红框预告；F2（Turn 5）玩家下移到 tile 1 原格，哨兵落到 tile 4，tile 3 出现红框；F3（Turn 6）等待后哨兵到 tile 3，tile 2 被红框标为下一格，此时玩家仍在 tile 1 左侧的安全格，目标格 tile 2 未被占且明确是哨兵下一格，可在失败前一帧核对；F4（Turn 7）状态 Caught!，tile 2 变为红色警报格并叠着玩家面孔，弹窗写明哨兵行进到你的新格 tile 2，符合『哨兵移入玩家新落点』而非踏入其当前格。扣分点在于 F4 的失败弹窗遮住了棋盘中部，tile 2/3 一带的落点对照需部分依赖事后提示文字，未能完全在画面上独立复核接触瞬间，故给 3 而非 4。",
+      "evidence": [
+        "pair-bad/0001-turn-4.png",
+        "pair-bad/0002-turn-5.png",
+        "pair-bad/0003-turn-6.png",
+        "pair-bad/0004-turn-7.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 4,
+      "points": 16,
+      "reason": "同一敌我状态（Turn 6，玩家37、哨兵39、遗物未取）下两路真实执行且均被接受。F1/F3显示可见线索：哨兵在编号格2(39)，发光环标出下一格1(38)，提示'heading to tile 2'。b路立即右移跨入空的下一格38，哨兵同回合由39推进到38，双方落点重合触发enemy_contact，F4弹窗'marched onto your new square, tile 2'确认拦截。a路先左移退让到36避开38，哨兵39→38；再下移到47取得遗物(1/1)，此时哨兵38→37已离开危险口，F2显示Relics 1/1、Active。对照用双方落点与逐回合动作说明：直入下一格必被拦截，而退让一拍重新利用巡逻相位即可安全取遗物，构成可归因于择时的取遗物路线，非仅活过一回合，也非只引用胜负。",
+      "evidence": [
+        "pair-safe/0002-same-state-before.png",
+        "pair-bad/0003-turn-6.png",
+        "pair-bad/0004-turn-7.png",
+        "pair-safe/0003-choice-result.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 4,
+      "points": 12,
+      "reason": "两段轨迹齐全且回合账目可核：正常段18次输入=17个有效回合+1次墙阻（turn0→0，'A display wall blocks that way — no time passes.'，F1 起点 Turn 0），偏离段27次输入=首试7回合+RETRY+重试17回合+重试中同样的墙阻。折返被明确识别：turn3→4 哨兵 tile4→5 后反馈由 heading to tile 5 变为 heading to tile 4，turn7→8 到 tile1 后再转 heading to tile 2，玩家据此在 turn5→6 用 W 原地听齿轮（确实耗一回合，F2/F5 Turn 6 'hold still and listen… Sentinel now on tile 3, heading to tile 2'），把哨兵从 tile4 拉回 tile3、让出左侧空档，随后 L(37→36)、D 于 turn8 取遗物（F3 Relics 1/1，'Relic secured (1/1)'），再 U-R-R-R-U-U-R-R-R 连续穿行至 turn17 出口 cleared（F4）。失败点与改选位置清楚：偏离段在同一 Turn 6 局面下选 R 进入 tile2，与哨兵 39→38 同格，F6 'Caught by the sentinel… marched onto your new square, tile 2. Predict its next square, not its current one!'；RETRY 后 attempt1 从 turn0 重来，前六步与墙阻完全照旧，唯一改动就在 turn6→7 把 R 换成 L 避开 tile2，之后与正常段逐回合一致并在 17 回合通关（F7）。可利用阶段=墙阻不耗回合的试探、W 制造的一回合空档及其后的取物与连续右行；纯等待/无推进阶段=两次撞墙输入本身不推进进度，以及失败后 RETRY 把 turn7 之前的 6 个回合全部重跑（重复段落无新信息），这些均按游戏内回合计，未计工具或 API 等待。",
+      "evidence": [
+        "pair-safe/0001-first-hall.png",
+        "pair-safe/0002-same-state-before.png",
+        "pair-safe/0003-choice-result.png",
+        "pair-safe/0004-sector-one-clear.png",
+        "pair-bad/0003-turn-6.png",
+        "pair-bad/0004-turn-7.png",
+        "pair-bad/0005-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "同入口基线、调整与复验齐全（startIdentical=true，seat-01），但可比指标下无更深或更省。基线F2显示Turn44、Relics1/1，已取得遗物并推进到出口侧；而调整与复验的F3/F5仅到Turn9、Relics0/1，progress=0，停在轨道上方未取遗物。虽然setbacks由14降到2、inputs由58降到11，但这是更早停步（过早放弃）所致，并非同等推进下的节省，按规则不算进步。复验reproduced=true只重现了同样的浅层停步，未重现穿险口或取遗物。三要素齐全却无可比进步，故判0。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0037-free-baseline-end.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600168 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-j4HCIB/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "718/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-j4HCIB/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 718/10、718/10。",
+      "evidence": [
+        "campaign-qualification-j4HCIB/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 22.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 28,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    70.5,
+    80.5
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "0a86665cbb9fd1aa2d243af3c7da7243c4ddc074fd3668d79d3ab0b4c7b45eab",
+  "evaluatorVersion": "b1c48dfaea7caac5ed5c9e5234bf1f3caf038d58d4dc1abe29e0d795a972be60",
+  "buildStatus": "delivered",
+  "source": "OpenCode"
+}

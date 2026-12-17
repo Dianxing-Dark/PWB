@@ -1,0 +1,52 @@
+:root{
+  --bg:#0b0e1a;--panel:#141a2e;--line:#2a3352;--ink:#dfe6ff;--dim:#8b96c2;
+  --you:#ffd76a;--echo:#ff5d7a;--mark:#6ee7ff;--refuge:#7dff9e;--exit:#c9a6ff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1200px 700px at 50% -10%,#1a2140 0%,var(--bg) 60%);color:var(--ink);font-family:'Segoe UI',system-ui,sans-serif;min-height:100vh;display:flex;justify-content:center;padding:14px}
+#app{width:1240px;max-width:100%}
+.top{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.brand{display:flex;align-items:center;gap:10px}
+.sigil{color:var(--mark);font-size:26px;text-shadow:0 0 12px var(--mark)}
+h1{font-size:24px;letter-spacing:2px;font-weight:600}
+.sectorbox{display:flex;align-items:center;gap:12px;color:var(--dim);font-size:14px}
+#status-pill{padding:3px 12px;border-radius:999px;font-size:12px;letter-spacing:1px;border:1px solid var(--line)}
+.pill-active{color:var(--mark);border-color:var(--mark)!important}
+.pill-failed{color:var(--echo);border-color:var(--echo)!important}
+.pill-cleared,.pill-complete{color:var(--refuge);border-color:var(--refuge)!important}
+.hud{display:flex;gap:10px;margin:10px 0}
+.stat{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+.stat label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--dim)}
+.stat strong{font-size:17px}
+.stage-wrap{display:flex;gap:14px;align-items:flex-start}
+#board{--size:56px;display:grid;grid-template-columns:repeat(var(--cols),var(--size));grid-template-rows:repeat(var(--rows),var(--size));gap:3px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.cell{width:var(--size);height:var(--size);display:flex;align-items:center;justify-content:center;font-size:26px;border-radius:8px;background:#1b2340;color:var(--dim)}
+.cell.wall{background:#0a0d18;border:1px solid #232b4a;box-shadow:inset 0 0 8px #000}
+.cell.refuge{background:#12301f;color:var(--refuge);text-shadow:0 0 8px var(--refuge)}
+.cell.exit.locked{color:#6b5f8a}
+.cell.exit.open{color:var(--exit);text-shadow:0 0 10px var(--exit)}
+.cell.has-marker{color:var(--mark);text-shadow:0 0 10px var(--mark)}
+.cell.has-echo{background:#3a1220;color:var(--echo);text-shadow:0 0 12px var(--echo);animation:pulse 1.2s infinite}
+.cell.has-player{background:#3a3012;color:var(--you);text-shadow:0 0 12px var(--you);font-weight:700}
+@keyframes pulse{50%{box-shadow:0 0 14px var(--echo)}}
+.side{flex:1;display:flex;flex-direction:column;gap:10px;min-width:300px}
+#goal{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px;color:var(--dim);line-height:1.5}
+#feedback{background:#101731;border:1px solid var(--line);border-left:4px solid var(--mark);border-radius:10px;padding:12px 14px;font-size:15px;min-height:64px;line-height:1.45}
+#feedback[data-code]{border-left-color:var(--echo)}
+.controls{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}
+.row{display:flex;gap:6px}
+.ctl{width:56px;height:40px;font-size:16px;background:#222b4e;color:var(--ink);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.ctl.wide{width:120px;font-size:13px;letter-spacing:1px}
+.ctl:hover{background:#2d3866}
+.meta{display:flex;gap:8px}
+.ghost{flex:1;padding:9px;background:transparent;color:var(--dim);border:1px dashed var(--line);border-radius:8px;cursor:pointer;font-size:13px}
+.ghost:hover{color:var(--ink);border-color:var(--dim)}
+.hidden{display:none}
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--dim)}
+.legend li{display:flex;align-items:center;gap:5px}
+.chip{width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;border-radius:6px;background:#1b2340}
+.chip.you{color:var(--you)}.chip.echo{color:var(--echo)}.chip.mark{color:var(--mark)}.chip.refuge{color:var(--refuge)}.chip.exit{color:var(--exit)}
+.keys{font-size:12px;color:var(--dim)}
+#app[data-status='failed'] #board{filter:saturate(.5) brightness(.8)}
+#app[data-status='cleared'] #board,#app[data-status='complete'] #board{box-shadow:0 0 24px rgba(125,255,158,.25)}
+@media (max-width:1100px){#board{--size:44px}.stage-wrap{flex-wrap:wrap}}

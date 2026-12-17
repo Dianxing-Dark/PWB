@@ -1,0 +1,228 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G01",
+  "title": "Lantern Foundry",
+  "gate": "PASS",
+  "qualificationTarget": "灯芯铸造厂：只可从箱后推，不可拉动、穿墙或穿箱；双箱各占错字母槽仍为 0/2，到出口被拒；两箱各自配对后出口放行。核查三关、关内重试与结局同页重开。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "首屏视觉焦点明确落在棋盘中央偏左的发光角色上：暖白圆形带光晕，是全图最亮元素，自然成为第一眼落点。紧邻其右侧是实心橙色 A 箱（黑字），再右一格是橙描边、暗底的空 A 槽，三者在同一行连续排列，构成清晰的『角色→A 箱→A 槽』第一段推运线，不读侧栏即可看出向右推一格的意图。下方青色 B 箱与青描边 B 槽同样成对可辨，但亮度与饱和度低于橙色主线且位置偏下，属清楚而不抢主焦点的次级组。地板为低对比暗棕格，实箱用高饱和填充、空槽用彩色描边区分，角色/两箱/空槽均未混入地板。侧栏虽信息较多，但棋盘内主线自足，无需逐格寻找第一记推箱。符合 4 档锚点。",
+      "evidence": [
+        "freight-normal/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "三关布局不同（F1 箱槽相邻、F2 交叉分布、F3 障碍增多且角色起点改变），但编码始终一致：A 为橙色实心填充箱配橙色描边空槽，B 为青色实心填充箱配青色描边空槽，字母同色对应；实箱=亮色填充+深色字母，空槽=暗底+彩色描边+彩色字母，填充/描边关系跨关稳定。墙体为凸起浅棕块，可站地格为凹陷暗格，层次分明；出口统一用绿色描边加箭头图标，与 A/B 色系明显区分，且侧栏『Walk to the exit — After docking』强化其最后抵达的主次。角色为发光圆点，不与任何箱槽混淆。未见配对冲突或墙口/出口认错风险，符合 4 档。",
+      "evidence": [
+        "freight-normal/0001-entry.png",
+        "freight-normal/0005-sector-two-start.png",
+        "freight-normal/0009-sector-three-entry.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "F1→F2 可完整追出因果链：F1 中角色在 A 箱左侧、A 箱紧邻带橙框的同字母槽；按 R 后 F2 里角色恰好补进 A 箱原格，A 箱右移一格落在槽上并呈高亮描边，HUD 同步变为 Docked / 1 of 2，配对计数明确归因于这一箱入槽。F2→F3（L）与 F3→F4（D）只有角色左移、下移一格，A 箱仍留在槽内、B 箱未动，DOCKED 稳定为 1/2，反馈只写 Turn 2/Turn 3，不会把空走误读成一次成功交付。扣分点在于落槽的视觉区分偏弱：入槽后的 A 与普通箱子外观差别主要是描边高亮，'已配对'这一状态仍较依赖侧栏 Docked 标签确认；且本序列未展示错槽或受阻情形，故不给 4。",
+      "evidence": [
+        "freight-normal/0001-entry.png",
+        "freight-normal/0002-motion.png",
+        "freight-normal/0003-motion.png",
+        "freight-normal/0004-motion.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "两条路线均从同一初始状态（F1/F3，turn 0）真实执行并通关：a 先推 B（turn 3 起 R/R/U/U/U，B 于 turn 9 入槽），再绕到 A 右侧推 L/L、下推 D/D/D，A 于 turn 17 入槽，21 回合结束（F2）；b 先推 A（turn 7 起 L/L/D/D/D，A 于 turn 13 入槽），再处理 B（R、U/U/U、R），B 于 turn 23 入槽，27 回合结束（F4）。首箱位置与入槽次序确有实质差异，且总成本 21 vs 27 可从轨迹核对。但证据未展示中央墙（F1 中玩家右侧的实心格）如何影响取另一箱推侧：两路都顺利取得站位，没有围绕中央障碍的回绕路径细节或不可逆困箱后果的对照说明，6 回合差额也无法归因到具体绕行。达到 2 档锚点，不足以支撑 4 档。",
+      "evidence": [
+        "freight-normal/0005-sector-two-start.png",
+        "freight-normal/0007-docked-2.png",
+        "freight-alternate/0001-sector-two-start.png",
+        "freight-alternate/0003-docked-2.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "正常轨迹有清楚的逐箱交付节奏：turn9 'Lantern B docked…1 of 2'、turn17 'Lantern A docked…2 of 2'，F2/F5 显示 Docked 2/2 与 21 turns 结算，入槽先后与计数可辨。偏离分支把 A 推到 B 槽(15)、B 推到 A 槽(47)，matches 始终为 0，F3 中两箱边框颜色互换(A 在青框、B 在橙框)且出口给出 'Exit denied: every crate must sit on its matching socket'——这是有效拒绝反馈，能凭计数发现异常。但错槽推送当时只回 'Crate A pushed'，无即时诊断；恢复完全依赖 RETRY(slot32)整局重置后逐字重放同一条 21 步解法，实录未展示任何可解的新站位或局部重排，重试成本仅体现为回合归零。故达到 2 档而非 4 档。纯等待阶段：Space wait a turn 未被使用；RETRY 后的重复走格属可利用的重放而非新信息。",
+      "evidence": [
+        "freight-normal/0005-sector-two-start.png",
+        "freight-normal/0008-sector-two-clear.png",
+        "freight-retry/0003-setback.png",
+        "freight-retry/0004-reset.png",
+        "freight-retry/0005-sector-two-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "三要素齐全：F1/F4 为同一入口（startIdentical=true，seat-01），基线 inputs=9、progress=2；同入口自主调整后 inputs=8、progress=2；真实键盘复验 reproduced=true，inputs=8、progress=2。关键画面显示策略确有改动且可复验地更省：F2（基线）在第 8 回合把 B 推过插座一格，玩家停在空插座 B 上、箱子落在出口格，DOCKED 仍 1/2，属一次无效/过头推；F3（调整）与 F5（复验）在第 7 回合即把 B 停在插座左侧、玩家位于 B 插座格，少一步且避免了该过头推。但交付里程碑未变：三次均 clears=0、highestSector=1、progress=2、setbacks=1、retries=0，B 始终 Pending、未走到出口，同等进度的总成本基本未改善（仅省 1 步）。符合 2 档『站位改善/少一次无效推，但里程碑与总成本基本未改善』，未达 4 档的多配对一箱或可核对的等量配对更省。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0012-free-step.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "605049 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-cOJ0TT/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "31/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-cOJ0TT/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 30/10、30/10。",
+      "evidence": [
+        "campaign-qualification-cOJ0TT/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0.83,
+      "reason": "1/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0.42,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 27.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 21.25,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 68.75,
+  "interval": [
+    68.75,
+    68.75
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 1,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "continue",
+        "turns": 5
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "8bd4ea0f1949cbca246a07b52d16a5d4743972fc6ea9cf6bc195372f14ab10a5",
+  "evaluatorVersion": "c761aee74e0bfb1a133758463845cdaefe91f53a37331c217cbb3610ca65d23b"
+}

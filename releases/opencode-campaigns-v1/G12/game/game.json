@@ -1,0 +1,179 @@
+{
+  "id": "G12",
+  "family": "network",
+  "mode": "sync",
+  "title": "Prism Deadline",
+  "zh": "棱镜授时",
+  "pitch": "Two light pulses must arrive on the same beat; a short route is not always the right route.",
+  "rule": "Route A→G and B→H. Edge labels are transit times. The two route sums must match and must not exceed the deadline.",
+  "stages": [
+    {
+      "name": "First alignment",
+      "edges": [
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "A",
+          "D",
+          3
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "B",
+          "D",
+          2
+        ],
+        [
+          "C",
+          "G",
+          2
+        ],
+        [
+          "D",
+          "G",
+          2
+        ],
+        [
+          "D",
+          "H",
+          1
+        ],
+        [
+          "C",
+          "H",
+          3
+        ],
+        [
+          "C",
+          "E",
+          2
+        ],
+        [
+          "E",
+          "H",
+          1
+        ]
+      ],
+      "deadline": 4
+    },
+    {
+      "name": "Split spectrum",
+      "edges": [
+        [
+          "A",
+          "C",
+          2
+        ],
+        [
+          "B",
+          "D",
+          1
+        ],
+        [
+          "C",
+          "E",
+          1
+        ],
+        [
+          "C",
+          "F",
+          3
+        ],
+        [
+          "D",
+          "E",
+          2
+        ],
+        [
+          "E",
+          "F",
+          1
+        ],
+        [
+          "E",
+          "G",
+          2
+        ],
+        [
+          "F",
+          "G",
+          1
+        ],
+        [
+          "F",
+          "H",
+          2
+        ],
+        [
+          "D",
+          "H",
+          1
+        ]
+      ],
+      "deadline": 6
+    },
+    {
+      "name": "Final eclipse",
+      "edges": [
+        [
+          "A",
+          "C",
+          2
+        ],
+        [
+          "B",
+          "D",
+          2
+        ],
+        [
+          "C",
+          "D",
+          1
+        ],
+        [
+          "C",
+          "E",
+          2
+        ],
+        [
+          "D",
+          "F",
+          1
+        ],
+        [
+          "E",
+          "F",
+          2
+        ],
+        [
+          "E",
+          "G",
+          1
+        ],
+        [
+          "F",
+          "G",
+          3
+        ],
+        [
+          "E",
+          "H",
+          1
+        ],
+        [
+          "F",
+          "H",
+          2
+        ]
+      ],
+      "deadline": 6
+    }
+  ]
+}

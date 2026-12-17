@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beacon Run · Decoy Protocol</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header id="topbar">
+    <div id="brand"><span class="logo">◈</span><h1>Beacon Run</h1><span class="sub">诱饵信标 · decoy protocol</span></div>
+    <div id="sector-chip"><span id="sector-num">Sector 1 / 3</span><strong id="sector-name">Test beacon</strong></div>
+    <div id="status-chip">ACTIVE</div>
+  </header>
+  <main id="layout">
+    <section id="board-wrap">
+      <div id="board" aria-label="game board"></div>
+      <div id="overlay" hidden>
+        <div id="overlay-card">
+          <h2 id="overlay-title"></h2>
+          <p id="overlay-text"></p>
+          <div id="overlay-actions"></div>
+        </div>
+      </div>
+    </section>
+    <aside id="side">
+      <div class="panel" id="goal-panel">
+        <h3>Mission</h3>
+        <p id="pitch">Carry one decoy pulse. At the right moment it jams a much faster echo.</p>
+        <ul id="goals">
+          <li id="goal-markers">◇ Beacons: 0 / 0</li>
+          <li id="goal-exit">Reach exit ✕ with all beacons</li>
+        </ul>
+      </div>
+      <div class="panel" id="res-panel">
+        <h3>Signal kit</h3>
+        <div class="stat-row"><span>Pulses</span><strong id="pulse-count">1</strong></div>
+        <div class="stat-row"><span>Echo jam (future turns)</span><strong id="jam-count">0</strong></div>
+        <div class="stat-row"><span>Turn</span><strong id="turn-count">0</strong></div>
+        <div id="pulse-pips"></div>
+      </div>
+      <div class="panel" id="legend-panel">
+        <h3>Legend</h3>
+        <div class="legend-grid">
+          <span><i class="lg lg-player">◆</i>You</span>
+          <span><i class="lg lg-enemy">◉</i>Echo</span>
+          <span><i class="lg lg-marker">◇</i>Beacon</span>
+          <span><i class="lg lg-refuge">+</i>Pulse cache</span>
+          <span><i class="lg lg-exit">✕</i>Exit</span>
+          <span><i class="lg lg-wall"></i>Wall</span>
+        </div>
+      </div>
+      <div class="panel" id="controls-panel">
+        <h3>Controls</h3>
+        <p class="keys">Arrows / WASD move · Space wait<br>E fire decoy pulse · R retry sector<br>Enter advance after clear</p>
+        <div id="pad">
+          <button class="pad-btn" id="btn-up" data-dir="up" title="Move up">▲</button>
+          <button class="pad-btn" id="btn-left" data-dir="left" title="Move left">◀</button>
+          <button class="pad-btn" id="btn-wait" data-act="wait" title="Wait (Space)">●</button>
+          <button class="pad-btn" id="btn-right" data-dir="right" title="Move right">▶</button>
+          <button class="pad-btn" id="btn-down" data-dir="down" title="Move down">▼</button>
+          <button class="pad-btn wide" id="btn-pulse" data-act="pulse" title="Fire pulse (E)">E · PULSE</button>
+          <button class="pad-btn wide" id="btn-retry" data-act="retry" title="Retry sector (R)">R · RETRY</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer id="feedback-bar">
+    <div id="feedback" role="status">Collect every ◇ beacon, then reach the exit. The echo hunts you each turn — E jams it for four turns.</div>
+  </footer>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

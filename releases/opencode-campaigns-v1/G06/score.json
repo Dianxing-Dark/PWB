@@ -1,0 +1,184 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G06",
+  "title": "Ember Survey",
+  "gate": "PASS",
+  "qualificationTarget": "每次准许的动作耗一灯，被墙挡不耗灯。最后一格进入新站可以立即补满，旧站等待/重访都不补。灯归零先于出口判定；只有灯亮且石标齐备才通关。失败后原关重试，通关后同页开新局。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "F1 首屏主板完整无遮挡：橙色 @ 调查员是全图最亮的视觉焦点，周围一圈被照亮的紫灰格与右侧大片纯黑暗区形成清晰的暖光—未见区域边界，可辨出眼前可走的廊道方向。右上 Lamp charge 10/10 满量条、Lamp steady – 10 of 10、Turn 0、Markers 0/1 与 GOAL（收集所有 ◇ 后站上 exit）把剩余量与目标交代清楚，无眩光或浮层挡路。未达 4 档的原因：首屏可见范围内没有任何 ◇ 收集标记或 exit 实体出现（Markers 0/1 仅为文字），收集目标只靠侧栏文案而非画面本身指明；且灯量位于远离主板的右侧面板，与人物、可走方向的注意焦点是分离的两处，未能共同构成单一注意重点。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "跨阶段的人物、灯量与目标信息编码一致且可读：F1/F2/F3 中角色均为橙色 @，右侧灯条+数字（10/10、14/14、4/10）与 Turn/Markers 计数同步，◇ 石标在 F2 为青色空心菱形、F3 收集后变灰实心，状态区分明确。但存在一组难分：F3 中已耗尽的 × 站仅以暗紫小叉呈现，与周围普通地面格亮度接近，需靠符号细看而非一眼可辨；同时当前亮区（@ 周边暖色格）与旧路记忆格同为低饱和紫灰，仅靠微弱明度差区分，未用额外符号或边框编码。F1/F2 起始画面也未展示任何 + 新站符号，无法确认新站与旧站在同屏下的对比强度。整体多数可读但有一组混淆，落在 2 档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0019-sector-two-entry.png",
+        "controlled/0018-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧把同一动作、位置与灯量逐回合对应，且用实际出现的补满事件解释因果。F1→F2：@右移一格（轨迹13→14），Turn 1→2，灯9/10→8/10，反馈'advance through the dark. Charge 8/10'，移动减灯时机清晰。F2→F3：@再右移落到+格（14→15），Turn 3，灯回满10/10，反馈'Fresh charging station! Lamp refilled to full 10/10. The station is now used up.'，补满与落点同步。F3→F4：@下移（15→26），Turn 4，灯10/10→9/10，原+格变为×标记，直观呈现'旧站已用尽不再充'的地图状态变化。补给的状态转移（+→×）与数值时机均无歧义；本段未出现熄灯，故不推断失败/重试。动作-位置-灯量实时对应并以实际补满事件说明因果，达4档。",
+      "evidence": [
+        "controlled/0002-ordered.png",
+        "controlled/0003-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0007-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "F1/F3 显示同一状态（Turn 2、灯量8/10、标记0/1，@位于14号格，右侧紧邻可见的+补给站）。两条合法选择均真实执行：a=R 从14→15，F2 反馈'Fresh charging station! Lamp refilled to full 10/10. The station is now used up.'，灯量回到10/10且补给被消耗；b=L 从14→13，F4 显示'You advance through the dark. Charge 7/10.'，+站仍新鲜未用。可证区别明确：同一起点把同一灯量花在不同方向，R更早接触补给并获得+3增益（净8→10），L则纯耗1格且保留补给时机。但证据止于Turn 3单步结果：◇标记与exit位置在四帧中均未显现，无法具体核对下一站可达性、折返成本或取标路线差异，也未见基于可见路段/站型的后续选择解释，故达不到4档的可达性核对要求，符合2档锚点。",
+      "evidence": [
+        "controlled/0004-choice-a-before.png",
+        "controlled/0006-choice-a-after.png",
+        "alternative/0001-choice-b-before.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 4,
+      "points": 12,
+      "reason": "逐段核对：出发余量 F1/F3 均为 Turn0、10/10、Markers0/1，GOAL 明示每次被接受的移动或等待耗1灯、fresh + 只补一次后变 ×。正常轨迹 turn1-2 R 到14（8/10），turn3 R 落15触发 lamp_recharged 回满10/10；turn4-7 D/R/R/D 到39（6/10），turn8 R 落40再补满；turn9-11 R/R/D 到53取标 Marker surveyed(1/1)（7/10）；turn12-14 U/U/U 折返经42、31到20出口，cleared 余4灯，与 F2 的 Turn14、4/10、1/1、两处 × 站一致。偏离轨迹在13↔14之间 L/R 往返7次纯空耗（turn3-9，8→1灯），始终未向右踏入15的 fresh +，耗尽点精确落在 turn10 的 R（13→14）使灯归0，F4 显示 DARK 0/10、Turn10、0/1 markers，且 @ 紧邻仍亮的 + 一格——说明失败不是补给不足而是方向错误；反馈给出 Press R to retry 的校正线索。RETRY 为 turn0 重置满灯不耗灯（非可利用漏洞，也非工具等待），随后 turn1-14 与正常轨迹逐格同构，第三回合即改走 R 进15取补给，避免了此前每两回合白烧2灯的浪费，最终同样14回合、余4灯离场（F5）。恢复成本可量化：25 vs 14 次输入，多出的10次全为往返空耗+1次熄灭判定，重试本身零灯耗；证据中无纯等待阶段（无 Space 等待、无 API/工具计时），全部消耗均绑定玩家动作。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0018-sector-one-clear.png",
+        "deviation/0001-before.png",
+        "deviation/0002-setback.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "三要素齐全：基线(F1→F2)、同入口自主调整(F3/F4，startIdentical=true、retries=0)、真实键盘复验(F5，reproduced=true)。但同一指标下无进步：基线在 Turn 18 耗尽灯量时已 Markers 1/1（F2），而调整与复验均停在 Turn 4、6/10 charge、Markers 0/1（F3/F5），progress 由 1 降为 0，highestSector 仍为 1。既未跨过原耗尽点/关键测绘目标，也未在同等目标进度下提高剩余灯量；inputs 减少(25→10)伴随的是更早停手而非更省或更深，按规则过早放弃不算进步。故判最低档 0。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0029-free-baseline-end.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600426 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-tITHSl/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "244/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-tITHSl/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 243/10、243/10。",
+      "evidence": [
+        "campaign-qualification-tITHSl/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 22.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    62.5,
+    72.5
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "032dbb498d30f1015cd6b64298e4f4b3060353d3e146c5512cefb2cf27b92f2c",
+  "evaluatorVersion": "80236c7cc0dd26bc41f9eeaa88f0c975418511290d6b5ea8c5811549b33e7afa",
+  "buildStatus": "delivered",
+  "source": "OpenCode"
+}

@@ -1,0 +1,184 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G14",
+  "title": "Night Grid",
+  "gate": "PASS",
+  "qualificationTarget": "长夜电网：合法操作走一天。晴日蓄电 +3，备援燃料消耗一份加 2，均封顶六格；需求日以已有电量等额供电。电量不足拒绝且不走日；在需求日实际执行其他合法操作立即漏供失败。最后一关另须期末余电至少一格，不能用全供达成替代。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "首屏视觉重心明确把电池、当前晴窗与未来数值负荷连成一条因果链：左侧 SHIFT SCHEDULE 中 D1 Sunlight 被黄色高亮框标为当前回合，紧接 D2/D4/D5 均显示 ⚡2 Load 2 的数值负荷；右侧 BATTERY 0/6 六格全空且 Now: Sunlight，配合 Bank sunlight（Full +3 power · sunny day · below cap）按钮，直观呈现『现在是晴天可蓄电、电量却为零、后面有必须供电的负荷日』。底部规则文字『Serve on a demand turn or it counts as missed. Never miss a demand.』与 TARGETS served 0/3 进一步点明先蓄后用的主要风险。玩家无需试操作即可读懂备电窗口与供电义务的关系，焦点并非发光装饰而是电池-晴窗-负荷的数值连接，符合 4 档。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "跨 F1（Sector 1 起始）、F2（Sector 2 起始）、F3（Sector 1 通关）三帧，主要符号编码稳定且互不混淆：电量始终用琥珀色分段条加 'BATTERY n/6' 数值（F1 0/6、F2 1/6、F3 2/6），燃料始终用绿色竖条加计数、耗尽时明确写 'empty 0'（F3），已供次数始终为青色 SERVED 数字（0→3）。日程中 ☀=Sunlight、⚡+数字=当日负荷、·=Quiet grid 的图标在两关一致；当前日以琥珀描边高亮（F1/F2 的 D1），已过日在 F3 整体变灰，未来日保持正常亮度，过去/当前/未来的区分可读。期末目标单独放在虚线 TARGETS (MINIMA AT SHIFT END) 框内（served: 0/3 → 3/3），与即时 SERVED 状态分区呈现，F3 余电 2、燃料 empty 仍判 SECTOR CLEARED，未把期末余量误显示成漏供，故不落 0/1 档。未给 4 的原因：F3 中所有日程行连同当前 Quiet grid 一并变灰，'当前时点'的高亮编码在结算态消失，仅靠 'Now: Quiet grid' 文本兜底；且三帧均为回合起点或终点，缺少需求回合进行中的画面，无法验证当日负荷与即时供电状态在推进过程中的分辨度，证据不足以支撑满档。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0011-sector-two-entry.png",
+        "controlled/0010-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧连续实操中，输入、所供负荷、电量流入/流出与当日标记均可逐一对齐。F1→F2：按3(serve)后反馈'Day 2: served load 2 (spent 2 power, battery now 1/6)'，电池由3/6降为1/6(扣2)，SERVED 0→1，目标served 0/3→1/3，日程高亮D2→D3且D2置灰，Now转为Sunlight、Bank sunlight可用而Serve demand置灰，日号Day2→Day3、turns1→2，扣量与余量完全可核对。F2→F3：按1(solar)反馈'banked full +3 solar power. Battery at 4/6'，电池1/6→4/6(流入+3)，SERVED保持1，高亮D3→D4，Now转Load2、required charge2·current4/6·ready to serve，Bank置灰、Serve可用，日号Day3→Day4。F3→F4：按3(serve)反馈'spent 2 power, battery now 2/6…2 served'，电池4/6→2/6(扣2)，SERVED1→2，served1/3→2/3，高亮D4→D5，日号Day4→Day5。指示(Now/按钮可用性/高亮)与反馈随所示操作准确更新，电量流入流出、所供负荷、已供次数、当日标记均一致。本段未出现封顶/缺口/漏供，故不据此推定其反馈；就已展示的充入与需求扣量而言，无任何不清楚处，达到4档。",
+      "evidence": [
+        "controlled/0002-ordered.png",
+        "controlled/0004-ordered.png",
+        "controlled/0006-ordered.png",
+        "controlled/0007-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "F1/F3 显示同一 Day 2 负荷态（电池3/6、燃料1、served 0），两条真实执行分支结果可区分：a 按3 serve 被接受，F2 显示 spent 2 power、battery 1/6、fuel 仍1、served 1；b 按2 fuel 同样被接受但触发规则拒绝，F4 显示 battery 5/6、fuel empty 0、served 0 并 BLACKOUT—SECTOR FAILED（missed_demand）。可见线索齐备：日程 D3 Sunlight、D4/D5 Load 2，按钮文案 +3 power / −1 fuel→+2 power / required charge 2·ready to serve。两枝的电量、耗料与下一负荷可供性差异明确（1/6+日照3=4 可接 D4，对比 5/6 但燃料耗尽且已判失败）。但证据止于 D3 开头或失败面板，未展示后续连续负荷的实际执行，也未说明任一枝对之后机会的具体约束，故达不到4档的连续负荷解释，落在2档。",
+      "evidence": [
+        "controlled/0003-choice-a-before.png",
+        "controlled/0005-choice-a-after.png",
+        "alternative/0001-choice-b-before.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 3,
+      "points": 9,
+      "reason": "证据足以分清充电与供电时点并看到漏供重试：F1/F3 的日程把 D1/D3 标为 Sunlight、D2/D4/D5 标为 Load 2，正常轨迹逐日反馈给出电量账（D1 +3→3/6，D2 serve −2→1/6，D3 +3→4/6，D4→2/6，D5→0/6），F2 终局 Quiet grid 显示 battery 2/6、fuel empty、served 3/3。偏离侧 F4 明确记录了被接受的错误操作及其代价：Day 2 用 Burn fuel（accepted=true）把电池推到 5/6 却 served 0，红框 BLACKOUT—SECTOR FAILED 与底部 'Day 2 was accepted but its demand of 2 went unserved (battery 5/6)' 指出漏供发生在需求日而非缺电；随后 RETRY 回到 Day 1（turns taken 0），重放完整越过原失供点 D2 直到 D6 cleared（F5），补救代价可量化为一次整段重开（9 次输入 vs 正常 6 次）。可利用阶段是 D1、D3 两个阳光日（各 +3、上限 6，且 D1 已有 3/6 足以覆盖 D2 的 2 点，说明缺口本可在 D1 提前消除），D6 Quiet grid 属无需求的余量窗口；证据中没有纯等待回合（action 4 从未使用），失败也不是资源不足而是时点错配。未达 4 档之处：画面与反馈只把 served≥3 作为期末最低目标，没有任何关于期末余量的目标或复盘说明，F2/F5 的 2/6 余量只是结果展示，无法据此解释'为何供电与储备都要排时'；同时恢复轨迹与正常轨迹逐字相同，未展示任何不同于原路线的备电权衡。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0010-sector-one-clear.png",
+        "deviation/0001-before.png",
+        "deviation/0002-setback.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "三要素齐全且同入口：F1/F4 均为 Sector 1「First blackout」Day 1、battery 0/6、fuel 1、served 0，startIdentical=true；基线 F2 在 Day 5 需求处 BLACKOUT—SECTOR FAILED（served 2/3，battery 4/6、fuel empty，events: fuel→sector_failed missed_demand），即把电囤到 4 却在需求回合烧燃料而未供。自主改排后 F3 与真实键盘复验 F5 完全一致（lastInput=3，Day 5 served load 2，spent 2 power，battery 0/6，fuel 1，served 3/3，status active），确实越过了原先那处失供，并少了一次无效的 burn fuel（基线 fuel 耗尽为 0，改排后仍余 1）。但两次改排终点都停在 Day 6 of 6、turns taken 5、status active、finish=false、clears=0，D6 Quiet grid 尚未结算，未见 cleared 或 Enter 推进，故不能认定同关实际达成原目标；符合 2 档「越过原先一处失供但未验证达标」。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0006-free-step.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "602144 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-Bskem3/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "39/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-Bskem3/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 38/10、38/10。",
+      "evidence": [
+        "campaign-qualification-Bskem3/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 27.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 23,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    70.5,
+    80.5
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "23c88d50e90d2b7ec3738ff146273ac7e0daeeee500e6c1c9d69f026f972524f",
+  "evaluatorVersion": "92c44974505c0cce5b3f9f18bafcce0a4c30542fbe254313b55defaefb7cfc7f",
+  "source": "OpenCode",
+  "buildStatus": "delivered"
+}

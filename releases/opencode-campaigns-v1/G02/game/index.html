@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glacier Dispatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="topbar">
+    <div class="brand"><span class="flake">&#10052;</span><h1>Glacier Dispatch</h1><span class="zh">冰港调运</span></div>
+    <div class="sectorline"><span id="sector-label">Sector 1 / 3 — Blue lane</span></div>
+  </header>
+  <main class="layout">
+    <section class="boardwrap">
+      <div id="board" aria-label="quay grid"></div>
+      <div id="overlay" hidden><div id="overlay-card"><h2 id="overlay-title"></h2><p id="overlay-text"></p><button id="overlay-btn" type="button"></button></div></div>
+    </section>
+    <aside class="panel">
+      <div class="statrow">
+        <div class="stat"><span class="k">Turn</span><span id="turn-val" class="v">0</span></div>
+        <div class="stat"><span class="k">Cargo docked</span><span id="cargo-val" class="v">0 / 1</span></div>
+        <div class="stat"><span class="k">Status</span><span id="status-val" class="v">Active</span></div>
+      </div>
+      <div id="goalbox"><strong>Goal:</strong> slide every crate onto its matching socket (a→A, b→B), then walk to the exit <span class="exitglyph">x</span>. Crates pushed onto ice keep sliding until blocked or off the ice.</div>
+      <div id="feedback" role="status">Ready. Push the crate right onto the ice lane and let it glide to its socket.</div>
+      <div class="controls">
+        <h3>Controls</h3>
+        <ul>
+          <li><b>Arrows / WASD</b> — move &amp; push</li>
+          <li><b>Space</b> — wait a turn</li>
+          <li><b>R</b> — retry this sector</li>
+          <li><b>Enter</b> — next sector / rematch after clear</li>
+        </ul>
+        <div class="pad">
+          <button data-dir="up" type="button">&#9650;</button>
+          <div class="padmid">
+            <button data-dir="left" type="button">&#9664;</button>
+            <button data-act="wait" type="button">Wait</button>
+            <button data-dir="right" type="button">&#9654;</button>
+          </div>
+          <button data-dir="down" type="button">&#9660;</button>
+        </div>
+        <div class="btnrow">
+          <button id="retry-btn" type="button">Retry sector (R)</button>
+          <button id="advance-btn" type="button" disabled>Next sector (Enter)</button>
+        </div>
+      </div>
+      <div class="legend">
+        <span><i class="sw player"></i>You</span>
+        <span><i class="sw crate"></i>Crate</span>
+        <span><i class="sw socket"></i>Socket</span>
+        <span><i class="sw ice"></i>Ice</span>
+        <span><i class="sw wall"></i>Wall</span>
+        <span><i class="sw exit"></i>Exit</span>
+      </div>
+    </aside>
+  </main>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

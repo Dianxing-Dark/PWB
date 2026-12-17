@@ -1,0 +1,44 @@
+{
+  "id": "G07",
+  "family": "survey",
+  "mode": "tide",
+  "title": "Tidal Causeway",
+  "zh": "潮汐测线",
+  "pitch": "The fords disappear under water. A turn spent on flooded ground costs the attempt.",
+  "rule": "The tide is low on turns whose remainder modulo four is 0 or 1. Enter ~ only at low tide; get off before it floods. Survey ◇ and exit.",
+  "stages": [
+    {
+      "name": "Moon ford",
+      "map": [
+        "###########",
+        "#@..#....x#",
+        "#...~.....#",
+        "#...#.#s..#",
+        "#s..#.....#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Two sandbars",
+      "map": [
+        "###########",
+        "#@..#..#..#",
+        "#.s.~..~.x#",
+        "#...#..#..#",
+        "#...#s.#..#",
+        "###########"
+      ]
+    },
+    {
+      "name": "North spit",
+      "map": [
+        "#############",
+        "#@..#...#..x#",
+        "#...~.s.#...#",
+        "#.s.#...~...#",
+        "#...#..s#...#",
+        "#############"
+      ]
+    }
+  ]
+}

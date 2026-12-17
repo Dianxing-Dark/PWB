@@ -1,0 +1,183 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G02",
+  "title": "Glacier Dispatch",
+  "gate": "PASS",
+  "qualificationTarget": "冰港调运：箱进冰道沿推向同回合滑到第一格非冰面，或停在障碍前最后一个空冰格；人只进原箱格。对照空道、箱挡与错落点，未配齐出口拒绝；核查三关、重试与结局同页重开。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "F1 第三行形成一条清晰的水平视线：蓝色角色 → 橙色货箱A → 两格亮白冰带 → 橙框槽位A，起推点与预期落点一眼可连；浅冰的高亮斜纹材质与深蓝地板、橙色货箱/槽位、绿色EXIT区分明确，边界未被遮挡。未给4是因为一道宽大的白色光带斜穿棋盘右侧并延伸到下方大片空区，加上右侧较大的说明/控制面板，分散了对核心调运视线的聚焦，属于3档（接近4但被光效与面板削弱）。",
+      "evidence": [
+        "freight-normal/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "三关编码基本统一：冰面始终为亮白斜纹格（F1两格直道、F2两条横带、F3断开的竖段与孤立单格），普通地面为深蓝圆角格，槽为橙框+字母（A/B），箱为实心色块+同字母，出口为绿框EXIT，图例在F1–F3保持一致。多箱的F2/F3中A橙、B红分色且字母对应槽位，冰段终点（如F2上排冰止于B槽下方、F3竖冰止于A箱上方）仍可读出，未见0档的冲突编码。未给4的原因：整屏斜向亮带叠加在棋盘上，F1右侧、F2右列、F3中右列的普通地面被照得发白，与真正的冰格亮度接近，需靠斜纹而非底色区分；图例中Wall色样与地面色几乎相同，而画面里并无明显独立墙体格，'墙口/阻挡'这一层含义读不清；F3中B箱贴冰、A箱夹在冰与槽之间的站位虽可辨，但亮带经过处格界对比下降，落点判读略受干扰。整体高于2档锚点但未完全达到4档的'同一套含义且明确可读'。",
+      "evidence": [
+        "freight-normal/0001-entry.png",
+        "freight-normal/0005-sector-two-start.png",
+        "freight-normal/0009-sector-three-entry.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "同一次尝试的连续四帧把一次按键的两段位移明确分离：F1(TURN 0)角色在A箱左侧、A箱紧邻两格冰带、右侧为橙框A槽；F2(TURN 1)角色恰好补进原箱格，A箱已越过整条冰带落在A槽上并出现绿色入槽描边，HUD由0/1变1/1，反馈写明‘slides 3 tiles across the ice. Docked on its socket!’。停点与原因可直接从画面验证：落点正是匹配槽且其右一格为普通地块（离冰），故长滑在此终止而非继续或掉出，入槽状态由绿框+计数双重确认。F3、F4显示后续两次单格右移（角色逐格踏上冰面、停在已入槽箱左侧，箱子不再移动），进一步印证多格滑行与单格补位属于不同动作而非同一像素变化。",
+      "evidence": [
+        "freight-normal/0001-entry.png",
+        "freight-normal/0002-motion.png",
+        "freight-normal/0003-motion.png",
+        "freight-normal/0004-motion.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "两条路线均从 F1/F3 的同一初始状态真实执行：路线 a 先推 A 入槽，再向上把 B 顶出冰带（F2 中 B 停在非冰格并逐格右推入槽，最终 cleared）；路线 b 直接向右推 B，B 滑过整条长冰带停在冰带右端外的非冰格（F4，'slides 5 tiles'，0/2）。两条实做路线的 B 停点确实不同且均为有效推箱结果，超过 0 档。但证据只展示了停点差异本身：没有任何画面或反馈把 F4 的停点与玩家还能到达的推侧联系起来（例如能否绕到 B 右侧回推、槽在上方而下方/侧方是否可站位），也未核对墙与槽位置来解释为何路线 b 后续无法像路线 a 那样转运入槽。b 路线在第一次推后即终止，未展示后续可达性验证，故达不到 3/4 档要求的'停点—可推侧—后果'链条，判 2 档。",
+      "evidence": [
+        "freight-normal/0005-sector-two-start.png",
+        "freight-normal/0007-docked-2.png",
+        "freight-alternate/0001-sector-two-start.png",
+        "freight-alternate/0002-east-wall-landing.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "证据能区分取位、长滑与续推：正常轨迹 slot9 的 R 让 A 箱滑过冰面并落座（'slides 3 tiles…Docked on its socket!'，F1→F2），slot11–17 对 B 箱逐格'shoved one tile'直至 Docked，随后 L×5 走到 EXIT 通关（F2）。偏离轨迹 slot11 把 B 箱右推滑 5 格到 28,43，slot16 再推时仅得到泛化提示'The crate is blocked ahead — it cannot be pushed there.'（F3），回合停在 7、0/2。该反馈只说前方被挡，未说明箱子已贴无回推侧的墙、是否仍可取位或必须重来；玩家无法据此判断能否脱困，只能整关 RETRY（F4 回到 turn0）。重试成本虽可由 14 vs 23 输入看出，但'为什么必须重来'不清楚，且偏离后是整关重开而非换侧续推救回，故落在 2 档。可利用阶段为取位与续推，纯等待/无效阶段为偏离后的反复右移与最终整关重试。",
+      "evidence": [
+        "freight-normal/0005-sector-two-start.png",
+        "freight-normal/0008-sector-two-clear.png",
+        "freight-retry/0002-setback.png",
+        "freight-retry/0003-reset.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 4,
+      "points": 12,
+      "reason": "基线、同入口自主调整与真实键盘复验三者齐全（startIdentical=true，reproduced=true，seat-01）。F1/F4 显示同一初始布局：玩家位于 A 箱左侧、两格冰面通向右侧 A 插座。基线 inputs=15、setbacks=14、clears=0；调整后 inputs=8、setbacks=3，且 F2 在 TURN 1 即 CARGO DOCKED 1/1，A 箱一次右推滑过冰面准确落入匹配插座（绿框），随后 F3/F5 在 TURN 5 绕到箱体上方继续向出口移动，复验帧与调整帧完全一致。同等进度（progress=1、sector 1）下操作数由 15 降到 8、无效/回头动作由 14 降到 3，属于以更少滑错与回绕实现同等交付，且落点正确、由键盘原样复现，非演示成绩。未见额外提示或换入口迹象。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0037-free-baseline-end.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "601493 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-RHO1xh/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "414/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-RHO1xh/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 414/10、414/10。",
+      "evidence": [
+        "campaign-qualification-RHO1xh/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 25,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 26,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    71,
+    81
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "834407e4d4815a36f9b17ebf25606fb4319097b25161d06e7c4d75e75940a535",
+  "evaluatorVersion": "c761aee74e0bfb1a133758463845cdaefe91f53a37331c217cbb3610ca65d23b",
+  "source": "OpenCode",
+  "buildStatus": "delivered"
+}

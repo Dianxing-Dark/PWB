@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four Winds Orchard · 四风果园</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="masthead">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">🍎</span>
+      <div>
+        <h1>Four Winds Orchard <span class="zh">四风果园</span></h1>
+        <p class="pitch">Pick in bad weather if needed, but use scarce sunshine to preserve your harvest.</p>
+      </div>
+    </div>
+    <div class="sectorbox">
+      <span id="sector-label">Sector 1 / 3</span>
+      <strong id="stage-name">Early picking</strong>
+      <span id="day-label">Day 1 of 6</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="leftcol">
+      <div class="panel forecast-panel">
+        <h2>Forecast &amp; schedule</h2>
+        <ol id="schedule" class="schedule"></ol>
+      </div>
+      <div class="panel today-panel">
+        <h2>Today</h2>
+        <div id="today-card" class="today-card"></div>
+      </div>
+      <div class="panel goal-panel">
+        <h2>Goal</h2>
+        <div id="goal-line" class="goal-line"></div>
+        <div class="meter"><div id="goal-fill"></div></div>
+      </div>
+    </section>
+
+    <section class="rightcol">
+      <div class="panel stock-panel">
+        <h2>Pantry</h2>
+        <div id="stocks" class="stocks"></div>
+      </div>
+      <div class="panel actions-panel">
+        <h2>Actions <span class="hint">keys 1–4</span></h2>
+        <div id="actions" class="actions"></div>
+      </div>
+      <div id="feedback" role="status" aria-live="polite">Welcome to the orchard. Day 1 is rainy — pick fruit with key 1, and save sunshine for drying.</div>
+      <div class="panel controls-panel">
+        <span><kbd>1</kbd> Pick</span>
+        <span><kbd>2</kbd> Dry (sun)</span>
+        <span><kbd>3</kbd> Jar</span>
+        <span><kbd>4</kbd> Pass</span>
+        <span><kbd>R</kbd> Retry sector</span>
+        <span><kbd>Enter</kbd> Advance / replay</span>
+      </div>
+    </section>
+  </main>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <h2 id="overlay-title"></h2>
+      <p id="overlay-text"></p>
+      <div id="overlay-buttons" class="overlay-buttons"></div>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

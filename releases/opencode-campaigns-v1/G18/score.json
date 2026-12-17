@@ -1,0 +1,186 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G18",
+  "title": "Maze of Echoes",
+  "gate": "PASS",
+  "qualificationTarget": "正常入口收齐标记后撤离三关，终局后在原页重开第一关。验证墙阻不走回合，普通地面只在偶数有效回合追近；偶数回合玩家在庇护时追踪者不动，场外追逐也不得经庇护。分别验证偶数离格时追上、奇数离格时不追及下一偶数在场外恢复追击；直接踏进当前敌格仍接触失败。出口漏标需拒绝而不结束，重试需复位双方、标记与奇偶。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "首图焦点明确：红色发光回声（右侧）与金色 @ 角色（左上）在暗色棋盘上形成最强对比，危险与自身一眼可辨；绿色 + 庇护点、青色 ◇ 标记和灰色 ⊗ 出口以不同色相区分，底部图例进一步消歧。走廊以亮蓝格与近黑墙格衬出可走区域，从角色经中部通道到下方庇护再到右侧回声/出口存在可读的险—安全动线。未达 4 档之处：两个庇护点与两个标记的视觉权重相近，威胁方向主要靠 HUD 文字（resting this turn / even turns）而非画面明暗或图形引导，动线的'可探索张力'仍偏静态陈列。",
+      "evidence": [
+        "pair-safe/0001-first-hall.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "三关编码高度一致：F1/F2/F3 中庇护均为绿底+号、标记为青色◇、回声为红色发光圆点、出口为紫色⊗，玩家为金色@，且底部图例与 HUD（MARKERS ◇、ECHO、REFUGE +）逐关对应；F2 双庇护布局与 F3 多岔布局仍沿用同一形色体系，跨关可直接沿用，无混淆。墙格（近黑）与通路（深蓝）有区分，但对比偏弱，主路/分岔的视觉层次不够鲜明，路口找路主要靠逐格辨认而非结构引导；三帧均为 TURN 0，未展示角色占据庇护格时的安全状态可辨性，故不给满档 4。",
+      "evidence": [
+        "pair-safe/0001-first-hall.png",
+        "pair-safe/0008-sector-two-goal.png",
+        "pair-safe/0009-sector-three-goal.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧可逐回合核对三个阶段，且停步原因由实体落点与可读状态双重区分，不只靠计数。F1→F2（W，turn11→12）：@ 停在绿色 + 格（player17），REFUGE 显示 'you are sheltered'，ECHO 由 'moves next turn' 变为 'resting this turn'，红 e 仍在原格（enemy29）——偶数留庇护敌不动。F2→F3（R，turn12→13）：@ 右移一格离开 +（player18），+ 留在左邻格，REFUGE 变 'safe ground'，ECHO 回到 'moves next turn'，但 e 仍停在原格（enemy29）——奇数离格敌仍不动，画面以 @ 已不在 + 上、e 未动明确呈现。F3→F4（R，turn13→14）：@ 再右移（player19），e 从下方跳到 @ 左侧紧邻格（enemy29→18），ECHO 'resting this turn'——下一偶数场外敌恢复逼近，落点变化清晰可见。两种停步（庇护 vs 奇数空档）既可由 @ 相对 + 的位置、也可由 REFUGE/ECHO 文案区别，满足 4 档全部要求。",
+      "evidence": [
+        "pair-safe/0002-turn-11.png",
+        "pair-safe/0003-turn-12.png",
+        "pair-safe/0004-turn-13.png",
+        "pair-safe/0005-turn-14.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 4,
+      "points": 16,
+      "reason": "两路从完全相同的状态出发（F1/F3：回合11、玩家17庇护格、回声29、0/2标记，HUD明示'moves next turn'与'you are sheltered'）。b路立即离格：R使17→18，偶数回合12回声29→18同格接触，F4显示FAILED、'The echo caught you on turn 12'，为真实执行后的规则拒绝而非未执行输入。a路多等一回合：W在庇护内把相位翻到13（回声不动），再R于奇数回合13离格到18而回声停29；随后偶数14回声只追到18（玩家已19），D/D/D沿19→30→41→52下行，偶数16回声仅18→19保持间距，奇数17回声休息，L在偶数18落到51取得标记（F2：1/2、'resting this turn'、回声30与玩家隔行）。证据完整展示了同一庇护、敌位、相位下'立即离格偶数被追死'与'等一拍奇数空档走出、避开恢复的追击并转化为收集进度'的对照，且用回合与落点解释了离开后每一步如何推进取标记，等待与庇护本身未被当作完成。符合4档。",
+      "evidence": [
+        "pair-safe/0002-turn-11.png",
+        "pair-bad/0001-same-state-before.png",
+        "pair-bad/0002-choice-result.png",
+        "pair-safe/0006-choice-result.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 4,
+      "points": 12,
+      "reason": "两条轨迹都有明确回合依据，且能把缓冲、离格、追击恢复后的取标记与撤离逐段对应。正常轨迹：T10 回声落到29（紧邻18），T11 退到17，F2 显示 TURN 11、ECHO『moves next turn』、REFUGE『you are sheltered』；T12 的 W 只产生 waited 事件、玩家仍17、回声仍29，说明这一回合是庇护内的有效缓冲而非原地拖延——它把偶数回合的追击消耗在无法进入的 + 上。随后 T13 奇数回合右移到18（回声不动），T14 再右移到19，回声此时才从29追到18，即玩家已离开该格一步，形成隔回合空档的推进。之后 T15–17 连续下行拉开距离，T18 在回声由19→30 的同一偶数回合于51 取到第一枚◇（F3：TURN 18、MARKERS 1/2、ECHO『resting this turn』），T25 在34 取满2/2 并触发『head for the exit ✕』，T26–35 沿上行—右行撤到20 通关（F4：TURN 35、2/2、CLEARED）。偏离恢复轨迹：同一 T11 局面（F5）下改选 R 直接踏入18，T12 回声29→18 接触判负（F6：TURN 12、FAILED、『The echo caught you on turn 12』），这正是重蹈追击点的反例；RETRY 后 attempt=1 回到 T0，前11步完全复刻，关键改选发生在 T12 用 W 取代 R，此后 T13/T14 的离格时序、T18 与 T25 的取标记、T35 抵达出口与正常轨迹一致（F7）。因此重试后的改选确实与进度相连，而非空等。可区分的有效等待与纯等待也很清楚：全程仅一次 W，位于庇护且紧接一次会致命的偶数追击，属可利用阶段；证据中没有多余的连续 W 或无位移徘徊，也没有把工具/API 等待计入回合——所有推进都以 turn 递增和 player_moved/sentinel_moved 事件为依据。",
+      "evidence": [
+        "pair-safe/0001-first-hall.png",
+        "pair-safe/0002-turn-11.png",
+        "pair-safe/0006-choice-result.png",
+        "pair-safe/0007-sector-one-clear.png",
+        "pair-bad/0001-same-state-before.png",
+        "pair-bad/0002-choice-result.png",
+        "pair-bad/0003-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "同入口自主基线、调整与真实键盘复验三者齐全（startIdentical=true，reproduced=true，seat-01），但在可比敌我与相位下未改善生存、进度或效率。F1/F4 显示同一 Sector 1 起点（TURN 0、MARKERS 0/2、echo resting）。基线 F2 在 TURN 8 被回声抓住（FAILED，1/2），setbacks=3、inputs=10；调整后 F3 与复验 F5 均停在 TURN 7、1/2、'moves next turn'，且出现 'A wall blocks that way — no turn spent' 的无效撞墙输入，setbacks 反升至 4、inputs 升至 11。三次 clears=0、highestSector=1、progress=1、finish=false 完全一致：既未多取标记或更深撤离，也未减少接触/重试/无效等待，反而 setbacks 与 inputs 增加。符合 0 档：三要素具备但同指标下无改善。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0015-free-baseline-end.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600043 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-Yyc6Lh/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "503/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-Yyc6Lh/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 502/10、502/10。",
+      "evidence": [
+        "campaign-qualification-Yyc6Lh/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 25,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 28,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    73,
+    83
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "b688cdfe0a9378560a301be0e2ab37cbfc868cd1e7d0ee952bd70fd21128ac59",
+  "evaluatorVersion": "ba32a4beba1af0cbbc47ae0b6fcd43150daeb6f2e6fb29d88033919a3c0c91fd",
+  "buildStatus": "delivered",
+  "source": "OpenCode"
+}

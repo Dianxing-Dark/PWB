@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switchback Express · G09</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header id="masthead">
+    <div class="brand">
+      <span class="roundel">SB</span>
+      <div>
+        <h1>Switchback Express</h1>
+        <p class="tagline">折返快线 · two trains, one switch — time the crossings</p>
+      </div>
+    </div>
+    <div id="sector-badge"><span id="sector-num">Sector 1 / 3</span><strong id="sector-name">South throat</strong></div>
+  </header>
+  <main id="layout">
+    <section id="board-wrap">
+      <canvas id="board" width="760" height="470"></canvas>
+      <div id="timeline"></div>
+      <div id="dispatch-strip">
+        <span id="phase-label">PLANNING</span>
+        <span id="tick-label">Tick 0</span>
+        <span id="train-a-label">Train A: depot</span>
+        <span id="train-b-label">Train B: depot</span>
+      </div>
+    </section>
+    <aside id="panel">
+      <div class="card" id="goal-card">
+        <h2>Mission</h2>
+        <p>Route <b class="ta">A→G</b> and <b class="tb">B→H</b>, then dispatch. Trains depart together, one edge per tick, and clear the rails at their terminal. Same-tick node occupancy and head-on swaps collide — stagger shared switches.</p>
+      </div>
+      <div class="card" id="routes-card">
+        <h2>Routes</h2>
+        <button id="sel-a" class="route-btn selected" type="button"><span class="dot da"></span><span id="route-a-text">A</span><em>key 1</em></button>
+        <button id="sel-b" class="route-btn" type="button"><span class="dot db"></span><span id="route-b-text">B</span><em>key 2</em></button>
+        <div id="node-buttons"></div>
+        <div class="row">
+          <button id="undo-btn" type="button">Undo ⌫</button>
+          <button id="dispatch-btn" type="button">Dispatch ⏎</button>
+        </div>
+      </div>
+      <div class="card" id="controls-card">
+        <h2>Controls</h2>
+        <ul>
+          <li><kbd>1</kbd>/<kbd>2</kbd> select line</li>
+          <li><kbd>A</kbd>–<kbd>H</kbd> add node (or click)</li>
+          <li><kbd>⌫</kbd> undo · <kbd>⏎</kbd> dispatch</li>
+          <li><kbd>R</kbd> retry sector · <kbd>⏎</kbd> next / rematch</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+  <footer id="status-bar">
+    <div id="feedback" role="status" aria-live="polite">Build both routes, then press Enter to dispatch.</div>
+    <div id="turn-box">Turn <span id="turn-num">0</span></div>
+  </footer>
+</div>
+<script type="application/json" id="pwb-observation">{"routes":[["A"],["B"]],"selected":0}</script>
+<script src="game.js"></script>
+</body>
+</html>

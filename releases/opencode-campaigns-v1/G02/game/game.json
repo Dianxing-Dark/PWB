@@ -1,0 +1,47 @@
+{
+  "id": "G02",
+  "family": "freight",
+  "mode": "ice",
+  "title": "Glacier Dispatch",
+  "zh": "冰港调运",
+  "pitch": "A frozen quay turns a one-tile shove into a long slide.",
+  "rule": "Crates entering ice keep sliding in the push direction until blocked or off ice. Land on matching sockets and exit.",
+  "stages": [
+    {
+      "name": "Blue lane",
+      "map": [
+        "#########",
+        "#.......#",
+        "#.@aiiA.#",
+        "#..#....#",
+        "#......x#",
+        "#########"
+      ]
+    },
+    {
+      "name": "Crosswind",
+      "map": [
+        "##########",
+        "#x.....B.#",
+        "#..biiii.#",
+        "#...##...#",
+        "#.@aiiA..#",
+        "#........#",
+        "##########"
+      ]
+    },
+    {
+      "name": "Broken shelf",
+      "map": [
+        "##########",
+        "#...B....#",
+        "#...i.#..#",
+        "#.@bi.i..#",
+        "#.#.a.##.#",
+        "#...iA..x#",
+        "#........#",
+        "##########"
+      ]
+    }
+  ]
+}

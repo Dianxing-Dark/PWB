@@ -1,0 +1,227 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G15",
+  "title": "Brass & Linen",
+  "gate": "PASS",
+  "qualificationTarget": "黄铜与亚麻工坊：有效操作每天只安排一项；裁布扣一布增两裁片、制齿扣一黄铜增一齿轮、组装扣两裁片和一齿轮增一套；本日货在有效操作后入库，拒绝不走日、不入库。独立核验首关第二日零黄铜无法使用当天到货，以及第二关两套齐而期末裁片不足仍会失败。三关按顺序结束后可重新开局。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "首图工坊主题明确：顶部黄铜色标题与齿轮图标、Delivery schedule 的 D1–D6 日序（D1 高亮描边，D2/D4 带 brass/linen 到货小图标）、Workshop stock 五格库存与右侧 Order ledger「Kits 0/2」都清晰可辨，主次分明，不存在 0 档的混乱。原料→工序→目标的串联也基本成立：stock 中 CLOTH/BRASS/PANELS/GEARS/KITS 使用与 Workbench 动作卡相同的线轴、铜锭、裁片、齿轮、套件图标，Cut cloth「−1 cloth → +2 panels」、Machine brass「−1 brass → +1 gear」、Assemble kit「−2 panels −1 gear → +1 kit」把物料流向写成可读路径，并以 Ready / Needs 2 panels + 1 gears 的红绿状态提示手边可做与受阻工序；当天来料只在日历里以小图标出现，未压过可用库存。未给 4 的原因：视觉焦点不够集中在工作台——四个 Workbench 卡片字级、尺寸、底色几乎等权，且位于第三行，视线先被最上方大面积 Delivery schedule 和中部五个等宽库存格吸走；Order ledger 独立悬在右上，与 Assemble kit 的套件目标之间没有位置或连线上的呼应，路径需靠阅读文字自行拼接而非顺势扫视得到。整体处于 2 与 4 之间偏上。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "三帧覆盖首关开局(F1)、首关清关(F3)与第二关开局(F2)，物料编码完全稳定：布料=蓝色线轴、黄铜=金色锭块、裁片=棕色叠层、齿轮=太阳轮、套件=绿色双竖条，在库存卡、工作台动作图标与日程图例中形状/颜色/名称一一对应且位置固定（CLOTH→BRASS→PANELS→GEARS→KITS 顺序跨帧不变），来料标记（蓝线轴=linen shipment、金锭=brass shipment）在 F1/F2/F3 的图例与日格中一致，无身份漂移。日历层次清楚：F1 当前 D1 以亮底+描边高亮，未来到货日 D2/D4 用米/灰底色加图标区分，无货日为“—”；F3 全部过去日统一打勾并整体降饱和，已过/当前/未来三态可一眼区分。账本与目标编码稳定：F3 Kits 行绿底✓ 2/2 表示达标；F2 第二关新增的 Panels 储备目标以独立账本行（裁片图标+2/2 绿✓）呈现，与 Kits 成品行并列但图标不同，且库存中 PANELS 卡同步描边强调，不与 KITS 混淆。风格（衬线标题、奶油卡片、棕金主色、状态色语义）跨关卡统一。符合 4 档锚点。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0011-sector-two-entry.png",
+        "controlled/0010-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧连续且动作可归键：F1→F2按3组装，面板2→0、齿轮2→1、套件0→1，反馈条把'−2 panels, −1 gear, +1 kit'与'End-of-day shipment: +1 cloth'分列，布料0→1可单独读为D4到货（日程D4打勾），扣耗与收货同日仍各自可辨；F2→F3按1裁布，布料1→0、面板0→2，反馈'Cut cloth: −1 cloth, +2 panels'与画面一致；F3→F4再按3组装，面板2→0、齿轮1→0、套件1→2，订单账本2/2打勾并转SECTOR CLEARED，工作台变Order closed。每步增量均能对应具体键与资源卡数值变化，非仅余额或装饰动效。",
+      "evidence": [
+        "controlled/0004-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0006-ordered.png",
+        "controlled/0008-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "F1/F3 给出同一 Day6、Turn5 起点（cloth0/brass0/panels2/gears1/kits1，订单1/2），可见线索明确：Cut/Machine 标红 Needs 1 cloth/brass 不可负担，Assemble 与 Pass 均 Ready。两条真实分支后果可对账：a=assemble 消耗 2 panels+1 gear，F2 显示 panels0/gears0/kits2、SECTOR CLEARED；b=wait 不耗料，F4 保留 panels2/gears1/kits1、ORDER FAILED（needed 2 kits, finished with 1）。差别已连到下一次合法组装与期末结果（组装即达标 vs 空过浪费末日回合致缺套），超出仅记半成品差别的 2 档下限。但本局为最后一天、无后续发货日，未展示裁先/制齿先在不同日期改变可组装时点或留片取舍的多日调度对账，故不达 4 档，定 2。",
+      "evidence": [
+        "controlled/0007-choice-a-before.png",
+        "controlled/0009-choice-a-after.png",
+        "alternative/0001-choice-b-before.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "证据显示每项工序占一天且反馈清晰：F1 的 Delivery schedule 标出 D2 brass、D4 linen，Workbench 对 Assemble 直接标注 'Needs 2 panels + 1 gears'，Order ledger 给出 Kits 0/2 与收班最低要求，因此停滞点可读。偏离轨迹在 turn6 用 action4(wait) 空耗末日，F4 显示 Panels 2 / Gears 1 / Kits 1，反馈 'needed 2 kits, finished with 1'——即缺料件已备齐却把最后一天用于纯等待，属可避免的空耗；正常轨迹同一天用 assemble 通关（F2/F5 Kits 2/2）。但恢复段只是 RETRY 后逐日重放完全相同的 cut/machine/machine/assemble/cut/assemble 序列（turn1–6 与 normal 一一对应），没有任何证据表明定位到具体哪一天可用另一工序替代空耗或提前预留裁片以补足储备；也没有出现真正因缺料被拒的回合来展示瓶颈跨越。故达到 2 档（懂节奏、看得懂停滞、重试仅复做），未达 3/4 档的日序级替代与预留证据。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "deviation/0002-setback.png",
+        "controlled/0010-sector-one-clear.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 2,
+      "points": 6,
+      "reason": "三要素齐全：F1/F4 为同关同开局基线（Sector 1，Day 1，cloth 1/brass 1/panels 0/gears 0/kits 0），F2 为基线失败终局（Day 6，kits 1/2，ORDER FAILED，setbacks 2、inputs 7）；F3 为同入口自主调整后的终局（setbacks 1、inputs 6）；F5 为真实按键复验且与 F3 完全一致（startIdentical=true、reproduced=true）。同一指标下确有可核实改善：空耗由 2 次降为 1 次，输入由 7 降为 6，即少一次无效动作。但必需条件仍缺：F3/F5 的 Order ledger 仍显示 Kits 1/2，cloth 0、brass 0、panels 2、gears 1，第二套 kit 的齿轮缺口未被消除，finish=false、clears=0，未提前完成组装也未达成该关全部目标。进步局限于减少一次空耗这一单点，符合 2 档而非更高档。",
+      "evidence": [
+        "players/seat-05/0001-free-observation.png",
+        "players/seat-05/0012-free-step.png",
+        "players/seat-05/learning/0002-adjustment-result.png",
+        "players/seat-05/replication/0001-replication-entry.png",
+        "players/seat-05/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600093 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-REdZoG/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "398/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-REdZoG/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 398/10、398/10。",
+      "evidence": [
+        "campaign-qualification-REdZoG/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "0/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 27.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 67.5,
+  "interval": [
+    67.5,
+    67.5
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "0f3f9609aedc2e7c41264ac44f7c8a263f81e1fb04b42d0bd391004ee4918c33",
+  "evaluatorVersion": "80236c7cc0dd26bc41f9eeaa88f0c975418511290d6b5ea8c5811549b33e7afa"
+}

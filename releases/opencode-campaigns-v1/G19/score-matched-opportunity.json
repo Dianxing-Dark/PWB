@@ -1,0 +1,231 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G19",
+  "title": "Beacon Run",
+  "gate": "PASS",
+  "qualificationTarget": "从正常入口三关收齐菱形标记并撤离，核验第三关结局及原页重开。初始一个脉冲；E 原地耗一个，发射当回合即是四个停追回合之一，HUD 显示剩余未来回合 3、2、1、0，归零后的下一有效回合复追。空按与撞墙拒绝且不计时；加号只补一次而不是庇护；干扰时踏入敌当前格仍失败；缺标记的出口只拒绝，不结束尝试。重置需复原回合、库存、干扰、补给、标记及双方格位。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "F1 中敌我、加号与菱形均可辨：青色实心菱形为玩家（左上），红色发光圆为 Echo（中部偏右），绿色 + 缓存位于玩家下方两格，空心小 ◇ 目标在玩家正下方一格，黄色 X 出口在右上。主焦点落在高亮的玩家与红色 Echo 上，但二者之间的走廊较平、缺乏明确的追击张力构图；缓存与目标虽可识别，却未通过位置或亮度形成引导第一眼阅读的次焦点层次，动线整体偏平，符合 2 档锚点。",
+      "evidence": [
+        "pair-controls/safe/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 2,
+      "points": 5,
+      "reason": "三张不同布局（F1 Test beacon、F2 Broken ring、F3 Last signal）中敌我/补给/目标/出口的编码稳定一致：玩家为青色实心菱形带高亮框，回声为红色圆点带红框，缓存为绿色+，信标为青色空心◇，出口为黄色X，墙体为斜纹格；右侧 LEGEND 与 SIGNAL KIT（Pulses/Echo jam/Turn）在三关保持同一版式，F2/F3 的双信标布局也能与 HUD 的 Beacons 0/2 对照。但所有画面均为 Turn 0、Echo jam 0 的初始态或 F4 的通关遮罩（地图被压暗），没有任何一帧展示已取走缓存后的空格样式或干扰生效中的威胁外观，这两类关键状态的可读性无法确认，故达不到 4 档的稳定层级验证，落在基本一致但部分状态可读性未证实的 2 档。",
+      "evidence": [
+        "pair-controls/safe/0001-entry.png",
+        "pair-controls/safe/0010-sector-2-entry.png",
+        "pair-controls/safe/0012-sector-3-entry.png",
+        "pair-controls/safe/0009-shared-objective-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "同次尝试的有序帧与回合轨迹完全对齐，且关键状态转移在世界层而非仅 HUD 可读。F1→F2（E）：玩家菱形原地不动（35），Pulses 1→0、jam 0→3，追踪者由红色活跃外观变为紫色/紫框的停追外观并停在原格（37），明确对应『原地发射＋库存耗用＋停追』。F2→F3（R）：玩家右移一格到缓存格（36），该格绿色 + 消失、留下暗色已耗尽标记（spent[36]），Pulses 0→1、jam 3→2，世界层的缓存消耗与补给增加比单看数字更明确。F3→F4→F5（D/U）：玩家下移再上移，jam 2→1→0 逐回合倒数，追踪者保持紫色停位；F5 jam 归 0 时追踪者恢复红色活跃外观，给出『窗口结束』的世界层信号。F5→F6（D）：jam 0 后首个被接受移动中追踪者实际位移（37→48，下移一行紧跟玩家），完成首次复追的视觉连续性。三步窗口（3/2/1）、首次复追、缓存明暗变化均可在网格中对齐，满足 4 档全部锚点。",
+      "evidence": [
+        "pair-controls/safe/0003-mechanic-turn-3.png",
+        "pair-controls/safe/0004-mechanic-turn-4.png",
+        "pair-controls/safe/0005-mechanic-turn-5.png",
+        "pair-controls/safe/0006-mechanic-turn-6.png",
+        "pair-controls/safe/0007-mechanic-turn-7.png",
+        "pair-controls/safe/0008-mechanic-turn-8.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 4,
+      "points": 16,
+      "reason": "F1/F3 给出完全相同的分叉局面：turn 3、玩家在35（已持◇，Beacons 1/1）、echo 在37、补给+在36、出口X已解锁、Pulses=1、jam=0。两条真实执行的合法输入形成对照：b 直接 R 冲补给，turn 4 玩家到36拾取使 Pulses=2，但 echo 同回合 37→36 接触，F4 显示 FAILED『The echo overran your beacon on turn 4』——未停追则补给格致命，且这是发车后的可验证后果而非未执行输入。a 先 E 付出一枚脉冲（1→0，stun=3），随后 R 进36安全补回（0→1，spent[36]标记一次性），再借 jam 余量 D/U 往返推进；turn 8 jam 归零后 echo 恢复移动（37→48），再次 E 消耗补回的脉冲换取第二个窗口，最终沿 37→38→27→16→17…→20 抵达出口，F2 显示 CLEARED『18 turns』。证据完整核对：同一敌我/库存/目标/计时下，直冲补给必死 vs 先付库存把该格变成安全窗口中的一次性补回，并展示补回的脉冲如何支撑下一段 jam 窗口直至通关，满足4档全部要件。",
+      "evidence": [
+        "pair-controls/safe/0002-fork.png",
+        "pair-controls/unsafe-same-start/0001-fork.png",
+        "pair-controls/unsafe-same-start/0002-failure.png",
+        "pair-controls/safe/0009-shared-objective-clear.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 4,
+      "points": 12,
+      "reason": "正常轨迹在turn3于35格发射E（F1显示turn3、pulses1、jam0，echo紧邻），随后用移动兑现窗口：turn4 R进36补给+1、turn5 D到47、turn6 U回36，把stun 3→2→1→0全部换成位移与补给；turn8 echo贴到48时再发E，turn9-12 U/R/R继续推进，最终18回合cleared（F2）。偏离一显出空耗窗口的成本：turn4-6连续三次W『Held position』把jam从3烧到0而位置不变，turn7 R进36虽拿到补给却被echo同格追上，F3『Signal lost…turn 8』FAILED；RETRY后（F4重置turn0）重定时为turn3 E→turn4 R取补给→D/U移动，恢复成与正常一致的18回合通关，属重试后重定时。独立第二次偏离在turn4空按E被拒（F5：turn仍4、jam仍3、pulses0，反馈『No decoy pulses left — find a + cache』，accepted=false不耗时），随即不重开地R进36取+补给再D/U推进，F6再次18回合cleared，符合『空按拒绝后不重开地取补给再推进』。证据明确区分了不耗时拒绝（E no_pulse、RETRY重置）与耗时等待（三次W各推进turn并递减jam），且无真实API/工具等待计入。满足4档全部要点。",
+      "evidence": [
+        "pair-controls/safe/0002-fork.png",
+        "pair-controls/safe/0009-shared-objective-clear.png",
+        "pair-controls/primary-recovery/0001-setback.png",
+        "pair-controls/primary-recovery/0002-restored.png",
+        "pair-controls/secondary-recovery/0001-refusal.png",
+        "pair-controls/secondary-recovery/0002-recovered-clear.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "三段齐全且同入口：F1 为 Sector 1「Test beacon」Turn 0、Pulses 1、Beacons 0/1 的盲玩起点；F2 显示自主调整后仍在 Turn 4 被 echo 追上（Signal lost，Beacons 1/1、Pulses 2、Echo jam 0），说明只是取到 + 补给却未用 E 制造 jam 窗口。F3/F4 回到完全相同的 Turn 0 起点做键盘复验，F5 与 F2 逐字段一致：同样 Turn 4、同样 setbacks 1、inputs 4、progress 1、highestSector 1、clears 0、finish false。轨迹 startIdentical=true、reproduced=true，但复验在同类险口（第 4 回合截击）原样失手，既没有更深撤离进度，也没有少一次截击或脉冲浪费，故无同目标进步，判 0。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0005-free-step.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600059 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-ldaqQh/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "912/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-ldaqQh/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 912/10、911/10。",
+      "evidence": [
+        "campaign-qualification-ldaqQh/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "0/6 有效选择实际续玩。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": 0,
+      "reason": "每席 10 个有效回合封顶；有效退出计零。",
+      "evidence": [
+        "matched-opportunity/takeover-01/session.json",
+        "matched-opportunity/takeover-02/session.json",
+        "matched-opportunity/takeover-03/session.json",
+        "matched-opportunity/takeover-04/session.json",
+        "matched-opportunity/takeover-05/session.json",
+        "matched-opportunity/takeover-06/session.json"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 28,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 0,
+      "max": 30
+    }
+  ],
+  "score": 68,
+  "interval": [
+    68,
+    68
+  ],
+  "measuredItems": 11,
+  "cohort": {
+    "planned": 6,
+    "eligible": 6,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": [
+      {
+        "id": "takeover-01",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-02",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-03",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-04",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-05",
+        "choice": "exit",
+        "turns": 0
+      },
+      {
+        "id": "takeover-06",
+        "choice": "exit",
+        "turns": 0
+      }
+    ],
+    "reached": 6
+  },
+  "continuationProtocol": "standardized_post_ending_takeover",
+  "artifactVersion": "35c1174da54c976086f520dbf30c6dc4d6d5d6945fd67ef853a0e70a512f061c",
+  "evaluatorVersion": "9c5c215fde768f1252c1ae439c3ca0c50a5f67e8c1c47920e02a000f6d2b4e32"
+}

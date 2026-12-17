@@ -1,0 +1,46 @@
+{
+  "id": "G05",
+  "family": "survey",
+  "mode": "chart",
+  "title": "Cairn Atlas",
+  "zh": "迷雾石标图谱",
+  "pitch": "Survey a dark ridge without knowing which branches carry the next cairn.",
+  "rule": "Collect every ◇ survey marker and return to the exit. Explored terrain stays on your map; undiscovered cells are hidden.",
+  "stages": [
+    {
+      "name": "Lower ridge",
+      "map": [
+        "###########",
+        "#@..#....x#",
+        "#.#...#...#",
+        "#.#.#.#s..#",
+        "#s..#.....#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Twin hollows",
+      "map": [
+        "###########",
+        "#@#s..#..x#",
+        "#.#.#.#.#.#",
+        "#.....s...#",
+        "#.###.#.#.#",
+        "#..s..#...#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Last contour",
+      "map": [
+        "#############",
+        "#@...#...#..#",
+        "#.##.#s#...x#",
+        "#..#...#.##.#",
+        "#s...#...#s.#",
+        "#.##...#....#",
+        "#############"
+      ]
+    }
+  ]
+}

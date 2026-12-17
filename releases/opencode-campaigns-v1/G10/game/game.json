@@ -1,0 +1,168 @@
+{
+  "id": "G10",
+  "family": "network",
+  "mode": "power",
+  "title": "Lumen Exchange",
+  "zh": "流明交换站",
+  "pitch": "Both districts need power continuously. A route that is cheap on its own may overload a shared cable.",
+  "rule": "Wire A→G and B→H. Each line draws 2 units. Ordinary cable carries 2; starred heavy cable carries 4. Dispatch checks concurrent load.",
+  "stages": [
+    {
+      "name": "Old district",
+      "edges": [
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          1
+        ],
+        [
+          "D",
+          "G",
+          1
+        ],
+        [
+          "D",
+          "H",
+          1
+        ],
+        [
+          "C",
+          "E",
+          1
+        ],
+        [
+          "E",
+          "F",
+          1
+        ],
+        [
+          "C",
+          "F",
+          1
+        ],
+        [
+          "F",
+          "G",
+          1
+        ],
+        [
+          "F",
+          "H",
+          1
+        ]
+      ],
+      "heavy": [
+        "CD"
+      ]
+    },
+    {
+      "name": "Parallel feeders",
+      "edges": [
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "B",
+          "D",
+          1
+        ],
+        [
+          "C",
+          "E",
+          1
+        ],
+        [
+          "D",
+          "E",
+          1
+        ],
+        [
+          "C",
+          "F",
+          1
+        ],
+        [
+          "E",
+          "F",
+          1
+        ],
+        [
+          "F",
+          "G",
+          1
+        ],
+        [
+          "E",
+          "H",
+          1
+        ]
+      ],
+      "heavy": []
+    },
+    {
+      "name": "Substation bypass",
+      "edges": [
+        [
+          "A",
+          "C",
+          1
+        ],
+        [
+          "B",
+          "C",
+          1
+        ],
+        [
+          "C",
+          "D",
+          1
+        ],
+        [
+          "D",
+          "G",
+          1
+        ],
+        [
+          "D",
+          "H",
+          1
+        ],
+        [
+          "D",
+          "E",
+          1
+        ],
+        [
+          "E",
+          "G",
+          1
+        ],
+        [
+          "F",
+          "H",
+          1
+        ],
+        [
+          "C",
+          "F",
+          1
+        ]
+      ],
+      "heavy": [
+        "CD"
+      ]
+    }
+  ]
+}

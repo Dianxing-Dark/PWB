@@ -1,0 +1,72 @@
+{
+  "id": "G13",
+  "family": "operations",
+  "mode": "orchard",
+  "title": "Four Winds Orchard",
+  "zh": "四风果园",
+  "pitch": "Pick in bad weather if needed, but use scarce sunshine to preserve your harvest.",
+  "rule": "Pick 2 fruit per turn. Dry 2 fruit only on a sun day, or preserve 1 with a jar. On rain days one unprocessed fruit spoils after your action.",
+  "stages": [
+    {
+      "name": "Early picking",
+      "days": [
+        "rain",
+        "sun",
+        "sun",
+        "rain",
+        "sun",
+        "rain"
+      ],
+      "initial": {
+        "fruit": 0,
+        "jars": 1,
+        "stores": 0
+      },
+      "goal": {
+        "stores": 4
+      }
+    },
+    {
+      "name": "Wet week",
+      "days": [
+        "rain",
+        "rain",
+        "sun",
+        "rain",
+        "sun",
+        "rain",
+        "rain"
+      ],
+      "initial": {
+        "fruit": 1,
+        "jars": 2,
+        "stores": 0
+      },
+      "goal": {
+        "stores": 5
+      }
+    },
+    {
+      "name": "Last harvest",
+      "days": [
+        "rain",
+        "sun",
+        "rain",
+        "sun",
+        "sun",
+        "rain",
+        "sun",
+        "rain",
+        "rain"
+      ],
+      "initial": {
+        "fruit": 2,
+        "jars": 2,
+        "stores": 0
+      },
+      "goal": {
+        "stores": 7
+      }
+    }
+  ]
+}

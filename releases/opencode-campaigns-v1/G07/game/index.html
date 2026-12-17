@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidal Causeway · 潮汐测线</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="masthead">
+    <div class="brand">
+      <h1>Tidal Causeway</h1>
+      <span class="zh">潮汐测线 · G07</span>
+    </div>
+    <div class="sector-chip"><span id="sector-no">Sector 1 / 3</span><strong id="sector-name">Moon ford</strong></div>
+    <div class="hud">
+      <div class="stat"><label>Turn</label><b id="turn-val">0</b></div>
+      <div class="stat tide-stat"><label>Tide</label><b id="tide-val">LOW</b><small id="tide-next"></small></div>
+      <div class="stat"><label>Markers ◇</label><b id="markers-val">0 / 2</b></div>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="board-wrap">
+      <div id="tidebar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div id="board" role="img" aria-label="Tidal causeway map"></div>
+      <div id="banner" class="off" hidden aria-hidden="true"><h2 id="banner-title"></h2><p id="banner-text"></p><p class="hint" id="banner-hint"></p></div>
+    </section>
+    <aside class="side">
+      <div class="panel goal">
+        <h3>Objective</h3>
+        <p>Survey every <span class="mk">◇</span> marker, then reach the exit <span class="ex">⌂</span>. Fords <span class="fd">≈</span> flood on high tide — enter only at low tide and get off before the water rises.</p>
+        <ul class="legend">
+          <li><span class="sw sw-player"></span>You</li>
+          <li><span class="sw sw-marker"></span>Marker</li>
+          <li><span class="sw sw-exit"></span>Exit</li>
+          <li><span class="sw sw-ford"></span>Ford (low)</li>
+          <li><span class="sw sw-flood"></span>Ford (flooded)</li>
+          <li><span class="sw sw-fog"></span>Unseen</li>
+        </ul>
+      </div>
+      <div class="panel controls">
+        <h3>Controls</h3>
+        <p><kbd>↑↓←→</kbd>/<kbd>WASD</kbd> move · <kbd>Space</kbd> wait · <kbd>R</kbd> retry sector · <kbd>Enter</kbd> next / rematch</p>
+        <div class="pad">
+          <button data-act="up" aria-label="Move up">▲</button>
+          <button data-act="left" aria-label="Move left">◀</button>
+          <button data-act="wait" aria-label="Wait a turn">●</button>
+          <button data-act="right" aria-label="Move right">▶</button>
+          <button data-act="down" aria-label="Move down">▼</button>
+        </div>
+        <div class="rowbtns">
+          <button id="btn-retry">Retry (R)</button>
+          <button id="btn-advance" disabled>Next (Enter)</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer id="feedback" role="status">The tide is out. Chart the fords while you can.</footer>
+</div>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

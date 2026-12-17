@@ -1,0 +1,49 @@
+{
+  "id": "G06",
+  "family": "survey",
+  "mode": "charge",
+  "title": "Ember Survey",
+  "zh": "余烬测绘",
+  "pitch": "An aging lamp barely lasts from one charging station to the next.",
+  "rule": "Each accepted turn consumes one light charge. Landing on a fresh + cell refills the lamp. Survey ◇ and exit before going dark.",
+  "stages": [
+    {
+      "name": "Borrowed light",
+      "map": [
+        "###########",
+        "#@..+#...x#",
+        "#.##...#..#",
+        "#....#.+..#",
+        "#..#.#...s#",
+        "###########"
+      ],
+      "charge": 10
+    },
+    {
+      "name": "Cold gallery",
+      "map": [
+        "###########",
+        "#@....#..x#",
+        "#.#.#...#.#",
+        "#s..+.#.+.#",
+        "#.#.#...#.#",
+        "#....#s...#",
+        "###########"
+      ],
+      "charge": 14
+    },
+    {
+      "name": "Ember vault",
+      "map": [
+        "#############",
+        "#@#..s#....x#",
+        "#.#.#.#.##..#",
+        "#...+...+...#",
+        "#.###.#...#.#",
+        "#....s..#...#",
+        "#############"
+      ],
+      "charge": 13
+    }
+  ]
+}

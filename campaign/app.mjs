@@ -168,6 +168,7 @@ function render() {
   const over = state.status === 'cleared' && sector === game.stages.length - 1;
   app.dataset.status = over ? 'complete' : state.status;
   app.dataset.sector = String(sector + 1);
+  app.dataset.turn = String(state.turn);
   heading.textContent = `${String(sector + 1).padStart(2,'0')} · ${level.name}`;
   progress.innerHTML = game.stages.map((_,i) => `<span class="${i < sector || (i === sector && state.status === 'cleared') ? 'done' : i === sector ? 'current' : ''}">${i+1}</span>`).join('');
   const controls = level.map ? drawGrid() : game.family === 'network' ? drawNetwork() : drawOperations();

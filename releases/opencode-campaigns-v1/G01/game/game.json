@@ -1,0 +1,46 @@
+{
+  "id": "G01",
+  "family": "freight",
+  "mode": "matched",
+  "title": "Lantern Foundry",
+  "zh": "灯芯铸造厂",
+  "pitch": "Two lantern types, two docks. Cross the workshop without blocking your own access.",
+  "rule": "Push each lettered crate onto its matching socket, then walk to the exit. Crates cannot be pulled.",
+  "stages": [
+    {
+      "name": "The foundry floor",
+      "map": [
+        "#########",
+        "#.......#",
+        "#.@aA...#",
+        "#..#....#",
+        "#...bB.x#",
+        "#########"
+      ]
+    },
+    {
+      "name": "Crossed orders",
+      "map": [
+        "#########",
+        "#x....B.#",
+        "#...a...#",
+        "#.@.#...#",
+        "#...b...#",
+        "#.A.....#",
+        "#########"
+      ]
+    },
+    {
+      "name": "The night delivery",
+      "map": [
+        "##########",
+        "#.B.....x#",
+        "#.##..#..#",
+        "#..b..a..#",
+        "#..#..#..#",
+        "#@.....A.#",
+        "##########"
+      ]
+    }
+  ]
+}

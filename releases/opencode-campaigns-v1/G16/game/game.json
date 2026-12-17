@@ -1,0 +1,89 @@
+{
+  "id": "G16",
+  "family": "operations",
+  "mode": "market",
+  "title": "Copper Market",
+  "zh": "铜市日历",
+  "pitch": "A fixed quote calendar creates competing opportunities to flip stock or fill a forward order.",
+  "rule": "Buy or sell one copper at today’s quote. A contract pays 10 for 2 copper on starred days only. Hit both the cash and contract targets.",
+  "stages": [
+    {
+      "name": "Market opening",
+      "days": [
+        2,
+        3,
+        7,
+        3,
+        4,
+        6
+      ],
+      "initial": {
+        "cash": 6,
+        "copper": 0,
+        "contracts": 0
+      },
+      "goal": {
+        "cash": 14,
+        "contracts": 1
+      },
+      "windows": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Split orders",
+      "days": [
+        7,
+        2,
+        4,
+        9,
+        1,
+        3,
+        6,
+        8
+      ],
+      "initial": {
+        "cash": 5,
+        "copper": 1,
+        "contracts": 0
+      },
+      "goal": {
+        "cash": 17,
+        "contracts": 2
+      },
+      "windows": [
+        4,
+        7
+      ]
+    },
+    {
+      "name": "Closing auction",
+      "days": [
+        3,
+        4,
+        8,
+        9,
+        2,
+        2,
+        8,
+        2,
+        3,
+        9
+      ],
+      "initial": {
+        "cash": 9,
+        "copper": 0,
+        "contracts": 0
+      },
+      "goal": {
+        "cash": 22,
+        "contracts": 2
+      },
+      "windows": [
+        4,
+        9
+      ]
+    }
+  ]
+}

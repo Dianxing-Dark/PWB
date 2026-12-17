@@ -1,0 +1,41 @@
+{
+  "id": "G08",
+  "family": "survey",
+  "mode": "portal",
+  "title": "Folded Observatory",
+  "zh": "折叠观测站",
+  "pitch": "Paired relays transport you between separated islands, but they do not reveal what is around the next corner.",
+  "rule": "Entering a numbered pad transports you to its partner. To reuse it, step off and then re-enter. Survey ◇ in every wing and exit.",
+  "stages": [
+    {
+      "name": "Twin wings",
+      "map": [
+        "###########",
+        "#@...#..sx#",
+        "#..1.#....#",
+        "#.s..#..1.#",
+        "###########"
+      ]
+    },
+    {
+      "name": "Three domes",
+      "map": [
+        "###############",
+        "#@...#s..#...x#",
+        "#..1.#.2.#.s..#",
+        "#.s..#1..#..2.#",
+        "###############"
+      ]
+    },
+    {
+      "name": "Return circuit",
+      "map": [
+        "###############",
+        "#@..1#..2#3..x#",
+        "#.s..#.s.#....#",
+        "#....#1.3#2s..#",
+        "###############"
+      ]
+    }
+  ]
+}

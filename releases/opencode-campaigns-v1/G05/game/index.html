@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cairn Atlas · 迷雾石标图谱</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-sector="1" data-status="active" data-turn="0">
+  <header class="masthead">
+    <div class="brand">
+      <span class="brand-mark">◇</span>
+      <div>
+        <h1>Cairn Atlas</h1>
+        <p class="zh">迷雾石标图谱</p>
+      </div>
+    </div>
+    <div class="sector-chip"><span id="sector-label">Sector 1 / 3</span><strong id="sector-name">Lower ridge</strong></div>
+  </header>
+  <main class="layout">
+    <section class="board-wrap">
+      <canvas id="board" width="594" height="324"></canvas>
+      <div id="banner" hidden>
+        <div class="banner-text">
+          <h2 id="banner-title"></h2>
+          <p id="banner-text"></p>
+        </div>
+        <div class="banner-actions">
+          <button id="btn-retry" type="button">Retry sector (R)</button>
+          <button id="btn-next" type="button">Next sector (Enter)</button>
+        </div>
+      </div>
+    </section>
+    <aside class="panel">
+      <div class="stat-row">
+        <div class="stat"><span class="stat-label">Turns</span><strong id="turn-count">0</strong></div>
+        <div class="stat"><span class="stat-label">Cairns</span><strong id="marker-count">0 / 2</strong></div>
+      </div>
+      <p class="goal">Collect every ◇ survey cairn, then return to the exit ⊠. Explored terrain stays on your atlas; uncharted ground stays uniform fog.</p>
+      <ul class="legend">
+        <li><span class="sw sw-player"></span>You, the surveyor</li>
+        <li><span class="sw sw-lit-path"></span>Lit path (in sight)</li>
+        <li><span class="sw sw-lit-wall"></span>Lit rock wall</li>
+        <li><span class="sw sw-mem-path"></span>Remembered path</li>
+        <li><span class="sw sw-mem-wall"></span>Remembered rock</li>
+        <li><span class="sw sw-fog"></span>Uncharted — uniform fog</li>
+        <li><span class="sw sw-marker">◇</span>Cairn, not yet recorded</li>
+        <li><span class="sw sw-got">◆</span>Cairn recorded on atlas</li>
+        <li><span class="sw sw-exit">⊠</span>Ridge exit</li>
+      </ul>
+      <div class="controls">
+        <h3>Controls</h3>
+        <p><kbd>↑↓←→</kbd> / <kbd>WASD</kbd> move · <kbd>Space</kbd> wait<br><kbd>R</kbd> retry sector · <kbd>Enter</kbd> advance after clear</p>
+        <div class="pad">
+          <button data-dir="up" type="button" aria-label="Move up">▲</button>
+          <div class="pad-mid">
+            <button data-dir="left" type="button" aria-label="Move left">◀</button>
+            <button data-dir="wait" type="button" aria-label="Wait">●</button>
+            <button data-dir="right" type="button" aria-label="Move right">▶</button>
+          </div>
+          <button data-dir="down" type="button" aria-label="Move down">▼</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer id="feedback" role="status">The ridge is dark. Move to chart the ground and find the cairns.</footer>
+</div>
+<script type="application/json" id="pwb-stages">{"stages":[{"name":"Lower ridge","map":["###########","#@..#....x#","#.#...#...#","#.#.#.#s..#","#s..#.....#","###########"]},{"name":"Twin hollows","map":["###########","#@#s..#..x#","#.#.#.#.#.#","#.....s...#","#.###.#.#.#","#..s..#...#","###########"]},{"name":"Last contour","map":["#############","#@...#...#..#","#.##.#s#...x#","#..#...#.##.#","#s...#...#s.#","#.##...#....#","#############"]}]}</script>
+<script type="application/json" id="pwb-observation">{}</script>
+<script src="game.js"></script>
+</body>
+</html>

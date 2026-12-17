@@ -1,0 +1,184 @@
+{
+  "version": "pwb-campaign-experience-v0.1",
+  "id": "G16",
+  "title": "Copper Market",
+  "gate": "PASS",
+  "qualificationTarget": "铜市日历：一天只做一次买、卖、交约或跳过；买卖一份铜按当日报价结算，无现金或无铜均拒绝。星标日持至少两份铜才可交约，扣两铜得十现金和一合约；无窗口有货、窗口缺货均拒绝且不走日。分别验现金达标/合约未达和合约达标/现金未达均失败，三关结局可重新开局。",
+  "items": [
+    {
+      "id": "appeal",
+      "label": "第一眼吸引力",
+      "max": 10,
+      "level": 3,
+      "points": 7.5,
+      "reason": "F1 中左侧 QUOTE CALENDAR 的 D1 卡片以橙色描边、白底和 now 标签明确标出今天位置，报价 2 与顶栏 Today's quote 2 呼应；D4、D6 用金色柱和星标区分合约窗口，日历可一眼定位。右侧 LEDGER & TARGETS 将 CASH 6/14、COPPER 0、CONTRACTS 0/1 分块并配进度条，两个收市目标与库存分层清晰，无需读完规则即可识别。不足在于当前报价柱本身较小，与 D2–D6 各柱体量相近，视觉重心主要靠边框而非报价数值突出；最近的可用星标 D4 未做额外强调，且下方规则小字仍承担部分解释，故未达 4 档的强交易焦点。",
+      "evidence": [
+        "controlled/0001-entry.png"
+      ]
+    },
+    {
+      "id": "coherence",
+      "label": "构图与风格",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "三张画面覆盖开局(F1)、结算(F3)与下一关开局(F2)，视觉语言一致且层次清楚。时间编码统一：今日为橙色描边+now标签(F1/F2的D1)，过去日在F3变为灰色settled并附BUY/SELL/PASS/ORDER动作标签，未到日为浅色卡片；星标窗口始终用金色报价条+★(F1的D4/D6、F2的D5/D8)，与普通铜色报价条区分明确，且F3中已结算的D4仍保留金色身份，可连续追踪。账本三项(CASH/COPPER/CONTRACTS)位置与结构跨关稳定，现金目标与合约目标各有独立进度条和分母(/14、/1；/17、/2)，达标后统一转为青绿色并出现Sector cleared面板(F3)，与未达标的橙色状态形成清晰对照。关卡指示器(1/2/3圆点)在F2正确高亮第2关，报价数值以条形高度编码保持一致。未发现身份漂移或层次混淆。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0011-sector-two-entry.png",
+        "controlled/0010-sector-one-clear.png"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "动态质感",
+      "max": 10,
+      "level": 4,
+      "points": 10,
+      "reason": "四帧的回执与账本可逐笔对价核对：F1→F2 回执“Bought 1 copper at 3 (−3 cash)”，现金8→5、铜1→2，D4格由now变为BUY且标注报价3，用的是成交日D4的3而非新显示的D5报价4（动作栏同步改为−4/+4）；F2→F3 回执“Passed day 5; holdings unchanged”，现金5、铜2不变，D5标PASS，D6★窗口开启且Fill order由灰置亮，不走日的状态转移可见；F3→F4 在D6★日交约，铜2→0、现金5→15（+10固定回报）、合约0→1，D6标ORDER，交易日仍为6/6未推进，随后显示Sector cleared双目标达成。每笔现金与库存变化都能归到具体交易及其实际使用的当日报价，交约的固定回报、合约增量与不走日也分别可核。",
+      "evidence": [
+        "controlled/0004-ordered.png",
+        "controlled/0005-ordered.png",
+        "controlled/0006-ordered.png",
+        "controlled/0008-ordered.png"
+      ]
+    },
+    {
+      "id": "decisions",
+      "label": "选择与掌控感",
+      "max": 16,
+      "level": 2,
+      "points": 8,
+      "reason": "F1/F3 给出同一状态（D6、报价6、现金5/14、铜2、合约0/1，星标窗口开启），两条真实合法分支确实执行：a=Fill order → F2 现金15、铜0、合约1/1，Sector cleared；b=Sell → F4 现金11、铜1、合约0/1，Season missed。可见线索也被利用：日历 D4/D6 的★与 'pay 2 copper for +10 cash and +1 contract' 说明，以及动作栏 −2铜/+10现金 与 +6现金/−1铜 的即时差额，能核对当下买/卖/交约对现金与库存的不同改变。但证据只停在结果标签，没有从实际分支算清放弃项：未指出卖出后剩1铜已不足2铜、D6 是最后一个星标且为第6/6天，故本 sector 再无交约窗口；也未把 11<14 与 0<1 的双门槛缺口同'兑现 vs 备货'的机会成本联系起来（如保留铜等到下一星标的代价）。因此达到可核对即时后果的2档，未到具体推演星标与门槛机会成本的3–4档。",
+      "evidence": [
+        "controlled/0007-choice-a-before.png",
+        "controlled/0009-choice-a-after.png",
+        "alternative/0001-choice-b-before.png",
+        "alternative/0002-choice-b-after.png"
+      ]
+    },
+    {
+      "id": "pacing",
+      "label": "节奏与挑战",
+      "max": 12,
+      "level": 3,
+      "points": 9,
+      "reason": "证据足以比较正常与偏离日序，且能定位库存准备窗与错窗代价，但恢复是整段重开而非局内补救，故不到4档。F1显示完整报价日历（D1=2、D2=3、D3=7、D4=3★、D5=4、D6=6★）与双目标Cash 6/14、Contracts 0/1，低买高卖与星标节拍可读可复做。正常轨迹：D1/D2各买1铜（−2、−3），D3以7卖出套现，D4★窗口以3买入第1件库存，D5用Pass day保留库存（反馈'holdings unchanged'），D6★交2铜得+10现金+1合约，F2结算15/14与1/1——明确说明D4是为D6窗口预留库存的准备日，D5是可利用的等待回合（不交易只推进日子）。偏离轨迹在D5改为再买1铜（−4），D6只能卖1铜+6，F4显示Cash 7/14、Contracts 0/1失败：错窗代价被分别量化——现金差7、合约差1；由于每日仅一次操作且D6已是最后一日，无法在该星标日先买齐2铜再交单，这正是不能当日买又交的证据。压力可分开衡量：卖铜路线现金上限不足14且合约为0，交单路线同时满足两项。不足在于F3/F5显示恢复靠R重试从Day 1完整重放同一脚本，未展示任何局内偏离后的补救窗口（如错过D4后能否用D5/D6补救），因此'接下来的窗口如何补救'只有重开一种答案，介于2与4之间取3。",
+      "evidence": [
+        "controlled/0001-entry.png",
+        "controlled/0010-sector-one-clear.png",
+        "deviation/0001-before.png",
+        "deviation/0002-setback.png",
+        "deviation/0003-recovered.png"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "策略调整与进步",
+      "max": 12,
+      "level": 0,
+      "points": 0,
+      "reason": "基线、同入口调整与键盘复验三者齐全：startIdentical=true、reproduced=true，F1/F4 均为 Sector 1 Day 1/6、现金 6/14、铜 0、合约 0/1 的同一开局。但三段轨迹指标完全一致（progress 14、inputs 6、setbacks 1、clears 0），F2/F3/F5 的日历动作序列逐日相同（D1 BUY、D2 BUY、D3 PASS、D4 ORDER、D5 BUY、D6 SELL），终局同为 Cash 13/14、Contracts 1/1、Copper 0，并同样弹出 'Season missed · Cash 13 of 14'。即复验后现金差额仍为 1、合约仍为 1/1，两条门槛的差额均无任何改善，也未减少无效回合（D3 PASS 依旧保留），属于已复验但零改进的最低档。",
+      "evidence": [
+        "players/seat-01/0001-free-observation.png",
+        "players/seat-01/0009-free-step.png",
+        "players/seat-01/learning/0002-adjustment-result.png",
+        "players/seat-01/replication/0001-replication-entry.png",
+        "players/seat-01/replication/0002-replication-result.png"
+      ]
+    },
+    {
+      "id": "stability",
+      "label": "同会话运行",
+      "max": 10,
+      "level": null,
+      "points": 10,
+      "reason": "600024 ms；同页实钟、无导航。",
+      "evidence": [
+        "campaign-qualification-w69GlV/trace.json"
+      ]
+    },
+    {
+      "id": "repetition",
+      "label": "标准通关重复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "868/10 次完整战役。",
+      "evidence": [
+        "campaign-qualification-w69GlV/trace.json"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "偏离后恢复",
+      "max": 5,
+      "level": null,
+      "points": 5,
+      "reason": "两类恢复分别 868/10、868/10。",
+      "evidence": [
+        "campaign-qualification-w69GlV/trace.json"
+      ]
+    },
+    {
+      "id": "continuation",
+      "label": "主动续玩比例",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    },
+    {
+      "id": "activity",
+      "label": "续玩有效时长（回合代理）",
+      "max": 5,
+      "level": null,
+      "points": null,
+      "reason": "0 个有效选择；至少需要 4 个。",
+      "evidence": []
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual",
+      "label": "画面",
+      "lower": 27.5,
+      "unmeasured": 0,
+      "max": 30
+    },
+    {
+      "id": "core",
+      "label": "核心玩法",
+      "lower": 17,
+      "unmeasured": 0,
+      "max": 40
+    },
+    {
+      "id": "long",
+      "label": "长时体验",
+      "lower": 20,
+      "unmeasured": 10,
+      "max": 30
+    }
+  ],
+  "score": null,
+  "interval": [
+    64.5,
+    74.5
+  ],
+  "measuredItems": 9,
+  "cohort": {
+    "planned": 6,
+    "wins": 0,
+    "eligible": 0,
+    "continued": 0,
+    "minEligible": 4,
+    "activityTarget": 10,
+    "activeTurns": []
+  },
+  "artifactVersion": "2d68089bed6a719537c6f448f25517fa8868aca87ac3fbfd242c25e858a2167a",
+  "evaluatorVersion": "80236c7cc0dd26bc41f9eeaa88f0c975418511290d6b5ea8c5811549b33e7afa",
+  "buildStatus": "delivered",
+  "source": "OpenCode"
+}

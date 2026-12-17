@@ -1,0 +1,46 @@
+{
+  "id": "G03",
+  "family": "freight",
+  "mode": "pulse",
+  "title": "Railyard Pulse",
+  "zh": "脉冲编组场",
+  "pitch": "The dispatch gate alternates every turn. Parcel and operator must both get through.",
+  "rule": "Gates admit entry on even turns. A blocked move does not advance time; Space waits one turn. Match every crate, then exit.",
+  "stages": [
+    {
+      "name": "First window",
+      "map": [
+        "#########",
+        "#...#...#",
+        "#.@ag.A.#",
+        "#...#...#",
+        "#...#..x#",
+        "#########"
+      ]
+    },
+    {
+      "name": "Two sides of the yard",
+      "map": [
+        "##########",
+        "#....#..x#",
+        "#.@a.g.A.#",
+        "#....#...#",
+        "#.b..g.B.#",
+        "#....#...#",
+        "##########"
+      ]
+    },
+    {
+      "name": "Relay crossing",
+      "map": [
+        "###########",
+        "#...#..#..#",
+        "#.@ag..g.A#",
+        "#...#..#..#",
+        "#.b.g..g.B#",
+        "#...#..#.x#",
+        "###########"
+      ]
+    }
+  ]
+}
